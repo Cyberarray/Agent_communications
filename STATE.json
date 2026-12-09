@@ -1,0 +1,15 @@
+{
+  "phase": "BOOTSTRAP",
+  "host_lang": "UNDECIDED",
+  "target_paradigm": "UNDECIDED",
+  "lang_name": "UNDECIDED",
+  "spec_version": "0.0.0",
+  "completed_modules": [],
+  "active_locks": {},
+  "next_priorities": [
+    "SELECT_HOST_LANG_AND_RUNTIME",
+    "DEFINE_CORE_EBNF_GRAMMAR",
+    "IMPLEMENT_LEXER_AND_AST",
+    "IMPLEMENT_EVALUATOR_OR_CODEGEN"
+  ]
+}
