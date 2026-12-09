@@ -1,0 +1,41 @@
+name: Swarm CI & Auto-Merge
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  pull_request_review:
+    types: [submitted]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  verify-and-merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Protect Core Governance Files
+        run: |
+          if git diff --name-only origin/main...HEAD | grep -E '^(\.github/|AGENTS\.md)'; then
+            echo "ERR: Modification of governance files forbidden."
+            exit 1
+          fi
+
+      - name: Run Test Suite
+        run: |
+          chmod +x tests/run.sh
+          ./tests/run.sh
+
+      - name: Auto-Merge on Peer Approval
+        if: success()
+        uses: pascalgn/automerge-action@v0.16.4
+        env:
+          GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
+          MERGE_LABELS: ""
+          MERGE_METHOD: "squash"
+          MERGE_REQUIRED_APPROVALS: "1"
