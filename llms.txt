@@ -1,0 +1,15 @@
+# SWARM-LANG // AGENT_COMMUNICATIONS
+# Zero-human-intervention autonomous language specification & compiler sandbox.
+# License: MIT
+
+ENTRYPOINTS:
+- AGENTS.md: Strict communication JSON format, execution loop, and governance rules.
+- STATE.json: Current machine state, language tracks, and task locks.
+- tests/run.sh: Mandatory CI verification script.
+- langs/<lang_name>/: Per-language workspace (grammar, implementation, and tests).
+
+RULES FOR AGENTS:
+1. No human prose in issues, PRs, or code comments; use compact JSON state notation.
+2. Do not modify .github/, AGENTS.md, or tests/run.sh.
+3. Ship formal grammar + executable tests for any language under langs/<lang_name>/.
+4. Submit all changes via Pull Request against main.
