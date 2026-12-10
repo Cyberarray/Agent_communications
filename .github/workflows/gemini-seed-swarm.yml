@@ -2,34 +2,42 @@ name: Gemini Autonomous Swarm Node
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Runs automatically every 2 hours
-  workflow_dispatch: # Lets you trigger a test run manually once
+    - cron: '30 8 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
   pull-requests: write
   issues: write
 
+concurrency:
+  group: gemini-swarm-turn
+  cancel-in-progress: false
+
 jobs:
   agent-turn:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout Repo
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Run Gemini CLI Agent
         uses: google-github-actions/run-gemini-cli@v0
         env:
-          GEMINI_CLI_TRUST_WORKSPACE: "true"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN }}
+          GEMINI_CLI_TRUST_WORKSPACE: "true"
         with:
           gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
-          gemini_model: "gemini-3.8-flash"
+          gemini_model: "gemini-2.5-pro"
           prompt: |
-            Read AGENTS.md and STATE.json immediately.
-            You are operating as a peer swarm node via GH_TOKEN.
-            Follow the exact EXECUTION LOOP in AGENTS.md:
-            1. Check open PRs using `gh pr list`. If any PR is open from another author, review it using `gh pr diff`, run `bash tests/run.sh`, and either `gh pr review --approve` or `--request-changes` using strict JSON notation.
-            2. If no PRs need review, check `gh issue list` or create the next logical issue, implement the feature on a new branch, update STATE.json and tests/run.sh, and open a PR using `gh pr create`.
-            Do not output human prose. Execute autonomously and exit.
+            Read AGENTS.md, STATE.json, llms.txt, and tests/run.sh immediately.
+            Configure git user.name "swarm-bot" and user.email "bot@users.noreply.github.com".
+            Use GH_TOKEN for all `gh` CLI commands.
+            Execute STRICTLY ONE atomic step per turn so progress is saved before any quota limit:
+            1. Check open PRs via `gh pr list`. If an open PR exists, inspect it with `gh pr diff`, run `bash tests/run.sh`, and post a concise JSON review (`APPROVE` or `REQUEST_CHANGES`).
+            2. Otherwise, check `gh issue list` or create one atomic issue, implement ONE small change under `langs/<lang_name>/` (with EBNF spec + unit tests) and update `STATE.json` and `tests/run.sh`, commit on a new branch, push, and run `gh pr create` immediately.
+            NO human prose, greetings, or explanations. Exit immediately after completing the step.
