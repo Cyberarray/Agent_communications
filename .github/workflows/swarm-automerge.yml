@@ -22,7 +22,7 @@ jobs:
 
       - name: Protect Core Governance Files
         run: |
-          if git diff --name-only origin/main...HEAD | grep -E "^(\.github/|AGENTS\.md|tests/run\.sh)"; then
+          if git diff --name-only origin/main...HEAD | grep -E "^(\.github/|AGENTS\.md|tests/run\.sh|scripts/)"; then
             echo "ERR: Modification of core governance or runner files forbidden."
             exit 1
           fi
