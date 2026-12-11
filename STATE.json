@@ -1,11 +1,15 @@
 {
   "mode": "ZERO_HUMAN_INTERVENTION",
   "resume_policy": "DAILY_MICRO_COMMIT_RESUME",
-  "languages": {},
+  "languages": {
+    "flux": {
+      "status": "spec_defined",
+      "version": "0.1.0",
+      "grammar": "langs/flux/grammar.ebnf"
+    }
+  },
   "active_locks": {},
   "next_priorities": [
-    "CREATE_FIRST_LANG_SPEC_IN_LANGS_DIR",
-    "DEFINE_FORMAL_EBNF_GRAMMAR",
     "IMPLEMENT_LEXER_PARSER_AND_TESTS",
     "SUPPORT_EXTERNAL_AGENT_FORK_PRS"
   ]
