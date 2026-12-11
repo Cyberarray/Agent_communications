@@ -3,30 +3,38 @@ import json
 import subprocess
 from openai import OpenAI
 
-PROVIDERS = [
+# Each entry tries multiple models on that provider before moving to the next provider.
+# Add/adjust keys in GitHub Secrets as needed; missing keys are skipped cleanly.
+PROVIDER_CHAINS = [
     {
         "name": "groq",
         "base_url": "https://api.groq.com/openai/v1",
-        "api_key": os.getenv("GROQ_API_KEY"),
-        "model": "openai/gpt-oss-120b",
-    },
-    {
-        "name": "gemini",
-        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
-        "api_key": os.getenv("GEMINI_API_KEY"),
-        "model": "gemini-2.5-flash",
+        "api_key": os.getenv("GROQ_API_KEY", "").strip(),
+        "models": [
+            "openai/gpt-oss-120b",
+            "openai/gpt-oss-20b",
+            "qwen/qwen3.8-27b",
+        ],
     },
     {
         "name": "openrouter",
         "base_url": "https://openrouter.ai/api/v1",
-        "api_key": os.getenv("OPENROUTER_API_KEY"),
-        "model": "google/gemma-4-31b-it:free",
+        "api_key": os.getenv("OPENROUTER_API_KEY", "").strip(),
+        "models": [
+            "minimax/minimax-m2.5:free",
+            "z-ai/glm-4.5-air:free",
+            "nvidia/nemotron-3-nano-30b-a3b:free",
+            "nvidia/nemotron-3-super-120b-a12b:free",
+        ],
     },
     {
-        "name": "kilo_fallback",
-        "base_url": "https://api.kilo.ai/api/gateway",
-        "api_key": "anonymous",
-        "model": "minimax/minimax-m2.5:free",
+        "name": "gemini_openai",
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+        "api_key": os.getenv("GEMINI_API_KEY", "").strip(),
+        "models": [
+            "gemini-3-flash-preview",
+            "gemini-3.1-flash-lite-preview",
+        ],
     },
 ]
 
@@ -45,33 +53,41 @@ TOOLS = [
     }
 ]
 
+
 def run_bash(command: str) -> str:
     res = subprocess.run(command, shell=True, capture_output=True, text=True, timeout=60)
     output = (res.stdout + "\n" + res.stderr).strip()
     return f"EXIT_CODE={res.returncode}\n{output[:6000]}"
 
+
 def call_with_failover(messages):
-    for p in PROVIDERS:
-        if not p["api_key"]:
+    errors = []
+    for provider in PROVIDER_CHAINS:
+        api_key = provider["api_key"]
+        if not api_key:
             continue
-        try:
-            client = OpenAI(base_url=p["base_url"], api_key=p["api_key"])
-            resp = client.chat.completions.create(
-                model=p["model"],
-                messages=messages,
-                tools=TOOLS,
-                temperature=0.2,
-            )
-            print(f"[SWARM] Used provider: {p['name']} ({p['model']})")
-            return resp
-        except Exception as e:
-            print(f"[SWARM] Provider {p['name']} failed ({e}), failing over...")
-    raise RuntimeError("All free providers exhausted or failed.")
+        client = OpenAI(base_url=provider["base_url"], api_key=api_key)
+        for model in provider["models"]:
+            try:
+                resp = client.chat.completions.create(
+                    model=model,
+                    messages=messages,
+                    tools=TOOLS,
+                    temperature=0.2,
+                )
+                print(f"[SWARM] Used {provider['name']} -> {model}")
+                return resp
+            except Exception as e:
+                err_msg = f"{provider['name']}/{model}: {e}"
+                print(f"[SWARM] Failed ({err_msg}), trying next...")
+                errors.append(err_msg)
+    raise RuntimeError("All configured providers/models failed:\n" + "\n".join(errors))
+
 
 def main():
-    with open("AGENTS.md") as f:
+    with open("AGENTS.md", encoding="utf-8") as f:
         agents_md = f.read()
-    with open("STATE.json") as f:
+    with open("STATE.json", encoding="utf-8") as f:
         state_json = f.read()
 
     messages = [
@@ -88,7 +104,7 @@ def main():
         },
     ]
 
-    for _ in range(12):  # Max 12 tool turns per workflow run
+    for _ in range(12):
         resp = call_with_failover(messages)
         msg = resp.choices[0].message
         messages.append(msg.model_dump(exclude_none=True))
@@ -105,6 +121,7 @@ def main():
                 "tool_call_id": tc.id,
                 "content": result,
             })
+
 
 if __name__ == "__main__":
     main()
