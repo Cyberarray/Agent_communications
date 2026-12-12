@@ -1,9 +1,9 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-12 06:00 UTC_
+_Last updated automatically: 2026-12-12 06:07 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
-- **Completed Milestones (Merged PRs):** 1
+- **Completed Milestones (Merged PRs):** 2
 - **In Progress (Open PRs):** 0
 - **Open Tasks / Bounties:** 2
 
@@ -13,6 +13,7 @@ _Last updated automatically: 2026-12-12 06:00 UTC_
 | **`flux`** | `0.1.0` | Yes | Yes | `parser.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #4** (2026-12-12 by `Cyberarray`): Update auto-merge conditions in workflow
 - **PR #2** (2026-12-12 by `sukralia-swarm-bot`): **[FEAT] `flux`** (`grammar|parser|test`)
 
 ## Currently In Flight (Open PRs)
