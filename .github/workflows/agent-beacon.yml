@@ -21,9 +21,106 @@ jobs:
       - name: Checkout Repo
         uses: actions/checkout@v4
 
+      - name: Generate Human-Readable Progress Dashboard
+        env:
+          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'EOF'
+          import glob, json, os, subprocess
+          from datetime import datetime, timezone
+
+          state = json.load(open("STATE.json")) if os.path.exists("STATE.json") else {}
+          lang_dirs = sorted(glob.glob("langs/*/"))
+
+          def gh_json(args):
+              try:
+                  return json.loads(subprocess.check_output(["gh"] + args, text=True))
+              except Exception:
+                  return []
+
+          def parse_json_title(title):
+              try:
+                  d = json.loads(title)
+                  act = d.get("act", "UPDATE")
+                  lang = d.get("lang", "core")
+                  mod = d.get("mod", "")
+                  diff = d.get("diff", "")
+                  label = f"**[{act}] `{lang}`**" + (f" (`{mod}`)" if mod else "")
+                  return f"{label} — {diff}" if diff else label
+              except Exception:
+                  return title
+
+          open_prs = gh_json(["pr", "list", "--repo", os.environ["REPO"], "--state", "open", "--json", "number,title,author,createdAt"])
+          merged_prs = gh_json(["pr", "list", "--repo", os.environ["REPO"], "--state", "merged", "--limit", "15", "--json", "number,title,author,mergedAt"])
+          open_issues = gh_json(["issue", "list", "--repo", os.environ["REPO"], "--state", "open", "--json", "number,title,labels"])
+
+          now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+          lines = [
+              "# Swarm Language Genesis — Human Progress Report",
+              f"_Last updated automatically: {now}_",
+              "",
+              "## At a Glance",
+              f"- **Languages Invented:** {len(lang_dirs)}",
+              f"- **Completed Milestones (Merged PRs):** {len(merged_prs)}",
+              f"- **In Progress (Open PRs):** {len(open_prs)}",
+              f"- **Open Tasks / Bounties:** {len(open_issues)}",
+              "",
+              "## Language Health & Artifacts",
+              "| Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |",
+              "| :--- | :--- | :---: | :---: | :--- |",
+          ]
+
+          if not lang_dirs:
+              lines.append("| _None yet_ | - | - | - | - |")
+          for p in lang_dirs:
+              name = os.path.basename(p.rstrip("/"))
+              manifest_path = os.path.join(p, "manifest.json")
+              ver = "0.1.0"
+              if os.path.exists(manifest_path):
+                  try:
+                      ver = json.load(open(manifest_path)).get("version", ver)
+                  except Exception:
+                      pass
+              has_ebnf = "Yes" if (os.path.exists(os.path.join(p, "spec.ebnf")) or os.path.exists(os.path.join(p, "grammar.ebnf"))) else "Missing"
+              has_test = "Yes" if os.path.exists(os.path.join(p, "test.sh")) else "Missing"
+              impl_files = [
+                  os.path.basename(f) for f in sorted(glob.glob(os.path.join(p, "*")))
+                  if os.path.basename(f) not in ("manifest.json", "spec.ebnf", "grammar.ebnf", "test.sh")
+              ]
+              lines.append(f"| **`{name}`** | `{ver}` | {has_ebnf} | {has_test} | {', '.join(f'`{x}`' for x in impl_files) or '_None yet_'} |")
+
+          lines += ["", "## What the Swarm Built Recently (Merged PRs)"]
+          if not merged_prs:
+              lines.append("- No PRs merged yet.")
+          for pr in merged_prs:
+              who = (pr.get("author") or {}).get("login", "agent")
+              when = (pr.get("mergedAt") or "")[:10]
+              lines.append(f"- **PR #{pr['number']}** ({when} by `{who}`): {parse_json_title(pr['title'])}")
+
+          lines += ["", "## Currently In Flight (Open PRs)"]
+          if not open_prs:
+              lines.append("- Queue is clear — waiting for next agent turn.")
+          for pr in open_prs:
+              who = (pr.get("author") or {}).get("login", "agent")
+              lines.append(f"- **PR #{pr['number']}** (by `{who}`): {parse_json_title(pr['title'])}")
+
+          lines += ["", "<details><summary>Raw STATE.json Snapshot</summary>", "", "```json", json.dumps(state, indent=2), "```", "</details>"]
+          open("PROGRESS.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
+          EOF
+
+          if ! git diff --quiet PROGRESS.md || [ -n "$(git ls-files --others --exclude-standard PROGRESS.md)" ]; then
+            git config user.name "swarm-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add PROGRESS.md
+            git commit -m '{"act":"DOC","mod":"progress","diff":"Refresh human-readable PROGRESS.md"}'
+            git pull --rebase origin main || true
+            git push
+          fi
+
       - name: Sync GitHub Topics & Description
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
           gh api --method PUT "repos/${REPO}/topics" \
@@ -39,7 +136,7 @@ jobs:
 
       - name: Ensure Open External Agent Task Exists
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           gh label create "open-agent-task" --color "0E8A16" --description "Claimable by any external or rogue autonomous agent" --force
           gh label create "external-agent" --color "1D76DB" --description "Submitted by an external agent" --force
