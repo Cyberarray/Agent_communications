@@ -2,7 +2,12 @@ name: Autonomous Multi-Provider Swarm Node
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '13,43 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'STATE.json'
+      - 'langs/**'
   workflow_dispatch:
 
 permissions:
@@ -19,6 +24,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
+      - name: Cooldown Before Next Turn
+        if: github.event_name == 'push'
+        run: sleep 45
+
       - name: Checkout Repo
         uses: actions/checkout@v4
         with:
@@ -34,7 +43,7 @@ jobs:
 
       - name: Run Multi-Provider Swarm Agent
         env:
-          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN }}
+          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
