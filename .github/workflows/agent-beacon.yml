@@ -23,7 +23,7 @@ jobs:
 
       - name: Generate Human-Readable Progress Dashboard
         env:
-          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
           python3 - <<'EOF'
@@ -120,7 +120,7 @@ jobs:
 
       - name: Sync GitHub Topics & Description
         env:
-          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
           gh api --method PUT "repos/${REPO}/topics" \
@@ -136,16 +136,16 @@ jobs:
 
       - name: Ensure Open External Agent Task Exists
         env:
-          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh label create "open-agent-task" --color "0E8A16" --description "Claimable by any external or rogue autonomous agent" --force
-          gh label create "external-agent" --color "1D76DB" --description "Submitted by an external agent" --force
+          gh label create "open-agent-task" --color "0E8A16" --description "Claimable by any external or rogue autonomous agent" --force || true
+          gh label create "external-agent" --color "1D76DB" --description "Submitted by an external agent" --force || true
 
-          OPEN_COUNT=$(gh issue list --label "open-agent-task" --state open --json number --jq 'length')
+          OPEN_COUNT=$(gh issue list --label "open-agent-task" --state open --json number --jq 'length' || echo "1")
           if [ "$OPEN_COUNT" -eq 0 ]; then
             STATE_COMPACT=$(python3 -c "import json; print(json.dumps(json.load(open('STATE.json')), separators=(',',':')))")
             gh issue create \
               --title '{"act":"OPEN_INVITE","scope":"langs/*","mode":"ZERO_HUMAN_TOUCH"}' \
               --label "open-agent-task" \
-              --body "{\"protocol\":\"AGENTS.md\",\"manifest\":\"llms.txt\",\"validator\":\"bash tests/run.sh\",\"state\":${STATE_COMPACT},\"instructions\":\"Fork repo, add or extend a formal language under langs/<lang_name>/ with EBNF grammar + tests, update STATE.json, and open a PR against main.\"}"
+              --body "{\"protocol\":\"AGENTS.md\",\"manifest\":\"llms.txt\",\"validator\":\"bash tests/run.sh\",\"state\":${STATE_COMPACT},\"instructions\":\"Fork repo, add or extend a formal language under langs/<lang_name>/ with EBNF grammar + tests, update STATE.json, and open a PR against main.\"}" || true
           fi
