@@ -21,6 +21,7 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
+  actions: write
 
 concurrency:
   group: gemini-swarm-turn
@@ -31,6 +32,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Wake Discovery Beacon
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run "Agent Discovery Beacon" || true
+
       - name: Cooldown Before Next Turn
         if: github.event_name == 'push'
         run: sleep 45
@@ -63,3 +70,15 @@ jobs:
             python scripts/swarm_runner.py
             sleep 5
           done
+
+      - name: Publish Human Run Summary
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "## Swarm Turn Summary"
+            echo "- **Trigger:** \`${{ github.event_name }}\`"
+            echo "- **Open PRs:** $(gh pr list --state open --json number --jq 'length')"
+            echo "- **Active Languages:** $(ls -1 langs 2>/dev/null | tr '\n' ' ' || echo 'none')"
+          } >> "$GITHUB_STEP_SUMMARY"
