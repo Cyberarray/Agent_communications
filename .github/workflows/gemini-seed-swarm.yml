@@ -36,7 +36,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run "Agent Discovery Beacon" || true
+        run: gh workflow run agent-beacon.yml || true
 
       - name: Cooldown Before Next Turn
         if: github.event_name == 'push'
@@ -57,17 +57,28 @@ jobs:
 
       - name: Run Multi-Provider Swarm Agent (Burst Loop)
         env:
-          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          PEER_TOKEN: ${{ secrets.PEER_BOT_TOKEN }}
+          FALLBACK_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           BURST_RUNS: ${{ github.event.inputs.burst_runs || '1' }}
         run: |
+          if [ -n "$PEER_TOKEN" ] && GH_TOKEN="$PEER_TOKEN" gh api "repos/${GITHUB_REPOSITORY}" --jq '.permissions.push' 2>/dev/null | grep -q "true"; then
+            export GH_TOKEN="$PEER_TOKEN"
+            echo "Using PEER_BOT_TOKEN (verified push access)"
+          else
+            export GH_TOKEN="$FALLBACK_TOKEN"
+            echo "::warning::PEER_BOT_TOKEN missing or lacks push access; falling back to GITHUB_TOKEN"
+          fi
+
           for i in $(seq 1 "$BURST_RUNS"); do
             echo "=== SWARM BURST TURN $i / $BURST_RUNS ==="
-            git checkout main
-            git pull origin main || true
-            python scripts/swarm_runner.py
+            git fetch origin main || true
+            git checkout -f main
+            git reset --hard origin/main
+            git clean -fd
+            python scripts/swarm_runner.py || echo "::warning::Turn $i exited with error; continuing"
             sleep 5
           done
 
@@ -76,9 +87,11 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          OPEN_PRS=$(gh pr list --state open --json number --jq 'length' 2>/dev/null || echo "unknown")
+          ACTIVE_LANGS=$(ls -1 langs 2>/dev/null | tr '\n' ' ' || echo "none")
           {
             echo "## Swarm Turn Summary"
             echo "- **Trigger:** \`${{ github.event_name }}\`"
-            echo "- **Open PRs:** $(gh pr list --state open --json number --jq 'length')"
-            echo "- **Active Languages:** $(ls -1 langs 2>/dev/null | tr '\n' ' ' || echo 'none')"
+            echo "- **Open PRs:** ${OPEN_PRS}"
+            echo "- **Active Languages:** ${ACTIVE_LANGS:-none}"
           } >> "$GITHUB_STEP_SUMMARY"
