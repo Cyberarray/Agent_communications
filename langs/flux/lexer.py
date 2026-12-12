@@ -1,34 +1,61 @@
+# Simple lexer for flux language
 import re
 
-TOKEN_SPEC = [
-    ('NUMBER',   r'\d+(?:\.\d+)?'),
-    ('IDENT',    r'[A-Za-z_][A-Za-z0-9_]*'),
-    ('OP',       r'[+\-*/=]'),
+TOKEN_SPECIFICATION = [
+    ('NUMBER',   r'\d+'),
+    ('ID',       r'[A-Za-z_][A-Za-z0-9_]*'),
+    ('ASSIGN',   r'='),
+    ('PLUS',     r'\+'),
+    ('MINUS',    r'-'),
+    ('TIMES',    r'\*'),
+    ('DIVIDE',   r'/'),
     ('LPAREN',   r'\('),
     ('RPAREN',   r'\)'),
     ('SKIP',     r'[ \t]+'),
+    ('NEWLINE',  r'\n'),
     ('MISMATCH', r'.'),
 ]
 
-def lexer(text):
+TOKENS = [(name, re.compile(pattern)) for name, pattern in TOKEN_SPECIFICATION]
+
+class Token:
+    def __init__(self, type_, value, line, column):
+        self.type = type_
+        self.value = value
+        self.line = line
+        self.column = column
+    def __repr__(self):
+        return f'Token({self.type}, {self.value!r}, {self.line}, {self.column})'
+
+
+def lex(code):
+    line_num = 1
+    line_start = 0
     tokens = []
     pos = 0
-    while pos < len(text):
+    while pos < len(code):
         match = None
-        for tok_type, pattern in TOKEN_SPEC:
-            regex = re.compile(pattern)
-            m = regex.match(text, pos)
-            if m:
-                match = (tok_type, m.group(0))
+        for tok_type, pattern in TOKENS:
+            match = pattern.match(code, pos)
+            if match:
+                text = match.group(0)
+                if tok_type == 'NEWLINE':
+                    line_num += 1
+                    line_start = match.end()
+                elif tok_type == 'SKIP':
+                    pass
+                elif tok_type == 'MISMATCH':
+                    raise RuntimeError(f'Unexpected character {text!r} at line {line_num}')
+                else:
+                    column = match.start() - line_start + 1
+                    tokens.append(Token(tok_type, text, line_num, column))
+                pos = match.end()
                 break
         if not match:
-            raise RuntimeError(f'Unexpected character: {text[pos]}')
-        typ, val = match
-        if typ == 'SKIP':
-            pass
-        elif typ == 'MISMATCH':
-            raise RuntimeError(f'Unexpected token: {val}')
-        else:
-            tokens.append((typ, val))
-        pos = m.end()
+            raise RuntimeError(f'Illegal character at position {pos}')
     return tokens
+
+if __name__ == '__main__':
+    code = 'x = 3 + 4 * (2 - 1)\n'
+    for t in lex(code):
+        print(t)
