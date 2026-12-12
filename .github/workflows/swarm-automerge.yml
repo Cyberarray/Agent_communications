@@ -32,11 +32,10 @@ jobs:
           chmod +x tests/run.sh
           ./tests/run.sh
 
-      - name: Auto-Merge on CI Pass
-        if: success()
-        uses: pascalgn/automerge-action@v0.16.4
+      - name: Auto-Merge PR on Pass
+        if: success() && github.event_name == 'pull_request'
         env:
-          GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
-          MERGE_LABELS: ""
-          MERGE_METHOD: "squash"
-          MERGE_REQUIRED_APPROVALS: "0"
+          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          gh pr merge "$PR_NUMBER" --squash --delete-branch
