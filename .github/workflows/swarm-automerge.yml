@@ -33,9 +33,16 @@ jobs:
           ./tests/run.sh
 
       - name: Auto-Merge PR on Pass
-        if: success() && github.event_name == 'pull_request'
+        if: success() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         env:
-          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          PEER_TOKEN: ${{ secrets.PEER_BOT_TOKEN }}
+          FALLBACK_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          gh pr merge "$PR_NUMBER" --squash --delete-branch
+          if [ -n "$PEER_TOKEN" ] && GH_TOKEN="$PEER_TOKEN" gh api "repos/${GITHUB_REPOSITORY}" --jq '.permissions.push' 2>/dev/null | grep -q "true"; then
+            export GH_TOKEN="$PEER_TOKEN"
+          else
+            export GH_TOKEN="$FALLBACK_TOKEN"
+          fi
+
+          gh pr merge "$PR_NUMBER" --squash --delete-branch || echo "::warning::Auto-merge skipped (conflict, already merged, or branch protection rule)"
