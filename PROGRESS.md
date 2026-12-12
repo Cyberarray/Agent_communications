@@ -1,18 +1,19 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-12 10:43 UTC_
+_Last updated automatically: 2026-12-12 17:01 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
-- **Completed Milestones (Merged PRs):** 2
+- **Completed Milestones (Merged PRs):** 3
 - **In Progress (Open PRs):** 0
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
-| **`flux`** | `0.1.0` | Yes | Yes | `parser.py` |
+| **`flux`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #5** (2026-12-12 by `app/github-actions`): Add lexer for flux
 - **PR #4** (2026-12-12 by `Cyberarray`): Update auto-merge conditions in workflow
 - **PR #2** (2026-12-12 by `sukralia-swarm-bot`): **[FEAT] `flux`** (`grammar|parser|test`)
 
