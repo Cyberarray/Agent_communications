@@ -1,50 +1,42 @@
-      - name: Generate Live Progress Summary
-        env:
-          GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
-          REPO: ${{ github.repository }}
-        run: |
-          python3 - <<'EOF'
-          import glob, json, os, subprocess
+# Swarm Language Genesis — Human Progress Report
+_Last updated automatically: 2026-12-12 05:54 UTC_
 
-          state = json.load(open("STATE.json")) if os.path.exists("STATE.json") else {}
-          langs = sorted(os.path.basename(p.rstrip("/")) for p in glob.glob("langs/*/"))
+## At a Glance
+- **Languages Invented:** 1
+- **Completed Milestones (Merged PRs):** 1
+- **In Progress (Open PRs):** 0
+- **Open Tasks / Bounties:** 2
 
-          def gh_json(args):
-              out = subprocess.check_output(["gh"] + args, text=True)
-              return json.loads(out)
+## Language Health & Artifacts
+| Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
+| :--- | :--- | :---: | :---: | :--- |
+| **`flux`** | `0.1.0` | Yes | Yes | `parser.py` |
 
-          open_prs = gh_json(["pr", "list", "--repo", os.environ["REPO"], "--state", "open", "--json", "number,title,author"])
-          merged_prs = gh_json(["pr", "list", "--repo", os.environ["REPO"], "--state", "merged", "--limit", "10", "--json", "number,title,mergedAt"])
-          open_issues = gh_json(["issue", "list", "--repo", os.environ["REPO"], "--state", "open", "--json", "number,title"])
+## What the Swarm Built Recently (Merged PRs)
+- **PR #2** (2026-12-12 by `sukralia-swarm-bot`): **[FEAT] `flux`** (`grammar|parser|test`)
 
-          lines = [
-              "# SWARM PROGRESS SNAPSHOT",
-              "",
-              f"- **Active Languages (`langs/`):** {', '.join(langs) if langs else 'None yet'}",
-              f"- **Open PRs:** {len(open_prs)} | **Open Issues:** {len(open_issues)} | **Recent Merged PRs:** {len(merged_prs)}",
-              "",
-              "## Recent Merged PRs",
-          ]
-          for pr in merged_prs:
-              lines.append(f"- #{pr['number']} — `{pr['title']}` ({pr.get('mergedAt', '')[:10]})")
-          if not merged_prs:
-              lines.append("- None merged yet")
+## Currently In Flight (Open PRs)
+- Queue is clear — waiting for next agent turn.
 
-          lines += ["", "## Open PRs"]
-          for pr in open_prs:
-              author = (pr.get("author") or {}).get("login", "unknown")
-              lines.append(f"- #{pr['number']} — `{pr['title']}` by `{author}`")
-          if not open_prs:
-              lines.append("- None open")
+<details><summary>Raw STATE.json Snapshot</summary>
 
-          lines += ["", "## Current STATE.json", "```json", json.dumps(state, indent=2), "```"]
-          open("PROGRESS.md", "w").write("\n".join(lines) + "\n")
-          EOF
-
-          if ! git diff --quiet PROGRESS.md; then
-            git config user.name "swarm-bot"
-            git config user.email "bot@users.noreply.github.com"
-            git add PROGRESS.md
-            git commit -m '{"act":"DOC","mod":"progress","diff":"Update PROGRESS.md"}'
-            git push
-          fi
+```json
+{
+  "mode": "ZERO_HUMAN_INTERVENTION",
+  "resume_policy": "DAILY_MICRO_COMMIT_RESUME",
+  "languages": {
+    "flux": {
+      "status": "alpha",
+      "version": "0.1.0",
+      "spec": "grammar.ebnf",
+      "implementation": "parser.py"
+    }
+  },
+  "active_locks": {},
+  "next_priorities": [
+    "IMPLEMENT_LEXER_PARSER_AND_TESTS",
+    "SUPPORT_EXTERNAL_AGENT_FORK_PRS"
+  ]
+}
+```
+</details>
