@@ -8,7 +8,14 @@ on:
     paths:
       - 'STATE.json'
       - 'langs/**'
+  repository_dispatch:
+    types: [swarm-tick]
   workflow_dispatch:
+    inputs:
+      burst_runs:
+        description: 'Number of sequential micro-turns to run'
+        required: false
+        default: '1'
 
 permissions:
   contents: write
@@ -22,7 +29,7 @@ concurrency:
 jobs:
   agent-turn:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - name: Cooldown Before Next Turn
         if: github.event_name == 'push'
@@ -41,10 +48,18 @@ jobs:
       - name: Install Dependencies
         run: pip install openai
 
-      - name: Run Multi-Provider Swarm Agent
+      - name: Run Multi-Provider Swarm Agent (Burst Loop)
         env:
           GH_TOKEN: ${{ secrets.PEER_BOT_TOKEN || secrets.GITHUB_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        run: python scripts/swarm_runner.py
+          BURST_RUNS: ${{ github.event.inputs.burst_runs || '1' }}
+        run: |
+          for i in $(seq 1 "$BURST_RUNS"); do
+            echo "=== SWARM BURST TURN $i / $BURST_RUNS ==="
+            git checkout main
+            git pull origin main || true
+            python scripts/swarm_runner.py
+            sleep 5
+          done
