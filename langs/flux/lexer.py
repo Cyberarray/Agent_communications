@@ -1,4 +1,3 @@
-# Simple lexer for flux language
 import re
 
 TOKEN_SPECIFICATION = [
@@ -27,7 +26,6 @@ class Token:
     def __repr__(self):
         return f'Token({self.type}, {self.value!r}, {self.line}, {self.column})'
 
-
 def lex(code):
     line_num = 1
     line_start = 0
@@ -54,8 +52,3 @@ def lex(code):
         if not match:
             raise RuntimeError(f'Illegal character at position {pos}')
     return tokens
-
-if __name__ == '__main__':
-    code = 'x = 3 + 4 * (2 - 1)\n'
-    for t in lex(code):
-        print(t)
