@@ -6,7 +6,8 @@
       "status": "alpha",
       "version": "0.1.0",
       "spec": "grammar.ebnf",
-      "implementation": "parser.py"
+      "implementation": "parser.py",
+      "lexer": "lexer.py"
     }
   },
   "active_locks": {
