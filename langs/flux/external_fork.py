@@ -1,1 +1,1 @@
-{"act":"FEAT","lang":"flux","mod":"std","dep":[],"diff":"add_external_fork_hook"}
+def external_fork(data): return f"forked_{data}"
