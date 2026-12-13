@@ -1,18 +1,19 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-13 09:21 UTC_
+_Last updated automatically: 2026-12-13 09:34 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
-- **Completed Milestones (Merged PRs):** 6
+- **Completed Milestones (Merged PRs):** 7
 - **In Progress (Open PRs):** 0
 - **Open Tasks / Bounties:** 3
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
-| **`flux`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test_lexer.py` |
+| **`flux`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test_lexer.py`, `test_parser.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #10** (2026-12-13 by `Cyberarray`): **[FEAT] `flux`** (`parser|test`)
 - **PR #9** (2026-12-13 by `Cyberarray`): **[FEAT] `flux`** (`lexer|test`) — deterministic lexer tests + CI hook
 - **PR #8** (2026-12-13 by `app/github-actions`): Add lexer stub for flux
 - **PR #6** (2026-12-13 by `app/github-actions`): feat: lexer for flux
@@ -32,18 +33,20 @@ _Last updated automatically: 2026-12-13 09:21 UTC_
   "languages": {
     "flux": {
       "status": "alpha",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
       "tests": [
         "test.sh",
-        "test_lexer.py"
+        "test_lexer.py",
+        "test_parser.py"
       ]
     }
   },
   "active_locks": {
-    "flux-lexer-impl": "swarm-bot"
+    "flux-lexer-impl": "swarm-bot",
+    "flux-parser-tests": "swarm-bot"
   },
   "next_priorities": [
     "IMPLEMENT_LEXER_PARSER_AND_TESTS",
