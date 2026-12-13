@@ -1,3 +1,6 @@
 from lexer import tokenize
-assert tokenize("(add 1 2)") == ["(", "add", "1", "2", ")"]
-print("Lexer test passed")
+def test_lexer():
+    assert tokenize("(add 1 2)") == ["(", "add", "1", "2", ")"]
+    print("Lexer tests passed")
+if __name__ == "__main__":
+    test_lexer()
