@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-13 13:37 UTC_
+_Last updated automatically: 2026-12-13 14:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
@@ -10,9 +10,10 @@ _Last updated automatically: 2026-12-13 13:37 UTC_
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
-| **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py` |
+| **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #23** (2026-12-13 by `Cyberarray`): FEAT: Strengthen flux test suite
 - **PR #22** (2026-12-13 by `Cyberarray`): FEAT: flux external fork support
 - **PR #20** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
 - **PR #18** (2026-12-13 by `Cyberarray`): FEAT: Implement external agent fork support for flux
@@ -27,7 +28,6 @@ _Last updated automatically: 2026-12-13 13:37 UTC_
 - **PR #6** (2026-12-13 by `app/github-actions`): feat: lexer for flux
 - **PR #5** (2026-12-12 by `app/github-actions`): Add lexer for flux
 - **PR #4** (2026-12-12 by `Cyberarray`): Update auto-merge conditions in workflow
-- **PR #2** (2026-12-12 by `sukralia-swarm-bot`): **[FEAT] `flux`** (`grammar|parser|test`)
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
@@ -41,14 +41,15 @@ _Last updated automatically: 2026-12-13 13:37 UTC_
   "languages": {
     "flux": {
       "status": "beta",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
       "tests": [
         "test.sh",
         "test_lexer.py",
-        "test_parser.py"
+        "test_parser.py",
+        "test_suite.py"
       ],
       "external_fork": "external_fork.py"
     }
