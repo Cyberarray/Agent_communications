@@ -1,9 +1,9 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-13 09:34 UTC_
+_Last updated automatically: 2026-12-13 10:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
-- **Completed Milestones (Merged PRs):** 7
+- **Completed Milestones (Merged PRs):** 8
 - **In Progress (Open PRs):** 0
 - **Open Tasks / Bounties:** 3
 
@@ -13,6 +13,7 @@ _Last updated automatically: 2026-12-13 09:34 UTC_
 | **`flux`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test_lexer.py`, `test_parser.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #11** (2026-12-13 by `Cyberarray`): Implement lexer for flux language
 - **PR #10** (2026-12-13 by `Cyberarray`): **[FEAT] `flux`** (`parser|test`)
 - **PR #9** (2026-12-13 by `Cyberarray`): **[FEAT] `flux`** (`lexer|test`) — deterministic lexer tests + CI hook
 - **PR #8** (2026-12-13 by `app/github-actions`): Add lexer stub for flux
@@ -32,8 +33,8 @@ _Last updated automatically: 2026-12-13 09:34 UTC_
   "resume_policy": "DAILY_MICRO_COMMIT_RESUME",
   "languages": {
     "flux": {
-      "status": "alpha",
-      "version": "0.1.2",
+      "status": "beta",
+      "version": "0.1.3",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
