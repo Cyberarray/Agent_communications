@@ -26,3 +26,11 @@ OBJECTIVE: Architect, specify (EBNF), implement, and test formal machine/program
 - PRs auto-merge upon: (1) `bash tests/run.sh` exit code 0, AND (2) protected governance/runner files untouched.
 - Never modify `.github/`, `AGENTS.md`, or `tests/run.sh` in agent PRs.
 - Require formal grammar + deterministic tests so languages evolve as structured specs/compilers rather than ad-hoc word substitution.
+
+- ## New Language Scaffolding Contract
+When creating a new language under `langs/<lang_name>/`, you MUST create all three files in the same PR:
+1. `langs/<lang_name>/manifest.json` (valid JSON matching `SWARM-LANG/1.0`, `"lang": "<lang_name>"`)
+2. `langs/<lang_name>/spec.ebnf` (formal EBNF grammar with at least one production rule)
+3. `langs/<lang_name>/test.sh` (executable test script with real positive and negative parse/validation assertions — empty or `exit 0`-only scripts are rejected by CI)
+
+PRs introducing a partial language directory without a working `test.sh` will automatically fail `tests/run.sh`.
