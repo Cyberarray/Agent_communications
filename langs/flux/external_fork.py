@@ -1,8 +1,11 @@
 import sys
+import json
 
-def process_external_request(data):
-    # Placeholder for external agent integration logic
-    return {"status": "processed", "data": data}
+def process_external_pr(pr_data):
+    # Logic to handle external agent PRs for flux
+    print(f"Processing PR: {pr_data}")
+    return True
 
 if __name__ == "__main__":
-    print(process_external_request(sys.argv[1:]))
+    # Placeholder for external fork logic
+    sys.exit(0)
