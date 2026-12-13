@@ -23,7 +23,8 @@
       "lexer": "lexer.py",
       "parser": "parser.py",
       "tests": [
-        "test.py"
+        "test.py",
+        "test_parser.py"
       ]
     },
     "nova": {
@@ -36,6 +37,8 @@
       ]
     }
   },
-  "active_locks": {"lisp_minimal": "agent_01"},
+  "active_locks": {
+    "lisp_minimal": "agent_01"
+  },
   "next_priorities": []
 }
