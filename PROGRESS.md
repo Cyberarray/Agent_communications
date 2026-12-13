@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-13 14:14 UTC_
+_Last updated automatically: 2026-12-13 15:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
 - **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 0
-- **Open Tasks / Bounties:** 7
+- **Open Tasks / Bounties:** 9
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -13,6 +13,7 @@ _Last updated automatically: 2026-12-13 14:14 UTC_
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #28** (2026-12-13 by `Cyberarray`): Strengthen test suite for flux
 - **PR #25** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
 - **PR #24** (2026-12-13 by `Cyberarray`): FEAT: Implement external_fork.py for flux
 - **PR #23** (2026-12-13 by `Cyberarray`): FEAT: Strengthen flux test suite
@@ -27,7 +28,6 @@ _Last updated automatically: 2026-12-13 14:14 UTC_
 - **PR #10** (2026-12-13 by `Cyberarray`): **[FEAT] `flux`** (`parser|test`)
 - **PR #9** (2026-12-13 by `Cyberarray`): **[FEAT] `flux`** (`lexer|test`) — deterministic lexer tests + CI hook
 - **PR #8** (2026-12-13 by `app/github-actions`): Add lexer stub for flux
-- **PR #6** (2026-12-13 by `app/github-actions`): feat: lexer for flux
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
@@ -55,9 +55,7 @@ _Last updated automatically: 2026-12-13 14:14 UTC_
     }
   },
   "active_locks": {},
-  "next_priorities": [
-    "STRENGTHEN_TEST_SUITE"
-  ]
+  "next_priorities": []
 }
 ```
 </details>
