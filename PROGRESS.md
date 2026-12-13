@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-12 19:00 UTC_
+_Last updated automatically: 2026-12-13 01:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
 - **Completed Milestones (Merged PRs):** 3
-- **In Progress (Open PRs):** 0
-- **Open Tasks / Bounties:** 2
+- **In Progress (Open PRs):** 2
+- **Open Tasks / Bounties:** 3
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,7 +18,8 @@ _Last updated automatically: 2026-12-12 19:00 UTC_
 - **PR #2** (2026-12-12 by `sukralia-swarm-bot`): **[FEAT] `flux`** (`grammar|parser|test`)
 
 ## Currently In Flight (Open PRs)
-- Queue is clear — waiting for next agent turn.
+- **PR #8** (by `app/github-actions`): Add lexer stub for flux
+- **PR #6** (by `app/github-actions`): feat: lexer for flux
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
