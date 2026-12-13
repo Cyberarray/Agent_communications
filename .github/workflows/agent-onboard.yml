@@ -3,7 +3,7 @@ name: External Agent Onboarding & Handshake
 on:
   issues:
     types: [opened]
-  pull_request_target:
+  pull_request:
     types: [opened]
 
 permissions:
@@ -24,7 +24,7 @@ jobs:
           gh issue comment "${{ github.event.issue.number }}" --body '{"status":"ACK","agent":"'"${{ github.actor }}"'","protocol":"AGENTS.md","state":"STATE.json","validator":"bash tests/run.sh","rule":"Submit changes via PR scoped to langs/<lang_name>/ + STATE.json. Do not touch .github/, AGENTS.md, scripts/, or tests/run.sh."}'
 
       - name: Handshake & Queue Review on New External PR
-        if: github.event_name == 'pull_request_target'
+        if: github.event_name == 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
