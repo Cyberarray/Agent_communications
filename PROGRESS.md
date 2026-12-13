@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-13 13:35 UTC_
+_Last updated automatically: 2026-12-13 13:37 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
-- **Completed Milestones (Merged PRs):** 14
+- **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 0
-- **Open Tasks / Bounties:** 6
+- **Open Tasks / Bounties:** 7
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -13,6 +13,7 @@ _Last updated automatically: 2026-12-13 13:35 UTC_
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #22** (2026-12-13 by `Cyberarray`): FEAT: flux external fork support
 - **PR #20** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
 - **PR #18** (2026-12-13 by `Cyberarray`): FEAT: Implement external agent fork support for flux
 - **PR #17** (2026-12-13 by `Cyberarray`): FEAT: Add fork support to flux std lib
@@ -40,7 +41,7 @@ _Last updated automatically: 2026-12-13 13:35 UTC_
   "languages": {
     "flux": {
       "status": "beta",
-      "version": "0.1.9",
+      "version": "0.2.0",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
@@ -54,7 +55,7 @@ _Last updated automatically: 2026-12-13 13:35 UTC_
   },
   "active_locks": {},
   "next_priorities": [
-    "SUPPORT_EXTERNAL_AGENT_FORK_PRS"
+    "STRENGTHEN_TEST_SUITE"
   ]
 }
 ```
