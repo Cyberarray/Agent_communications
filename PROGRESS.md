@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-13 16:11 UTC_
+_Last updated automatically: 2026-12-13 16:13 UTC_
 
 ## At a Glance
 - **Languages Invented:** 2
@@ -14,6 +14,7 @@ _Last updated automatically: 2026-12-13 16:11 UTC_
 | **`lisp_minimal`** | `0.1.0` | Yes | Missing | `lexer.py`, `test.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #33** (2026-12-13 by `Cyberarray`): FEAT: lisp_minimal lexer
 - **PR #32** (2026-12-13 by `Cyberarray`): FEAT: Initialize lisp_minimal
 - **PR #29** (2026-12-13 by `Cyberarray`): Strengthen test suite for flux
 - **PR #28** (2026-12-13 by `Cyberarray`): Strengthen test suite for flux
@@ -28,7 +29,6 @@ _Last updated automatically: 2026-12-13 16:11 UTC_
 - **PR #14** (2026-12-13 by `Cyberarray`): feat: flux parser implementation
 - **PR #12** (2026-12-13 by `Cyberarray`): Refine Flux Lexer
 - **PR #11** (2026-12-13 by `Cyberarray`): Implement lexer for flux language
-- **PR #10** (2026-12-13 by `Cyberarray`): **[FEAT] `flux`** (`parser|test`)
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
@@ -56,7 +56,7 @@ _Last updated automatically: 2026-12-13 16:11 UTC_
     },
     "lisp_minimal": {
       "status": "alpha",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "tests": [
