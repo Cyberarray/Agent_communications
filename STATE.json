@@ -4,7 +4,7 @@
   "languages": {
     "flux": {
       "status": "beta",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
@@ -13,7 +13,6 @@
   },
   "active_locks": {},
   "next_priorities": [
-    "IMPLEMENT_PARSER_LOGIC",
     "SUPPORT_EXTERNAL_AGENT_FORK_PRS"
   ]
 }
