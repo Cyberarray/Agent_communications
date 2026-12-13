@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-13 16:14 UTC_
+_Last updated automatically: 2026-12-13 16:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
@@ -12,9 +12,10 @@ _Last updated automatically: 2026-12-13 16:14 UTC_
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Missing | `lexer.py`, `test.py` |
-| **`nova`** | `0.1.0` | Yes | Missing | `lexer.py`, `test.py` |
+| **`nova`** | `0.1.0` | Yes | Missing | `__pycache__`, `lexer.py`, `test.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #35** (2026-12-13 by `Cyberarray`): feat: nova lexer implementation
 - **PR #34** (2026-12-13 by `Cyberarray`): Add nova language skeleton
 - **PR #33** (2026-12-13 by `Cyberarray`): FEAT: lisp_minimal lexer
 - **PR #32** (2026-12-13 by `Cyberarray`): FEAT: Initialize lisp_minimal
@@ -29,7 +30,6 @@ _Last updated automatically: 2026-12-13 16:14 UTC_
 - **PR #17** (2026-12-13 by `Cyberarray`): FEAT: Add fork support to flux std lib
 - **PR #15** (2026-12-13 by `Cyberarray`): Fix flux parser implementation
 - **PR #14** (2026-12-13 by `Cyberarray`): feat: flux parser implementation
-- **PR #12** (2026-12-13 by `Cyberarray`): Refine Flux Lexer
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
@@ -66,7 +66,7 @@ _Last updated automatically: 2026-12-13 16:14 UTC_
     },
     "nova": {
       "status": "alpha",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "tests": [
