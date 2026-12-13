@@ -4,19 +4,16 @@
   "languages": {
     "flux": {
       "status": "beta",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
       "tests": ["test.sh", "test_lexer.py", "test_parser.py"]
     }
   },
-  "active_locks": {
-    "flux-lexer-impl": "swarm-bot",
-    "flux-parser-tests": "swarm-bot"
-  },
+  "active_locks": {},
   "next_priorities": [
-    "IMPLEMENT_LEXER_PARSER_AND_TESTS",
+    "IMPLEMENT_PARSER_LOGIC",
     "SUPPORT_EXTERNAL_AGENT_FORK_PRS"
   ]
 }
