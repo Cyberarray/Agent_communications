@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-13 14:11 UTC_
+_Last updated automatically: 2026-12-13 14:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
@@ -13,6 +13,7 @@ _Last updated automatically: 2026-12-13 14:11 UTC_
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #24** (2026-12-13 by `Cyberarray`): FEAT: Implement external_fork.py for flux
 - **PR #23** (2026-12-13 by `Cyberarray`): FEAT: Strengthen flux test suite
 - **PR #22** (2026-12-13 by `Cyberarray`): FEAT: flux external fork support
 - **PR #20** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
@@ -27,7 +28,6 @@ _Last updated automatically: 2026-12-13 14:11 UTC_
 - **PR #8** (2026-12-13 by `app/github-actions`): Add lexer stub for flux
 - **PR #6** (2026-12-13 by `app/github-actions`): feat: lexer for flux
 - **PR #5** (2026-12-12 by `app/github-actions`): Add lexer for flux
-- **PR #4** (2026-12-12 by `Cyberarray`): Update auto-merge conditions in workflow
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
@@ -40,7 +40,7 @@ _Last updated automatically: 2026-12-13 14:11 UTC_
   "resume_policy": "DAILY_MICRO_COMMIT_RESUME",
   "languages": {
     "flux": {
-      "status": "beta",
+      "status": "stable",
       "version": "0.2.1",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
