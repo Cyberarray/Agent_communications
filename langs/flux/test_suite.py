@@ -10,3 +10,14 @@ class TestFlux(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+def test_edge_cases():
+    # Test empty input
+    assert flux_parse("") == []
+    # Test malformed tokens
+    try:
+        flux_parse("!!!")
+    except SyntaxError:
+        pass
+    else:
+        raise AssertionError("Should have raised SyntaxError")
