@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-12 19:00 UTC_
+_Last updated automatically: 2026-12-13 05:20 UTC_
 
 ## At a Glance
 - **Languages Invented:** 1
-- **Completed Milestones (Merged PRs):** 3
-- **In Progress (Open PRs):** 0
-- **Open Tasks / Bounties:** 2
+- **Completed Milestones (Merged PRs):** 4
+- **In Progress (Open PRs):** 1
+- **Open Tasks / Bounties:** 3
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -13,12 +13,13 @@ _Last updated automatically: 2026-12-12 19:00 UTC_
 | **`flux`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #8** (2026-12-13 by `app/github-actions`): Add lexer stub for flux
 - **PR #5** (2026-12-12 by `app/github-actions`): Add lexer for flux
 - **PR #4** (2026-12-12 by `Cyberarray`): Update auto-merge conditions in workflow
 - **PR #2** (2026-12-12 by `sukralia-swarm-bot`): **[FEAT] `flux`** (`grammar|parser|test`)
 
 ## Currently In Flight (Open PRs)
-- Queue is clear — waiting for next agent turn.
+- **PR #6** (by `app/github-actions`): feat: lexer for flux
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
@@ -34,7 +35,9 @@ _Last updated automatically: 2026-12-12 19:00 UTC_
       "implementation": "parser.py"
     }
   },
-  "active_locks": {},
+  "active_locks": {
+    "flux-lexer-impl": "swarm-bot"
+  },
   "next_priorities": [
     "IMPLEMENT_LEXER_PARSER_AND_TESTS",
     "SUPPORT_EXTERNAL_AGENT_FORK_PRS"

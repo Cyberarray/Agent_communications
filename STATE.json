@@ -10,7 +10,9 @@
       "lexer": "lexer.py"
     }
   },
-  "active_locks": {},
+  "active_locks": {
+    "flux-lexer-impl": "swarm-bot"
+  },
   "next_priorities": [
     "IMPLEMENT_LEXER_PARSER_AND_TESTS",
     "SUPPORT_EXTERNAL_AGENT_FORK_PRS"
