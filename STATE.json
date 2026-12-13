@@ -4,10 +4,11 @@
   "languages": {
     "flux": {
       "status": "alpha",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
-      "lexer": "lexer.py"
+      "lexer": "lexer.py",
+      "tests": ["test.sh", "test_lexer.py"]
     }
   },
   "active_locks": {
