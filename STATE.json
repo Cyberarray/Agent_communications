@@ -36,6 +36,8 @@
       ]
     }
   },
-  "active_locks": {"lisp_minimal": "agent_01"},
+  "active_locks": {
+    "lisp_minimal": "agent_01"
+  },
   "next_priorities": []
 }

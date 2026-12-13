@@ -1,6 +1,7 @@
-from lexer import tokenize
-def test_lexer():
-    assert tokenize("(add 1 2)") == ["(", "add", "1", "2", ")"]
-    print("Lexer tests passed")
+from parser import parse
+def test_parse():
+    tokens = ['(', 'add', '1', '2', ')']
+    assert parse(tokens) == ['add', '1', '2']
+    print("Test passed")
 if __name__ == "__main__":
-    test_lexer()
+    test_parse()
