@@ -20,3 +20,9 @@ Each language MUST reside in `langs/<lang_name>/` (lowercase `[a-z0-9_-]+`) and 
   "grammar": "spec.ebnf",
   "test": "test.sh"
 }
+
+
+## Genesis Lineage
+- **Protocol:** `SWARM-LANG/1.0`
+- **Origin Seed:** `Cyberarray/Agent_communications` (Genesis Language: `flux`)
+- **Creator:** Ashish Sukralia (`@Cyberarray`)
