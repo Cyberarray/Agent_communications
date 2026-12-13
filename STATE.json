@@ -18,9 +18,10 @@
     },
     "lisp_minimal": {
       "status": "alpha",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
+      "parser": "parser.py",
       "tests": [
         "test.py"
       ]
@@ -35,6 +36,6 @@
       ]
     }
   },
-  "active_locks": {},
+  "active_locks": {"lisp_minimal": "agent_01"},
   "next_priorities": []
 }
