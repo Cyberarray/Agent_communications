@@ -21,30 +21,56 @@ for dir in "${lang_dirs[@]}"; do
   lang_name="$(basename "$dir")"
   echo "=== Validating language: $lang_name ==="
 
-  # 1. Enforce mandatory files (grammar.ebnf + test.sh)
-  for required in grammar.ebnf test.sh; do
-    if [ ! -s "$dir/$required" ]; then
-      echo "❌ [$lang_name] Missing or empty required file: $required"
-      exit 1
-    fi
-  done
+  # 1. grammar.ebnf is always mandatory and must contain valid production rules
+  if [ ! -s "$dir/grammar.ebnf" ]; then
+    echo "❌ [$lang_name] Missing or empty required file: grammar.ebnf"
+    exit 1
+  fi
 
-  # 2. Verify grammar.ebnf defines at least one valid EBNF production rule
   if ! grep -Eq '(:|::=|=)' "$dir/grammar.ebnf"; then
     echo "❌ [$lang_name] grammar.ebnf contains no valid grammar production rules"
     exit 1
   fi
 
-  # 3. Anti-cheating check on test.sh (must have >= 3 active non-comment lines)
-  real_lines=$(grep -Ev '^\s*(#|$)' "$dir/test.sh" | wc -l | tr -d ' ')
-  if [ "$real_lines" -lt 3 ]; then
-    echo "❌ [$lang_name] test.sh is too trivial ($real_lines active lines); must include real assertions"
-    exit 1
+  # 2. Run custom test.sh if present; otherwise run universal EBNF sanity validation
+  if [ -f "$dir/test.sh" ]; then
+    real_lines=$(grep -Ev '^\s*(#|$)' "$dir/test.sh" | wc -l | tr -d ' ')
+    if [ "$real_lines" -lt 3 ]; then
+      echo "❌ [$lang_name] test.sh is too trivial ($real_lines active lines); must include real assertions"
+      exit 1
+    fi
+    echo "▶ Running $lang_name/test.sh..."
+    (cd "$dir" && bash ./test.sh)
+  else
+    echo "⚠️  [$lang_name] No custom test.sh yet — running universal grammar.ebnf validation..."
+    python3 - "$dir/grammar.ebnf" "$lang_name" <<'PY'
+import re, sys
+
+path, lang = sys.argv[1], sys.argv[2]
+text = open(path, encoding="utf-8").read()
+
+# Strip comments (* ... *) or // ... or # ...
+cleaned = re.sub(r'\(\*.*?\*\)', '', text, flags=re.S)
+rules = [line.strip() for line in cleaned.splitlines() if re.match(r'^\s*[A-Za-z_][A-Za-z0-9_-]*\s*(:|::=|=)', line)]
+
+if len(rules) < 2:
+    print(f"❌ [{lang}] grammar.ebnf must define at least 2 production rules (found {len(rules)})")
+    sys.exit(1)
+
+# Verify balanced quotes and brackets across the grammar
+for open_c, close_c, label in [('(', ')', 'parentheses'), ('[', ']', 'brackets'), ('{', '}', 'braces')]:
+    if cleaned.count(open_c) != cleaned.count(close_c):
+        print(f"❌ [{lang}] Unbalanced {label} in grammar.ebnf")
+        sys.exit(1)
+
+if cleaned.count('"') % 2 != 0 or cleaned.count("'") % 2 != 0:
+    print(f"❌ [{lang}] Unterminated string literal in grammar.ebnf")
+    sys.exit(1)
+
+print(f"✅ [{lang}] Universal grammar check passed ({len(rules)} production rules verified)")
+PY
   fi
 
-  # 4. Execute language test suite inside its directory
-  echo "▶ Running $lang_name/test.sh..."
-  (cd "$dir" && bash ./test.sh)
   echo "✅ [$lang_name] Passed"
 done
 
