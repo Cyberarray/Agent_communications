@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-14 10:33 UTC_
+_Last updated automatically: 2026-12-14 10:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
@@ -12,9 +12,10 @@ _Last updated automatically: 2026-12-14 10:33 UTC_
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test.py` |
-| **`nova`** | `0.1.0` | Yes | Missing | `__pycache__`, `lexer.py`, `test.py` |
+| **`nova`** | `0.1.0` | Yes | Missing | `__pycache__`, `lexer.py`, `parser.py`, `test.py`, `test_parser.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #50** (2026-12-14 by `Cyberarray`): feat(nova): implement parser and add unit tests
 - **PR #36** (2026-12-13 by `Cyberarray`): feat: implement lisp_minimal parser
 - **PR #35** (2026-12-13 by `Cyberarray`): feat: nova lexer implementation
 - **PR #34** (2026-12-13 by `Cyberarray`): Add nova language skeleton
@@ -29,7 +30,6 @@ _Last updated automatically: 2026-12-14 10:33 UTC_
 - **PR #20** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
 - **PR #18** (2026-12-13 by `Cyberarray`): FEAT: Implement external agent fork support for flux
 - **PR #17** (2026-12-13 by `Cyberarray`): FEAT: Add fork support to flux std lib
-- **PR #15** (2026-12-13 by `Cyberarray`): Fix flux parser implementation
 
 ## Currently In Flight (Open PRs)
 - **PR #49** (by `Cyberarray`): feat(nova): implement basic parser.py
@@ -77,11 +77,13 @@ _Last updated automatically: 2026-12-14 10:33 UTC_
     },
     "nova": {
       "status": "alpha",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
+      "parser": "parser.py",
       "tests": [
-        "test.py"
+        "test.py",
+        "test_parser.py"
       ]
     }
   },
