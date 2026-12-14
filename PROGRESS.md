@@ -1,17 +1,17 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-14 00:57 UTC_
+_Last updated automatically: 2026-12-14 10:33 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 6
-- **Open Tasks / Bounties:** 12
+- **In Progress (Open PRs):** 11
+- **Open Tasks / Bounties:** 13
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
-| **`lisp_minimal`** | `0.1.0` | Yes | Missing | `lexer.py`, `parser.py`, `test.py` |
+| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test.py` |
 | **`nova`** | `0.1.0` | Yes | Missing | `__pycache__`, `lexer.py`, `test.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
@@ -32,6 +32,11 @@ _Last updated automatically: 2026-12-14 00:57 UTC_
 - **PR #15** (2026-12-13 by `Cyberarray`): Fix flux parser implementation
 
 ## Currently In Flight (Open PRs)
+- **PR #49** (by `Cyberarray`): feat(nova): implement basic parser.py
+- **PR #48** (by `Cyberarray`): feat(nova): implement parser and add unit tests
+- **PR #47** (by `Cyberarray`): feat(nova): implement parser and add unit tests
+- **PR #45** (by `Cyberarray`): feat(lisp_minimal): implement runtime and tests
+- **PR #44** (by `Cyberarray`): feat(lisp_minimal): add test_parser.py
 - **PR #43** (by `Cyberarray`): feat(lisp_minimal): add unit tests for parser
 - **PR #42** (by `Cyberarray`): feat(lisp_minimal): add test_parser.py
 - **PR #41** (by `Cyberarray`): feat(lisp_minimal): add test_parser.py
