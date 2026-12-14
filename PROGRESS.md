@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-14 11:51 UTC_
+_Last updated automatically: 2026-12-14 13:34 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 11
+- **In Progress (Open PRs):** 13
 - **Open Tasks / Bounties:** 13
 
 ## Language Health & Artifacts
@@ -32,6 +32,8 @@ _Last updated automatically: 2026-12-14 11:51 UTC_
 - **PR #20** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
 
 ## Currently In Flight (Open PRs)
+- **PR #54** (by `Cyberarray`): feat(lisp_minimal): add test.sh for automated validation
+- **PR #53** (by `Cyberarray`): feat(nova): add test.sh for automated validation
 - **PR #49** (by `Cyberarray`): feat(nova): implement basic parser.py
 - **PR #48** (by `Cyberarray`): feat(nova): implement parser and add unit tests
 - **PR #47** (by `Cyberarray`): feat(nova): implement parser and add unit tests
