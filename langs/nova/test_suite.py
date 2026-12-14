@@ -14,5 +14,10 @@ class TestNova(unittest.TestCase):
         result = evaluate(ast)
         self.assertEqual(result, 6)
 
+    def test_division(self):
+        ast = parse("10 / 2")
+        result = evaluate(ast)
+        self.assertEqual(result, 5)
+
 if __name__ == '__main__':
     unittest.main()
