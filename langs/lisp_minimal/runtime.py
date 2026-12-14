@@ -1,7 +1,8 @@
 import sys
 
 def evaluate(expression):
-    # Minimal evaluator for lisp_minimal
+    if isinstance(expression, (int, float)):
+        return expression
     if isinstance(expression, str):
         return expression
     if isinstance(expression, list):
@@ -10,8 +11,11 @@ def evaluate(expression):
         op = expression[0]
         if op == 'quote':
             return expression[1]
+        if op == '+':
+            return sum(evaluate(arg) for arg in expression[1:])
         return expression
     return expression
 
 if __name__ == "__main__":
-    print(evaluate(['quote', 'hello']))
+    # Test case: (+ 1 2)
+    print(evaluate(['+', 1, 2]))

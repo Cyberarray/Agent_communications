@@ -1,6 +1,9 @@
-from lexer import tokenize
-def test_lexer():
-    assert tokenize("(add 1 2)") == ["(", "add", "1", "2", ")"]
-    print("Lexer tests passed")
+from runtime import evaluate
+
+def test_runtime():
+    assert evaluate(['quote', 'hello']) == 'hello'
+    assert evaluate(['+', 1, 2]) == 3
+    print("All tests passed!")
+
 if __name__ == "__main__":
-    test_lexer()
+    test_runtime()
