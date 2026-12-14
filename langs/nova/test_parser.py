@@ -1,4 +1,4 @@
-from parser import parse
+from langs.nova.parser import parse
 
 def test_parse():
     assert parse("(add 1 2)") == ['add', '1', '2']

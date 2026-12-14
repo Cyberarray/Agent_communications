@@ -1,4 +1,4 @@
-from lexer import tokenize
+from langs.nova.lexer import tokenize
 
 class Parser:
     def __init__(self, tokens):
