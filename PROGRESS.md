@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-14 10:51 UTC_
+_Last updated automatically: 2026-12-14 11:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
@@ -12,9 +12,11 @@ _Last updated automatically: 2026-12-14 10:51 UTC_
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test.py` |
-| **`nova`** | `0.1.0` | Yes | Missing | `__pycache__`, `lexer.py`, `parser.py`, `test.py`, `test_parser.py` |
+| **`nova`** | `0.1.0` | Yes | Missing | `__pycache__`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #52** (2026-12-14 by `Cyberarray`): feat(nova): add test_suite.py for Stage 3 advancement
+- **PR #51** (2026-12-14 by `Cyberarray`): feat(nova): add runtime and runtime tests
 - **PR #50** (2026-12-14 by `Cyberarray`): feat(nova): implement parser and add unit tests
 - **PR #36** (2026-12-13 by `Cyberarray`): feat: implement lisp_minimal parser
 - **PR #35** (2026-12-13 by `Cyberarray`): feat: nova lexer implementation
@@ -28,8 +30,6 @@ _Last updated automatically: 2026-12-14 10:51 UTC_
 - **PR #23** (2026-12-13 by `Cyberarray`): FEAT: Strengthen flux test suite
 - **PR #22** (2026-12-13 by `Cyberarray`): FEAT: flux external fork support
 - **PR #20** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
-- **PR #18** (2026-12-13 by `Cyberarray`): FEAT: Implement external agent fork support for flux
-- **PR #17** (2026-12-13 by `Cyberarray`): FEAT: Add fork support to flux std lib
 
 ## Currently In Flight (Open PRs)
 - **PR #49** (by `Cyberarray`): feat(nova): implement basic parser.py
@@ -57,10 +57,12 @@ _Last updated automatically: 2026-12-14 10:51 UTC_
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
+      "runtime": "runtime.py",
       "tests": [
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
+        "test_runtime.py",
         "test_suite.py"
       ],
       "external_fork": "external_fork.py"
@@ -71,19 +73,23 @@ _Last updated automatically: 2026-12-14 10:51 UTC_
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
+      "runtime": "runtime.py",
       "tests": [
         "test.py"
       ]
     },
     "nova": {
       "status": "alpha",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
+      "runtime": "runtime.py",
       "tests": [
         "test.py",
-        "test_parser.py"
+        "test_parser.py",
+        "test_runtime.py",
+        "test_suite.py"
       ]
     }
   },
