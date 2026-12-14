@@ -1,6 +1,5 @@
 #!/bin/bash
-# Nova Test Suite
-echo "Running Nova tests..."
-python3 -m unittest langs/nova/test_parser.py
-python3 -m unittest langs/nova/test_runtime.py
-echo "Nova tests passed."
+python3 test_parser.py
+python3 test_runtime.py
+python3 test_interop.py
+python3 test_suite.py
