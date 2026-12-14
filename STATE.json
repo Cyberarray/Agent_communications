@@ -35,7 +35,7 @@
     },
     "nova": {
       "status": "alpha",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -54,5 +54,8 @@
     }
   },
   "active_locks": {},
-  "next_priorities": []
+  "next_priorities": [
+    "Improve Nova parser to support nested expressions",
+    "Implement interop for lisp_minimal"
+  ]
 }
