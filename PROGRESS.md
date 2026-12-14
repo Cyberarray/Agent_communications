@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-14 17:11 UTC_
+_Last updated automatically: 2026-12-14 17:32 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 19
+- **In Progress (Open PRs):** 20
 - **Open Tasks / Bounties:** 13
 
 ## Language Health & Artifacts
@@ -15,6 +15,7 @@ _Last updated automatically: 2026-12-14 17:11 UTC_
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #74** (2026-12-14 by `Cyberarray`): feat(nova): mature test_suite.py with additional assertions
 - **PR #72** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interop
 - **PR #71** (2026-12-14 by `Cyberarray`): feat(nova): improve interop test robustness
 - **PR #70** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interoperability
@@ -29,9 +30,9 @@ _Last updated automatically: 2026-12-14 17:11 UTC_
 - **PR #56** (2026-12-14 by `Cyberarray`): feat(lisp_minimal): add runtime and update test.sh
 - **PR #52** (2026-12-14 by `Cyberarray`): feat(nova): add test_suite.py for Stage 3 advancement
 - **PR #51** (2026-12-14 by `Cyberarray`): feat(nova): add runtime and runtime tests
-- **PR #50** (2026-12-14 by `Cyberarray`): feat(nova): implement parser and add unit tests
 
 ## Currently In Flight (Open PRs)
+- **PR #73** (by `Cyberarray`): feat(lisp_minimal): make test.sh robust with assertions
 - **PR #65** (by `Cyberarray`): fix(nova): fix import paths and finalize test suite
 - **PR #63** (by `Cyberarray`): feat(nova): make test.sh robust with assertions
 - **PR #60** (by `Cyberarray`): feat(nova): add test.sh for automated validation
