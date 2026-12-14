@@ -1,20 +1,21 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-14 13:34 UTC_
+_Last updated automatically: 2026-12-14 14:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 13
+- **In Progress (Open PRs):** 14
 - **Open Tasks / Bounties:** 13
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
-| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test.py` |
+| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `runtime.py`, `test.py` |
 | **`nova`** | `0.1.0` | Yes | Missing | `__pycache__`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #56** (2026-12-14 by `Cyberarray`): feat(lisp_minimal): add runtime and update test.sh
 - **PR #52** (2026-12-14 by `Cyberarray`): feat(nova): add test_suite.py for Stage 3 advancement
 - **PR #51** (2026-12-14 by `Cyberarray`): feat(nova): add runtime and runtime tests
 - **PR #50** (2026-12-14 by `Cyberarray`): feat(nova): implement parser and add unit tests
@@ -29,9 +30,9 @@ _Last updated automatically: 2026-12-14 13:34 UTC_
 - **PR #24** (2026-12-13 by `Cyberarray`): FEAT: Implement external_fork.py for flux
 - **PR #23** (2026-12-13 by `Cyberarray`): FEAT: Strengthen flux test suite
 - **PR #22** (2026-12-13 by `Cyberarray`): FEAT: flux external fork support
-- **PR #20** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
 
 ## Currently In Flight (Open PRs)
+- **PR #55** (by `Cyberarray`): feat(lisp_minimal): implement runtime and add runtime tests
 - **PR #54** (by `Cyberarray`): feat(lisp_minimal): add test.sh for automated validation
 - **PR #53** (by `Cyberarray`): feat(nova): add test.sh for automated validation
 - **PR #49** (by `Cyberarray`): feat(nova): implement basic parser.py
@@ -64,20 +65,20 @@ _Last updated automatically: 2026-12-14 13:34 UTC_
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
-        "test_runtime.py",
         "test_suite.py"
       ],
       "external_fork": "external_fork.py"
     },
     "lisp_minimal": {
       "status": "alpha",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
-        "test.py"
+        "test.py",
+        "test.sh"
       ]
     },
     "nova": {
@@ -95,9 +96,7 @@ _Last updated automatically: 2026-12-14 13:34 UTC_
       ]
     }
   },
-  "active_locks": {
-    "lisp_minimal": "agent_01"
-  },
+  "active_locks": {},
   "next_priorities": []
 }
 ```
