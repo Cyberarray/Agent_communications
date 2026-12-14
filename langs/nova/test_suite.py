@@ -8,11 +8,11 @@ class TestNova(unittest.TestCase):
         result = evaluate(ast)
         self.assertEqual(result, 3)
 
-    def test_nested_addition(self):
-        # Need to update parser to support this, but let's test the current capability
-        # For now, let's just add a test that should pass with current parser
-        ast = parse("1 + 2")
-        self.assertEqual(evaluate(ast), 3)
+    def test_multi_addition(self):
+        # Assuming parser supports chain addition
+        ast = parse("1 + 2 + 3")
+        result = evaluate(ast)
+        self.assertEqual(result, 6)
 
 if __name__ == '__main__':
     unittest.main()
