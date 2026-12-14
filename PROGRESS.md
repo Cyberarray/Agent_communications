@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-14 16:16 UTC_
+_Last updated automatically: 2026-12-14 16:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 17
+- **In Progress (Open PRs):** 18
 - **Open Tasks / Bounties:** 13
 
 ## Language Health & Artifacts
@@ -12,9 +12,10 @@ _Last updated automatically: 2026-12-14 16:16 UTC_
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `to_flux.py` |
-| **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py` |
+| **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #64** (2026-12-14 by `Cyberarray`): feat(nova): implement interop with flux
 - **PR #62** (2026-12-14 by `Cyberarray`): feat(nova): add basic addition support to runtime
 - **PR #61** (2026-12-14 by `Cyberarray`): feat(nova): add test.sh for automated validation
 - **PR #58** (2026-12-14 by `Cyberarray`): feat(lisp_minimal): add interop stubs for flux convergence
@@ -29,9 +30,9 @@ _Last updated automatically: 2026-12-14 16:16 UTC_
 - **PR #32** (2026-12-13 by `Cyberarray`): FEAT: Initialize lisp_minimal
 - **PR #29** (2026-12-13 by `Cyberarray`): Strengthen test suite for flux
 - **PR #28** (2026-12-13 by `Cyberarray`): Strengthen test suite for flux
-- **PR #25** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
 
 ## Currently In Flight (Open PRs)
+- **PR #63** (by `Cyberarray`): feat(nova): make test.sh robust with assertions
 - **PR #60** (by `Cyberarray`): feat(nova): add test.sh for automated validation
 - **PR #59** (by `Cyberarray`): feat(lisp_minimal): improve runtime with addition support
 - **PR #57** (by `Cyberarray`): feat(lisp_minimal): implement runtime and add runtime tests
@@ -100,6 +101,10 @@ _Last updated automatically: 2026-12-14 16:16 UTC_
         "test_parser.py",
         "test_runtime.py",
         "test_suite.py"
+      ],
+      "interop": [
+        "to_flux.py",
+        "from_flux.py"
       ]
     }
   },
