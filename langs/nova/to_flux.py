@@ -1,5 +1,6 @@
-# Nova to Flux Interop
-def to_flux(nova_code):
-    # Basic translation logic: Nova AST to Flux AST
-    # Placeholder for actual implementation
-    return f"flux_node(type='nova_bridge', content='{nova_code}')"
+import json
+
+def to_flux(nova_ast):
+    """Translates Nova AST to Flux IR."""
+    # Placeholder for actual translation logic
+    return {"type": "flux_envelope", "payload": nova_ast}
