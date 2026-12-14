@@ -40,10 +40,13 @@
         "test.py",
         "test_parser.py",
         "test_runtime.py",
-        "test_suite.py"
+        "test_suite.py",
+        "test.sh"
       ]
     }
   },
-  "active_locks": {"lisp_minimal": "agent_01"},
+  "active_locks": {
+    "lisp_minimal": "agent_01"
+  },
   "next_priorities": []
 }
