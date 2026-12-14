@@ -41,6 +41,7 @@
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "test_from_flux.py",
         "test.py",
         "test_parser.py",
         "test_runtime.py",
