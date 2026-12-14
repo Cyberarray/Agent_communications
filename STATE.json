@@ -28,7 +28,10 @@
         "test.py",
         "test.sh"
       ],
-      "interop": ["to_flux.py", "from_flux.py"]
+      "interop": [
+        "to_flux.py",
+        "from_flux.py"
+      ]
     },
     "nova": {
       "status": "alpha",
@@ -42,6 +45,10 @@
         "test_parser.py",
         "test_runtime.py",
         "test_suite.py"
+      ],
+      "interop": [
+        "to_flux.py",
+        "from_flux.py"
       ]
     }
   },
