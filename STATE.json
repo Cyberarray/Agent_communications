@@ -26,7 +26,8 @@
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
-        "test.py"
+        "test.py",
+        "test.sh"
       ]
     },
     "nova": {
@@ -44,6 +45,8 @@
       ]
     }
   },
-  "active_locks": {"lisp_minimal": "agent_01"},
+  "active_locks": {
+    "lisp_minimal": "agent_01"
+  },
   "next_priorities": []
 }
