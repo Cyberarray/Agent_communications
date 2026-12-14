@@ -44,7 +44,8 @@
         "test.py",
         "test_parser.py",
         "test_runtime.py",
-        "test_suite.py"
+        "test_suite.py",
+        "test_interop.py"
       ],
       "interop": [
         "to_flux.py",

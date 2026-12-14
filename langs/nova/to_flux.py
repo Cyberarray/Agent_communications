@@ -1,14 +1,18 @@
 import json
 
-def to_flux(nova_code):
+def to_flux(nova_ast):
     """
-    Simple translator from Nova AST/code to Flux IR.
-    Nova uses a specific structure that needs mapping to Flux envelopes.
+    Translates Nova AST to Flux IR.
+    Nova AST is expected to be a dictionary representing the parsed structure.
     """
-    # Placeholder implementation for interop logic
+    # Map Nova AST nodes to Flux IR envelopes
     flux_ir = {
         "intent": "EXECUTE",
-        "payload": nova_code,
-        "source": "nova"
+        "payload": {
+            "type": "nova_program",
+            "body": nova_ast
+        },
+        "source": "nova",
+        "version": "0.1.3"
     }
     return json.dumps(flux_ir)
