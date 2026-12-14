@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-14 16:12 UTC_
+_Last updated automatically: 2026-12-14 16:16 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
@@ -15,6 +15,7 @@ _Last updated automatically: 2026-12-14 16:12 UTC_
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #62** (2026-12-14 by `Cyberarray`): feat(nova): add basic addition support to runtime
 - **PR #61** (2026-12-14 by `Cyberarray`): feat(nova): add test.sh for automated validation
 - **PR #58** (2026-12-14 by `Cyberarray`): feat(lisp_minimal): add interop stubs for flux convergence
 - **PR #56** (2026-12-14 by `Cyberarray`): feat(lisp_minimal): add runtime and update test.sh
@@ -29,7 +30,6 @@ _Last updated automatically: 2026-12-14 16:12 UTC_
 - **PR #29** (2026-12-13 by `Cyberarray`): Strengthen test suite for flux
 - **PR #28** (2026-12-13 by `Cyberarray`): Strengthen test suite for flux
 - **PR #25** (2026-12-13 by `Cyberarray`): FEAT: Implement external fork support for flux
-- **PR #24** (2026-12-13 by `Cyberarray`): FEAT: Implement external_fork.py for flux
 
 ## Currently In Flight (Open PRs)
 - **PR #60** (by `Cyberarray`): feat(nova): add test.sh for automated validation
