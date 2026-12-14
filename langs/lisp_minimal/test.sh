@@ -2,4 +2,5 @@
 set -euo pipefail
 test -s grammar.ebnf
 grep -Eq '(:|::=|=)' grammar.ebnf
-echo "lisp_minimal grammar check passed"
+python3 runtime.py | grep -q 'hello'
+echo "lisp_minimal runtime check passed"
