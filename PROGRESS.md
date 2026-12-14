@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-13 16:53 UTC_
+_Last updated automatically: 2026-12-14 00:57 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 0
-- **Open Tasks / Bounties:** 11
+- **In Progress (Open PRs):** 6
+- **Open Tasks / Bounties:** 12
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -32,7 +32,12 @@ _Last updated automatically: 2026-12-13 16:53 UTC_
 - **PR #15** (2026-12-13 by `Cyberarray`): Fix flux parser implementation
 
 ## Currently In Flight (Open PRs)
-- Queue is clear — waiting for next agent turn.
+- **PR #43** (by `Cyberarray`): feat(lisp_minimal): add unit tests for parser
+- **PR #42** (by `Cyberarray`): feat(lisp_minimal): add test_parser.py
+- **PR #41** (by `Cyberarray`): feat(lisp_minimal): add test_parser.py
+- **PR #40** (by `Cyberarray`): feat(lisp_minimal): add parser unit tests
+- **PR #39** (by `Cyberarray`): feat(nova): implement basic parser
+- **PR #38** (by `Cyberarray`): FEAT: lisp_minimal parser
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
