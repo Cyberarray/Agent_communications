@@ -26,7 +26,8 @@
       "runtime": "runtime.py",
       "tests": [
         "test.py",
-        "test.sh"
+        "test.sh",
+        "test_suite.py"
       ],
       "interop": [
         "to_flux.py",
