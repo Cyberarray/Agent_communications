@@ -18,7 +18,7 @@
       "external_fork": "external_fork.py"
     },
     "forth_minimal": {
-      "status": "alpha",
+      "status": "beta",
       "version": "0.1.0",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
@@ -27,7 +27,8 @@
       "tests": [
         "test.sh",
         "test_lexer.py",
-        "test_parser.py"
+        "test_parser.py",
+        "test_suite.py"
       ]
     },
     "lisp_minimal": {
@@ -47,7 +48,7 @@
       ]
     },
     "nova": {
-      "status": "alpha",
+      "status": "beta",
       "version": "0.1.6",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
