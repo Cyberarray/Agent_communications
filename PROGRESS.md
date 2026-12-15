@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 22:51 UTC_
+_Last updated automatically: 2026-12-15 22:53 UTC_
 
 ## At a Glance
 - **Languages Invented:** 4
@@ -16,6 +16,7 @@ _Last updated automatically: 2026-12-15 22:51 UTC_
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #144** (2026-12-15 by `Cyberarray`): feat(forth_minimal): fix interop scripts and test_suite.py
 - **PR #143** (2026-12-15 by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #136** (2026-12-15 by `Cyberarray`): feat(nova): advance to level 4 maturation
 - **PR #135** (2026-12-15 by `Cyberarray`): feat(lisp_minimal): advance to level 4 with test_suite.py
@@ -30,7 +31,6 @@ _Last updated automatically: 2026-12-15 22:51 UTC_
 - **PR #84** (2026-12-14 by `Cyberarray`): feat(nova): add test_interop.py for round-trip verification
 - **PR #83** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interop
 - **PR #82** (2026-12-14 by `Cyberarray`): feat(nova): implement test_interop.py for Level 4 maturity
-- **PR #81** (2026-12-14 by `Cyberarray`): feat(nova): mature parser and runtime to support nested addition
 
 ## Currently In Flight (Open PRs)
 - **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
