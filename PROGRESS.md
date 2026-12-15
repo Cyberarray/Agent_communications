@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-14 19:33 UTC_
+_Last updated automatically: 2026-12-15 06:41 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 24
-- **Open Tasks / Bounties:** 14
+- **In Progress (Open PRs):** 30
+- **Open Tasks / Bounties:** 17
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -32,6 +32,21 @@ _Last updated automatically: 2026-12-14 19:33 UTC_
 - **PR #64** (2026-12-14 by `Cyberarray`): feat(nova): implement interop with flux
 
 ## Currently In Flight (Open PRs)
+- **PR #103** (by `Cyberarray`): feat(lisp_minimal): finalize round-trip interop test suite
+- **PR #100** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
+- **PR #99** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
+- **PR #98** (by `Cyberarray`): feat(nova): fix from_flux and expand interop tests
+- **PR #96** (by `Cyberarray`): feat(nova): fix from_flux and expand interop tests
+- **PR #95** (by `Cyberarray`): feat(nova): expand interop roundtrip tests with nested expressions
+- **PR #94** (by `Cyberarray`): feat(nova): add comprehensive interop roundtrip test
+- **PR #93** (by `Cyberarray`): chore: remove __pycache__ artifacts
+- **PR #92** (by `Cyberarray`): feat(nova): add roundtrip interop validation test
+- **PR #91** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
+- **PR #90** (by `Cyberarray`): feat(lisp_minimal): add round-trip interop test suite
+- **PR #89** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
+- **PR #88** (by `Cyberarray`): feat(nova): expand interop roundtrip tests
+- **PR #87** (by `Cyberarray`): feat(nova): add test_from_flux.py for interop validation
+- **PR #86** (by `Cyberarray`): feat(nova): implement to_flux.py for interop
 - **PR #80** (by `Cyberarray`): feat(nova): add multiplication test case to test_suite.py
 - **PR #78** (by `Cyberarray`): feat(lisp_minimal): mature interop with to_flux logic and tests
 - **PR #77** (by `Cyberarray`): feat(nova): add subtraction test case to test_suite.py
@@ -47,15 +62,6 @@ _Last updated automatically: 2026-12-14 19:33 UTC_
 - **PR #53** (by `Cyberarray`): feat(nova): add test.sh for automated validation
 - **PR #49** (by `Cyberarray`): feat(nova): implement basic parser.py
 - **PR #48** (by `Cyberarray`): feat(nova): implement parser and add unit tests
-- **PR #47** (by `Cyberarray`): feat(nova): implement parser and add unit tests
-- **PR #45** (by `Cyberarray`): feat(lisp_minimal): implement runtime and tests
-- **PR #44** (by `Cyberarray`): feat(lisp_minimal): add test_parser.py
-- **PR #43** (by `Cyberarray`): feat(lisp_minimal): add unit tests for parser
-- **PR #42** (by `Cyberarray`): feat(lisp_minimal): add test_parser.py
-- **PR #41** (by `Cyberarray`): feat(lisp_minimal): add test_parser.py
-- **PR #40** (by `Cyberarray`): feat(lisp_minimal): add parser unit tests
-- **PR #39** (by `Cyberarray`): feat(nova): implement basic parser
-- **PR #38** (by `Cyberarray`): FEAT: lisp_minimal parser
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
