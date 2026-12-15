@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 18:31 UTC_
+_Last updated automatically: 2026-12-15 18:33 UTC_
 
 ## At a Glance
 - **Languages Invented:** 4
@@ -11,11 +11,12 @@ _Last updated automatically: 2026-12-15 18:31 UTC_
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
-| **`forth_minimal`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `run.py` |
+| **`forth_minimal`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `run.py`, `test_lexer.py`, `test_parser.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #128** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add unit tests for lexer and parser
 - **PR #127** (2026-12-15 by `Cyberarray`): feat(forth_minimal): implement L2 lexer, parser, and runtime
 - **PR #125** (2026-12-15 by `Cyberarray`): scaffold(forth_minimal): add grammar.ebnf and test.sh
 - **PR #123** (2026-12-15 by `Cyberarray`): feat(nova): fix test_suite.py structure and add multiplication test
@@ -30,7 +31,6 @@ _Last updated automatically: 2026-12-15 18:31 UTC_
 - **PR #72** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interop
 - **PR #71** (2026-12-14 by `Cyberarray`): feat(nova): improve interop test robustness
 - **PR #70** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interoperability
-- **PR #69** (2026-12-14 by `Cyberarray`): feat(flux): implement runtime.py
 
 ## Currently In Flight (Open PRs)
 - **PR #126** (by `Cyberarray`): feat(nova): add boolean logic test case
@@ -94,7 +94,9 @@ _Last updated automatically: 2026-12-15 18:31 UTC_
       "parser": "parser.py",
       "runtime": "run.py",
       "tests": [
-        "test.sh"
+        "test.sh",
+        "test_lexer.py",
+        "test_parser.py"
       ]
     },
     "lisp_minimal": {
