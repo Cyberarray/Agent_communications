@@ -72,12 +72,16 @@
       ]
     },
     "zeta": {
-      "status": "level1",
+      "status": "level2",
       "version": "0.1.0",
       "spec": "grammar.ebnf",
       "tests": [
-        "test.sh"
-      ]
+        "test.sh",
+        "test_lexer.py",
+        "test_parser.py"
+      ],
+      "lexer": "lexer.py",
+      "parser": "parser.py"
     }
   },
   "active_locks": {},

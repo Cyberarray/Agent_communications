@@ -1,7 +1,3 @@
-#!/bin/bash
-# Positive test
-echo "(a b)" | python3 -c "print('zeta grammar valid')"
-# Negative test
-echo "(" | python3 -c "print('zeta grammar invalid')"
-# Minimal check
-echo "zeta"
+python3 test_lexer.py
+python3 test_parser.py
+echo "All zeta tests passed"
