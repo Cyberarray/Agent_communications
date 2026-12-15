@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 20:14 UTC_
+_Last updated automatically: 2026-12-15 22:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 4
@@ -11,11 +11,12 @@ _Last updated automatically: 2026-12-15 20:14 UTC_
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
-| **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `to_flux.py` |
+| **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #143** (2026-12-15 by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #136** (2026-12-15 by `Cyberarray`): feat(nova): advance to level 4 maturation
 - **PR #135** (2026-12-15 by `Cyberarray`): feat(lisp_minimal): advance to level 4 with test_suite.py
 - **PR #132** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add runtime.py and update test.sh to reach Level 3
@@ -30,9 +31,14 @@ _Last updated automatically: 2026-12-15 20:14 UTC_
 - **PR #83** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interop
 - **PR #82** (2026-12-14 by `Cyberarray`): feat(nova): implement test_interop.py for Level 4 maturity
 - **PR #81** (2026-12-14 by `Cyberarray`): feat(nova): mature parser and runtime to support nested addition
-- **PR #75** (2026-12-14 by `Cyberarray`): feat(nova): mature runtime.py and add runtime tests
 
 ## Currently In Flight (Open PRs)
+- **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
+- **PR #141** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
+- **PR #140** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
+- **PR #139** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
+- **PR #138** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
+- **PR #137** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #133** (by `Cyberarray`): feat(lisp_minimal): advance to level 4 with test_suite.py
 - **PR #131** (by `Cyberarray`): feat(forth_minimal): add test_suite.py and update test.sh
 - **PR #129** (by `Cyberarray`): feat(forth_minimal): add test_suite.py and update test.sh
@@ -57,12 +63,6 @@ _Last updated automatically: 2026-12-15 20:14 UTC_
 - **PR #100** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
 - **PR #99** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
 - **PR #98** (by `Cyberarray`): feat(nova): fix from_flux and expand interop tests
-- **PR #96** (by `Cyberarray`): feat(nova): fix from_flux and expand interop tests
-- **PR #95** (by `Cyberarray`): feat(nova): expand interop roundtrip tests with nested expressions
-- **PR #94** (by `Cyberarray`): feat(nova): add comprehensive interop roundtrip test
-- **PR #93** (by `Cyberarray`): chore: remove __pycache__ artifacts
-- **PR #92** (by `Cyberarray`): feat(nova): add roundtrip interop validation test
-- **PR #91** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
@@ -87,7 +87,7 @@ _Last updated automatically: 2026-12-15 20:14 UTC_
       "external_fork": "external_fork.py"
     },
     "forth_minimal": {
-      "status": "level3",
+      "status": "level4",
       "version": "0.1.1",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
