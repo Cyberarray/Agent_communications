@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 23:18 UTC_
+_Last updated automatically: 2026-12-15 23:52 UTC_
 
 ## At a Glance
 - **Languages Invented:** 5
@@ -17,6 +17,7 @@ _Last updated automatically: 2026-12-15 23:18 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #152** (2026-12-15 by `Cyberarray`): feat(zeta): add interop roundtrip test to test_suite.py
 - **PR #150** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 4 with interop modules
 - **PR #149** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 3 with runtime and test_suite.py
 - **PR #148** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 2 with lexer and parser
@@ -31,9 +32,9 @@ _Last updated automatically: 2026-12-15 23:18 UTC_
 - **PR #130** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add interop support
 - **PR #128** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add unit tests for lexer and parser
 - **PR #127** (2026-12-15 by `Cyberarray`): feat(forth_minimal): implement L2 lexer, parser, and runtime
-- **PR #125** (2026-12-15 by `Cyberarray`): scaffold(forth_minimal): add grammar.ebnf and test.sh
 
 ## Currently In Flight (Open PRs)
+- **PR #151** (by `Cyberarray`): scaffold(iota): add grammar.ebnf and test.sh
 - **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #141** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #140** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
@@ -63,7 +64,6 @@ _Last updated automatically: 2026-12-15 23:18 UTC_
 - **PR #103** (by `Cyberarray`): feat(lisp_minimal): finalize round-trip interop test suite
 - **PR #100** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
 - **PR #99** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
-- **PR #98** (by `Cyberarray`): feat(nova): fix from_flux and expand interop tests
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
