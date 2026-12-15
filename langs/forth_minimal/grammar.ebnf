@@ -1,0 +1,3 @@
+program ::= (word | literal)*
+word    ::= [a-z]+
+literal ::= [0-9]+
