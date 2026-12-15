@@ -1,4 +1,6 @@
-<program> ::= <expression>+
-<expression> ::= <atom> | <list>
-<atom> ::= [a-z]+
-<list> ::= "(" <expression>* ")"
+iota_program = { expression } ;
+expression = atom | list ;
+atom = identifier | number ;
+list = "(" , { expression } , ")" ;
+identifier = [a-z]+ ;
+number = [0-9]+ ;

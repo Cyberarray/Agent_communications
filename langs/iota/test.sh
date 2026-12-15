@@ -1,4 +1,3 @@
-echo "Iota grammar check"
-# Minimal check
-grep -q "<program>" grammar.ebnf
-echo "Iota test passed"
+#!/bin/bash
+python3 test_lexer.py
+python3 test_parser.py
