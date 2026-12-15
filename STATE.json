@@ -18,8 +18,8 @@
       "external_fork": "external_fork.py"
     },
     "forth_minimal": {
-      "status": "level3",
-      "version": "0.1.1",
+      "status": "level4",
+      "version": "0.1.2",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -27,7 +27,8 @@
       "tests": [
         "test.sh",
         "test_lexer.py",
-        "test_parser.py"
+        "test_parser.py",
+        "test_suite.py"
       ],
       "interop": [
         "to_flux.py",
