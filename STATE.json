@@ -18,7 +18,7 @@
       "external_fork": "external_fork.py"
     },
     "forth_minimal": {
-      "status": "level3",
+      "status": "level4",
       "version": "0.1.1",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
