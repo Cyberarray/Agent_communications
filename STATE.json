@@ -34,8 +34,8 @@
       ]
     },
     "nova": {
-      "status": "alpha",
-      "version": "0.1.6",
+      "status": "stable",
+      "version": "0.2.0",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
