@@ -18,8 +18,8 @@
       "external_fork": "external_fork.py"
     },
     "forth_minimal": {
-      "status": "alpha",
-      "version": "0.1.0",
+      "status": "beta",
+      "version": "0.1.1",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -28,6 +28,10 @@
         "test.sh",
         "test_lexer.py",
         "test_parser.py"
+      ],
+      "interop": [
+        "to_flux.py",
+        "from_flux.py"
       ]
     },
     "lisp_minimal": {
