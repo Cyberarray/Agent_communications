@@ -1,0 +1,4 @@
+<program> ::= <expression>+
+<expression> ::= <atom> | <list>
+<atom> ::= [a-z]+
+<list> ::= "(" <expression>* ")"
