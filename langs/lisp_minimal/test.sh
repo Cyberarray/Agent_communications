@@ -4,3 +4,4 @@ test -s grammar.ebnf
 grep -Eq '(:|::=|=)' grammar.ebnf
 python3 runtime.py | grep -q 'hello'
 echo "lisp_minimal runtime check passed"
+python3 langs/lisp_minimal/test_suite.py
