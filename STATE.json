@@ -25,7 +25,9 @@
       "parser": "parser.py",
       "runtime": "run.py",
       "tests": [
-        "test.sh"
+        "test.sh",
+        "test_lexer.py",
+        "test_parser.py"
       ]
     },
     "lisp_minimal": {
