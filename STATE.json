@@ -18,12 +18,12 @@
       "external_fork": "external_fork.py"
     },
     "forth_minimal": {
-      "status": "beta",
+      "status": "level3",
       "version": "0.1.1",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
-      "runtime": "run.py",
+      "runtime": "runtime.py",
       "tests": [
         "test.sh",
         "test_lexer.py",
