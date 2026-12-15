@@ -26,7 +26,7 @@
       "runtime": "runtime.py",
       "tests": [
         "test.py",
-        "test.sh"
+        "test_sh"
       ],
       "interop": [
         "to_flux.py",
@@ -50,6 +50,14 @@
       "interop": [
         "to_flux.py",
         "from_flux.py"
+      ]
+    },
+    "zeta": {
+      "status": "seed",
+      "version": "0.1.0",
+      "spec": "grammar.ebnf",
+      "tests": [
+        "test.sh"
       ]
     }
   },
