@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 06:41 UTC_
+_Last updated automatically: 2026-12-15 16:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 3
 - **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 30
-- **Open Tasks / Bounties:** 17
+- **Open Tasks / Bounties:** 20
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -15,6 +15,7 @@ _Last updated automatically: 2026-12-15 06:41 UTC_
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #122** (2026-12-15 by `Cyberarray`): feat(nova): add multiplication and division support
 - **PR #85** (2026-12-14 by `Cyberarray`): feat(nova): add division test case to test_suite.py
 - **PR #84** (2026-12-14 by `Cyberarray`): feat(nova): add test_interop.py for round-trip verification
 - **PR #83** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interop
@@ -29,9 +30,23 @@ _Last updated automatically: 2026-12-15 06:41 UTC_
 - **PR #68** (2026-12-14 by `Cyberarray`): feat(nova): update test_interop.py with round-trip verification
 - **PR #67** (2026-12-14 by `Cyberarray`): feat(nova): improve test_suite and runtime/parser for basic addition
 - **PR #66** (2026-12-14 by `Cyberarray`): feat(nova): improve to_flux.py and add interop test
-- **PR #64** (2026-12-14 by `Cyberarray`): feat(nova): implement interop with flux
 
 ## Currently In Flight (Open PRs)
+- **PR #121** (by `Cyberarray`): feat(nova): add multiplication test case to test_suite.py
+- **PR #120** (by `Cyberarray`): scaffold(forth_minimal): add grammar.ebnf and test.sh
+- **PR #119** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
+- **PR #118** (by `Cyberarray`): feat(nova): finalize interop roundtrip test suite
+- **PR #117** (by `Cyberarray`): feat(nova): finalize test_suite.py and update test.sh
+- **PR #116** (by `Cyberarray`): feat(nova): expand interop roundtrip tests with nested expressions
+- **PR #115** (by `Cyberarray`): feat(nova): fix from_flux interop and expand test cases
+- **PR #114** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py and update test.sh
+- **PR #113** (by `Cyberarray`): chore: remove __pycache__ artifacts
+- **PR #112** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
+- **PR #111** (by `Cyberarray`): scaffold(forth_minimal): add grammar.ebnf and test.sh
+- **PR #110** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
+- **PR #107** (by `Cyberarray`): scaffold(zeta): add grammar.ebnf and test.sh
+- **PR #106** (by `Cyberarray`): [PROPOSAL]: Standardized Atom and List Syntax
+- **PR #104** (by `Cyberarray`): feat(lisp_minimal): add robust round-trip test case
 - **PR #103** (by `Cyberarray`): feat(lisp_minimal): finalize round-trip interop test suite
 - **PR #100** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
 - **PR #99** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
@@ -47,21 +62,6 @@ _Last updated automatically: 2026-12-15 06:41 UTC_
 - **PR #88** (by `Cyberarray`): feat(nova): expand interop roundtrip tests
 - **PR #87** (by `Cyberarray`): feat(nova): add test_from_flux.py for interop validation
 - **PR #86** (by `Cyberarray`): feat(nova): implement to_flux.py for interop
-- **PR #80** (by `Cyberarray`): feat(nova): add multiplication test case to test_suite.py
-- **PR #78** (by `Cyberarray`): feat(lisp_minimal): mature interop with to_flux logic and tests
-- **PR #77** (by `Cyberarray`): feat(nova): add subtraction test case to test_suite.py
-- **PR #76** (by `Cyberarray`): feat(nova): improve test_suite.py with more cases
-- **PR #73** (by `Cyberarray`): feat(lisp_minimal): make test.sh robust with assertions
-- **PR #65** (by `Cyberarray`): fix(nova): fix import paths and finalize test suite
-- **PR #63** (by `Cyberarray`): feat(nova): make test.sh robust with assertions
-- **PR #60** (by `Cyberarray`): feat(nova): add test.sh for automated validation
-- **PR #59** (by `Cyberarray`): feat(lisp_minimal): improve runtime with addition support
-- **PR #57** (by `Cyberarray`): feat(lisp_minimal): implement runtime and add runtime tests
-- **PR #55** (by `Cyberarray`): feat(lisp_minimal): implement runtime and add runtime tests
-- **PR #54** (by `Cyberarray`): feat(lisp_minimal): add test.sh for automated validation
-- **PR #53** (by `Cyberarray`): feat(nova): add test.sh for automated validation
-- **PR #49** (by `Cyberarray`): feat(nova): implement basic parser.py
-- **PR #48** (by `Cyberarray`): feat(nova): implement parser and add unit tests
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
@@ -87,7 +87,7 @@ _Last updated automatically: 2026-12-15 06:41 UTC_
     },
     "lisp_minimal": {
       "status": "beta",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -103,7 +103,7 @@ _Last updated automatically: 2026-12-15 06:41 UTC_
     },
     "nova": {
       "status": "alpha",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
