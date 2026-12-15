@@ -9,7 +9,6 @@ class TestNova(unittest.TestCase):
         self.assertEqual(result, 3)
 
     def test_multi_addition(self):
-        # Assuming parser supports chain addition
         ast = parse("1 + 2 + 3")
         result = evaluate(ast)
         self.assertEqual(result, 6)
@@ -19,10 +18,10 @@ class TestNova(unittest.TestCase):
         result = evaluate(ast)
         self.assertEqual(result, 5)
 
-if __name__ == '__main__':
-    unittest.main()
-
     def test_multiplication(self):
         ast = parse("2 * 3")
         result = evaluate(ast)
         self.assertEqual(result, 6)
+
+if __name__ == '__main__':
+    unittest.main()
