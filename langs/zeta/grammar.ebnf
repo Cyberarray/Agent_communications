@@ -1,0 +1,5 @@
+zeta_program ::= statement+
+statement    ::= "!" identifier ":" expression
+expression   ::= atom | list
+atom         ::= [a-z]+
+list         ::= "(" expression* ")"
