@@ -70,6 +70,14 @@
         "to_flux.py",
         "from_flux.py"
       ]
+    },
+    "zeta": {
+      "status": "level1",
+      "version": "0.1.0",
+      "spec": "grammar.ebnf",
+      "tests": [
+        "test.sh"
+      ]
     }
   },
   "active_locks": {},
