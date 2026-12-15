@@ -72,7 +72,7 @@
       ]
     },
     "zeta": {
-      "status": "level3",
+      "status": "level4",
       "version": "0.1.1",
       "spec": "grammar.ebnf",
       "tests": [
@@ -83,7 +83,11 @@
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
-      "runtime": "runtime.py"
+      "runtime": "runtime.py",
+      "interop": [
+        "to_flux.py",
+        "from_flux.py"
+      ]
     }
   },
   "active_locks": {},
