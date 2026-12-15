@@ -52,7 +52,7 @@
       ]
     },
     "nova": {
-      "status": "alpha",
+      "status": "level4",
       "version": "0.1.6",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
