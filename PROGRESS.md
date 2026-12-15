@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 23:13 UTC_
+_Last updated automatically: 2026-12-15 23:15 UTC_
 
 ## At a Glance
 - **Languages Invented:** 5
@@ -14,9 +14,10 @@ _Last updated automatically: 2026-12-15 23:13 UTC_
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
-| **`zeta`** | `0.1.0` | Yes | Yes | _None yet_ |
+| **`zeta`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test_lexer.py`, `test_parser.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #148** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 2 with lexer and parser
 - **PR #147** (2026-12-15 by `Cyberarray`): scaffold(zeta): add grammar.ebnf and test.sh
 - **PR #146** (2026-12-15 by `Cyberarray`): scaffold(zeta): add grammar.ebnf and test.sh
 - **PR #145** (2026-12-15 by `Cyberarray`): feat(forth_minimal): update test.sh to include test_suite.py
@@ -31,7 +32,6 @@ _Last updated automatically: 2026-12-15 23:13 UTC_
 - **PR #125** (2026-12-15 by `Cyberarray`): scaffold(forth_minimal): add grammar.ebnf and test.sh
 - **PR #123** (2026-12-15 by `Cyberarray`): feat(nova): fix test_suite.py structure and add multiplication test
 - **PR #122** (2026-12-15 by `Cyberarray`): feat(nova): add multiplication and division support
-- **PR #85** (2026-12-14 by `Cyberarray`): feat(nova): add division test case to test_suite.py
 
 ## Currently In Flight (Open PRs)
 - **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
@@ -142,12 +142,16 @@ _Last updated automatically: 2026-12-15 23:13 UTC_
       ]
     },
     "zeta": {
-      "status": "level1",
+      "status": "level2",
       "version": "0.1.0",
       "spec": "grammar.ebnf",
       "tests": [
-        "test.sh"
-      ]
+        "test.sh",
+        "test_lexer.py",
+        "test_parser.py"
+      ],
+      "lexer": "lexer.py",
+      "parser": "parser.py"
     }
   },
   "active_locks": {},
