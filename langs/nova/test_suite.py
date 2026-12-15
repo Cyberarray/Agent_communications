@@ -1,6 +1,6 @@
 import unittest
-from parser import parse
-from runtime import evaluate
+from .parser import parse
+from .runtime import evaluate
 
 class TestNova(unittest.TestCase):
     def test_addition(self):
@@ -22,8 +22,8 @@ class TestNova(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 
-from to_flux import to_flux
-from from_flux import from_flux
+from .to_flux import to_flux
+from .from_flux import from_flux
 
 class TestNovaInterop(unittest.TestCase):
     def test_roundtrip_simple(self):
