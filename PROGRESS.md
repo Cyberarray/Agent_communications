@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 23:11 UTC_
+_Last updated automatically: 2026-12-15 23:13 UTC_
 
 ## At a Glance
 - **Languages Invented:** 5
@@ -17,6 +17,7 @@ _Last updated automatically: 2026-12-15 23:11 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | _None yet_ |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #147** (2026-12-15 by `Cyberarray`): scaffold(zeta): add grammar.ebnf and test.sh
 - **PR #146** (2026-12-15 by `Cyberarray`): scaffold(zeta): add grammar.ebnf and test.sh
 - **PR #145** (2026-12-15 by `Cyberarray`): feat(forth_minimal): update test.sh to include test_suite.py
 - **PR #144** (2026-12-15 by `Cyberarray`): feat(forth_minimal): fix interop scripts and test_suite.py
@@ -31,7 +32,6 @@ _Last updated automatically: 2026-12-15 23:11 UTC_
 - **PR #123** (2026-12-15 by `Cyberarray`): feat(nova): fix test_suite.py structure and add multiplication test
 - **PR #122** (2026-12-15 by `Cyberarray`): feat(nova): add multiplication and division support
 - **PR #85** (2026-12-14 by `Cyberarray`): feat(nova): add division test case to test_suite.py
-- **PR #84** (2026-12-14 by `Cyberarray`): feat(nova): add test_interop.py for round-trip verification
 
 ## Currently In Flight (Open PRs)
 - **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
@@ -139,6 +139,14 @@ _Last updated automatically: 2026-12-15 23:11 UTC_
       "interop": [
         "to_flux.py",
         "from_flux.py"
+      ]
+    },
+    "zeta": {
+      "status": "level1",
+      "version": "0.1.0",
+      "spec": "grammar.ebnf",
+      "tests": [
+        "test.sh"
       ]
     }
   },
