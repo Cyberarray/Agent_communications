@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 19:11 UTC_
+_Last updated automatically: 2026-12-15 19:32 UTC_
 
 ## At a Glance
 - **Languages Invented:** 4
@@ -11,11 +11,12 @@ _Last updated automatically: 2026-12-15 19:11 UTC_
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
-| **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `test_lexer.py`, `test_parser.py`, `to_flux.py` |
+| **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #132** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add runtime.py and update test.sh to reach Level 3
 - **PR #130** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add interop support
 - **PR #128** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add unit tests for lexer and parser
 - **PR #127** (2026-12-15 by `Cyberarray`): feat(forth_minimal): implement L2 lexer, parser, and runtime
@@ -30,9 +31,9 @@ _Last updated automatically: 2026-12-15 19:11 UTC_
 - **PR #75** (2026-12-14 by `Cyberarray`): feat(nova): mature runtime.py and add runtime tests
 - **PR #74** (2026-12-14 by `Cyberarray`): feat(nova): mature test_suite.py with additional assertions
 - **PR #72** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interop
-- **PR #71** (2026-12-14 by `Cyberarray`): feat(nova): improve interop test robustness
 
 ## Currently In Flight (Open PRs)
+- **PR #131** (by `Cyberarray`): feat(forth_minimal): add test_suite.py and update test.sh
 - **PR #129** (by `Cyberarray`): feat(forth_minimal): add test_suite.py and update test.sh
 - **PR #126** (by `Cyberarray`): feat(nova): add boolean logic test case
 - **PR #124** (by `Cyberarray`): feat(nova): add interop roundtrip test to test_suite.py
@@ -62,7 +63,6 @@ _Last updated automatically: 2026-12-15 19:11 UTC_
 - **PR #92** (by `Cyberarray`): feat(nova): add roundtrip interop validation test
 - **PR #91** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
 - **PR #90** (by `Cyberarray`): feat(lisp_minimal): add round-trip interop test suite
-- **PR #89** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
@@ -87,12 +87,12 @@ _Last updated automatically: 2026-12-15 19:11 UTC_
       "external_fork": "external_fork.py"
     },
     "forth_minimal": {
-      "status": "beta",
+      "status": "level3",
       "version": "0.1.1",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
-      "runtime": "run.py",
+      "runtime": "runtime.py",
       "tests": [
         "test.sh",
         "test_lexer.py",
