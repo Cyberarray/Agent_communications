@@ -19,7 +19,7 @@
     },
     "lisp_minimal": {
       "status": "beta",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -35,7 +35,7 @@
     },
     "nova": {
       "status": "alpha",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
