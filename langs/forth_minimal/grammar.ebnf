@@ -1,0 +1,4 @@
+program ::= (expression)*
+expression ::= word | number
+word ::= [a-z]+
+number ::= [0-9]+
