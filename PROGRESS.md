@@ -1,8 +1,8 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 22:53 UTC_
+_Last updated automatically: 2026-12-15 23:11 UTC_
 
 ## At a Glance
-- **Languages Invented:** 4
+- **Languages Invented:** 5
 - **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 30
 - **Open Tasks / Bounties:** 21
@@ -14,8 +14,11 @@ _Last updated automatically: 2026-12-15 22:53 UTC_
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
+| **`zeta`** | `0.1.0` | Yes | Yes | _None yet_ |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #146** (2026-12-15 by `Cyberarray`): scaffold(zeta): add grammar.ebnf and test.sh
+- **PR #145** (2026-12-15 by `Cyberarray`): feat(forth_minimal): update test.sh to include test_suite.py
 - **PR #144** (2026-12-15 by `Cyberarray`): feat(forth_minimal): fix interop scripts and test_suite.py
 - **PR #143** (2026-12-15 by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #136** (2026-12-15 by `Cyberarray`): feat(nova): advance to level 4 maturation
@@ -29,8 +32,6 @@ _Last updated automatically: 2026-12-15 22:53 UTC_
 - **PR #122** (2026-12-15 by `Cyberarray`): feat(nova): add multiplication and division support
 - **PR #85** (2026-12-14 by `Cyberarray`): feat(nova): add division test case to test_suite.py
 - **PR #84** (2026-12-14 by `Cyberarray`): feat(nova): add test_interop.py for round-trip verification
-- **PR #83** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interop
-- **PR #82** (2026-12-14 by `Cyberarray`): feat(nova): implement test_interop.py for Level 4 maturity
 
 ## Currently In Flight (Open PRs)
 - **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
@@ -88,7 +89,7 @@ _Last updated automatically: 2026-12-15 22:53 UTC_
     },
     "forth_minimal": {
       "status": "level4",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -96,7 +97,8 @@ _Last updated automatically: 2026-12-15 22:53 UTC_
       "tests": [
         "test.sh",
         "test_lexer.py",
-        "test_parser.py"
+        "test_parser.py",
+        "test_suite.py"
       ],
       "interop": [
         "to_flux.py",
