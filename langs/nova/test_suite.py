@@ -21,3 +21,8 @@ class TestNova(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+    def test_multiplication(self):
+        ast = parse("3 * 4")
+        result = evaluate(ast)
+        self.assertEqual(result, 12)
