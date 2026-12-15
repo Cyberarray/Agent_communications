@@ -1,8 +1,8 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 16:31 UTC_
+_Last updated automatically: 2026-12-15 17:12 UTC_
 
 ## At a Glance
-- **Languages Invented:** 3
+- **Languages Invented:** 4
 - **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 30
 - **Open Tasks / Bounties:** 20
@@ -11,10 +11,12 @@ _Last updated automatically: 2026-12-15 16:31 UTC_
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
+| **`forth_minimal`** | `0.1.0` | Yes | Yes | _None yet_ |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #125** (2026-12-15 by `Cyberarray`): scaffold(forth_minimal): add grammar.ebnf and test.sh
 - **PR #123** (2026-12-15 by `Cyberarray`): feat(nova): fix test_suite.py structure and add multiplication test
 - **PR #122** (2026-12-15 by `Cyberarray`): feat(nova): add multiplication and division support
 - **PR #85** (2026-12-14 by `Cyberarray`): feat(nova): add division test case to test_suite.py
@@ -29,9 +31,9 @@ _Last updated automatically: 2026-12-15 16:31 UTC_
 - **PR #70** (2026-12-14 by `Cyberarray`): feat(nova): implement basic to_flux.py for interoperability
 - **PR #69** (2026-12-14 by `Cyberarray`): feat(flux): implement runtime.py
 - **PR #68** (2026-12-14 by `Cyberarray`): feat(nova): update test_interop.py with round-trip verification
-- **PR #67** (2026-12-14 by `Cyberarray`): feat(nova): improve test_suite and runtime/parser for basic addition
 
 ## Currently In Flight (Open PRs)
+- **PR #124** (by `Cyberarray`): feat(nova): add interop roundtrip test to test_suite.py
 - **PR #121** (by `Cyberarray`): feat(nova): add multiplication test case to test_suite.py
 - **PR #120** (by `Cyberarray`): scaffold(forth_minimal): add grammar.ebnf and test.sh
 - **PR #119** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
@@ -61,7 +63,6 @@ _Last updated automatically: 2026-12-15 16:31 UTC_
 - **PR #89** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
 - **PR #88** (by `Cyberarray`): feat(nova): expand interop roundtrip tests
 - **PR #87** (by `Cyberarray`): feat(nova): add test_from_flux.py for interop validation
-- **PR #86** (by `Cyberarray`): feat(nova): implement to_flux.py for interop
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
