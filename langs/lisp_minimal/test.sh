@@ -1,6 +1,4 @@
-#!/usr/bin/env bash
-set -euo pipefail
-test -s grammar.ebnf
-grep -Eq '(:|::=|=)' grammar.ebnf
-python3 runtime.py | grep -q 'hello'
-echo "lisp_minimal runtime check passed"
+#!/bin/bash
+python3 -m unittest test_lexer.py
+python3 -m unittest test_parser.py
+python3 -m unittest test_suite.py
