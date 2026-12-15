@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 23:16 UTC_
+_Last updated automatically: 2026-12-15 23:18 UTC_
 
 ## At a Glance
 - **Languages Invented:** 5
@@ -14,9 +14,10 @@ _Last updated automatically: 2026-12-15 23:16 UTC_
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
-| **`zeta`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
+| **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #150** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 4 with interop modules
 - **PR #149** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 3 with runtime and test_suite.py
 - **PR #148** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 2 with lexer and parser
 - **PR #147** (2026-12-15 by `Cyberarray`): scaffold(zeta): add grammar.ebnf and test.sh
@@ -31,7 +32,6 @@ _Last updated automatically: 2026-12-15 23:16 UTC_
 - **PR #128** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add unit tests for lexer and parser
 - **PR #127** (2026-12-15 by `Cyberarray`): feat(forth_minimal): implement L2 lexer, parser, and runtime
 - **PR #125** (2026-12-15 by `Cyberarray`): scaffold(forth_minimal): add grammar.ebnf and test.sh
-- **PR #123** (2026-12-15 by `Cyberarray`): feat(nova): fix test_suite.py structure and add multiplication test
 
 ## Currently In Flight (Open PRs)
 - **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
@@ -142,7 +142,7 @@ _Last updated automatically: 2026-12-15 23:16 UTC_
       ]
     },
     "zeta": {
-      "status": "level3",
+      "status": "level4",
       "version": "0.1.1",
       "spec": "grammar.ebnf",
       "tests": [
@@ -153,7 +153,11 @@ _Last updated automatically: 2026-12-15 23:16 UTC_
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
-      "runtime": "runtime.py"
+      "runtime": "runtime.py",
+      "interop": [
+        "to_flux.py",
+        "from_flux.py"
+      ]
     }
   },
   "active_locks": {},
