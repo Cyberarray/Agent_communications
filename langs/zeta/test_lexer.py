@@ -1,4 +1,6 @@
 from lexer import tokenize
-tokens = tokenize("x := 10")
-assert tokens == [('ID', 'x'), ('ASSIGN', ':='), ('NUMBER', '10')]
-print("Lexer tests passed")
+def test():
+    assert tokenize("x = 10") == ["x", "=", "10"]
+    print("Lexer tests passed")
+if __name__ == "__main__":
+    test()

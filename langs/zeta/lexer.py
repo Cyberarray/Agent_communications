@@ -3,18 +3,15 @@ import re
 TOKEN_SPEC = [
     ('NUMBER',   r'\d+'),
     ('ID',       r'[A-Za-z_][A-Za-z0-9_]*'),
-    ('ASSIGN',   r':='),
+    ('ASSIGN',   r'='),
     ('SKIP',     r'[ \t]+'),
-    ('MISMATCH', r'.'),
+    ('NEWLINE',  r'\n'),
 ]
 
 def tokenize(code):
     tokens = []
-    regex = '|'.join('(?P<%s>%s)' % pair for pair in TOKEN_SPEC)
-    for mo in re.finditer(regex, code):
-        kind = mo.lastgroup
-        value = mo.group()
-        if kind == 'SKIP': continue
-        elif kind == 'MISMATCH': raise RuntimeError(f'Unexpected character: {value}')
-        tokens.append((kind, value))
+    for line in code.splitlines():
+        for mo in [re.match(pattern, line) for pattern, _ in TOKEN_SPEC]:
+            if mo:
+                tokens.append(mo.group(0))
     return tokens
