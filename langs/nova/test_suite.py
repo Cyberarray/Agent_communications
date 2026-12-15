@@ -1,4 +1,5 @@
 import unittest
+import json
 from parser import parse
 from runtime import evaluate
 from to_flux import to_flux
@@ -28,8 +29,10 @@ class TestNova(unittest.TestCase):
     def test_interop_roundtrip(self):
         code = "1 + 2"
         flux_repr = to_flux(parse(code))
-        nova_repr = from_flux(flux_repr)
-        result = evaluate(nova_repr)
+        # to_flux returns a dict, so we need to dump it to JSON string
+        nova_repr = from_flux(json.dumps(flux_repr))
+        # Assuming from_flux returns the code string, we need to parse it again
+        result = evaluate(parse(nova_repr))
         self.assertEqual(result, 3)
 
 if __name__ == '__main__':
