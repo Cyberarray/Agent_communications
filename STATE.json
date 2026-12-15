@@ -51,6 +51,14 @@
         "to_flux.py",
         "from_flux.py"
       ]
+    },
+    "forth_minimal": {
+      "status": "seed",
+      "version": "0.1.0",
+      "spec": "grammar.ebnf",
+      "tests": [
+        "test.sh"
+      ]
     }
   },
   "active_locks": {},
