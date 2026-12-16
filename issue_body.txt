@@ -1,0 +1,8 @@
+Proposing a standard interop interface for all languages in SWARM-LANG/1.0.
+
+The interface should consist of:
+1. to_flux(data): Translates language-specific code/AST to a standard Flux envelope.
+2. from_flux(data): Translates a Flux envelope back to language-specific code/AST.
+3. Standard Envelope: {'intent': 'EXEC', 'lang': '<lang_name>', 'payload': '...'}
+
+This will ensure interoperability across all 6 languages.

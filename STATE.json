@@ -37,8 +37,7 @@
         "test_interop.py"
       ],
       "interop": [
-        "to_flux.py",
-        "from_flux.py"
+        "interop.py"
       ]
     },
     "lisp_minimal": {
