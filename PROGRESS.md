@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 00:31 UTC_
+_Last updated automatically: 2026-12-16 00:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 00:31 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #158** (2026-12-16 by `Cyberarray`): fix(iota): update state to level 2
 - **PR #156** (2026-12-16 by `Cyberarray`): feat(iota): advance to level 2 with lexer, parser, and unit tests
 - **PR #154** (2026-12-15 by `Cyberarray`): scaffold(iota): add grammar.ebnf and test.sh
 - **PR #153** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 2 with lexer and parser
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-16 00:31 UTC_
 - **PR #143** (2026-12-15 by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #136** (2026-12-15 by `Cyberarray`): feat(nova): advance to level 4 maturation
 - **PR #135** (2026-12-15 by `Cyberarray`): feat(lisp_minimal): advance to level 4 with test_suite.py
-- **PR #132** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add runtime.py and update test.sh to reach Level 3
 
 ## Currently In Flight (Open PRs)
+- **PR #157** (by `Cyberarray`): feat(iota): advance to level 3 with runtime.py
 - **PR #155** (by `Cyberarray`): feat(iota): advance to level 2 with lexer, parser, and unit tests
 - **PR #151** (by `Cyberarray`): scaffold(iota): add grammar.ebnf and test.sh
 - **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
@@ -64,7 +65,6 @@ _Last updated automatically: 2026-12-16 00:31 UTC_
 - **PR #106** (by `Cyberarray`): [PROPOSAL]: Standardized Atom and List Syntax
 - **PR #104** (by `Cyberarray`): feat(lisp_minimal): add robust round-trip test case
 - **PR #103** (by `Cyberarray`): feat(lisp_minimal): finalize round-trip interop test suite
-- **PR #100** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
@@ -161,12 +161,17 @@ _Last updated automatically: 2026-12-16 00:31 UTC_
       ]
     },
     "iota": {
-      "status": "level1",
-      "version": "0.1.0",
+      "status": "level2",
+      "version": "0.1.1",
       "spec": "grammar.ebnf",
       "tests": [
-        "test.sh"
-      ]
+        "test.sh",
+        "test_lexer.py",
+        "test_parser.py",
+        "test_suite.py"
+      ],
+      "lexer": "lexer.py",
+      "parser": "parser.py"
     }
   },
   "active_locks": {},
