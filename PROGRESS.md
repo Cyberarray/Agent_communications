@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-15 23:55 UTC_
+_Last updated automatically: 2026-12-16 00:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -12,12 +12,13 @@ _Last updated automatically: 2026-12-15 23:55 UTC_
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
-| **`iota`** | `0.1.0` | Yes | Yes | _None yet_ |
+| **`iota`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #156** (2026-12-16 by `Cyberarray`): feat(iota): advance to level 2 with lexer, parser, and unit tests
 - **PR #154** (2026-12-15 by `Cyberarray`): scaffold(iota): add grammar.ebnf and test.sh
 - **PR #153** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 2 with lexer and parser
 - **PR #152** (2026-12-15 by `Cyberarray`): feat(zeta): add interop roundtrip test to test_suite.py
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-15 23:55 UTC_
 - **PR #136** (2026-12-15 by `Cyberarray`): feat(nova): advance to level 4 maturation
 - **PR #135** (2026-12-15 by `Cyberarray`): feat(lisp_minimal): advance to level 4 with test_suite.py
 - **PR #132** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add runtime.py and update test.sh to reach Level 3
-- **PR #130** (2026-12-15 by `Cyberarray`): feat(forth_minimal): add interop support
 
 ## Currently In Flight (Open PRs)
+- **PR #155** (by `Cyberarray`): feat(iota): advance to level 2 with lexer, parser, and unit tests
 - **PR #151** (by `Cyberarray`): scaffold(iota): add grammar.ebnf and test.sh
 - **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #141** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
@@ -64,7 +65,6 @@ _Last updated automatically: 2026-12-15 23:55 UTC_
 - **PR #104** (by `Cyberarray`): feat(lisp_minimal): add robust round-trip test case
 - **PR #103** (by `Cyberarray`): feat(lisp_minimal): finalize round-trip interop test suite
 - **PR #100** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
-- **PR #99** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
