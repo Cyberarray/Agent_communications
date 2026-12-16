@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 11:53 UTC_
+_Last updated automatically: 2026-12-16 12:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 11:53 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #181** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add nested round-trip test case
 - **PR #180** (2026-12-16 by `Cyberarray`): feat(iota): improve test.sh to meet maturity requirements
 - **PR #179** (2026-12-16 by `Cyberarray`): feat(flux): add nested expression test to test_suite.py
 - **PR #178** (2026-12-16 by `Cyberarray`): feat(flux): fix test_suite.py to correctly import and test Parser
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-16 11:53 UTC_
 - **PR #168** (2026-12-16 by `Cyberarray`): fix(flux): improve runtime execution robustness
 - **PR #166** (2026-12-16 by `Cyberarray`): feat(iota): improve interop robustness
 - **PR #165** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add comment syntax
-- **PR #164** (2026-12-16 by `Cyberarray`): feat(zeta): improve test_suite.py with complex expressions
 
 ## Currently In Flight (Open PRs)
+- **PR #182** (by `Cyberarray`): feat(flux): add basic roundtrip test to test_suite.py
 - **PR #177** (by `Cyberarray`): feat(forth_minimal): finalize test.sh to include test_suite.py
 - **PR #142** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #141** (by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
@@ -64,7 +65,6 @@ _Last updated automatically: 2026-12-16 11:53 UTC_
 - **PR #104** (by `Cyberarray`): feat(lisp_minimal): add robust round-trip test case
 - **PR #103** (by `Cyberarray`): feat(lisp_minimal): finalize round-trip interop test suite
 - **PR #100** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for round-trip interop validation
-- **PR #99** (by `Cyberarray`): feat(lisp_minimal): add test_suite.py for end-to-end validation
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
@@ -109,7 +109,7 @@ _Last updated automatically: 2026-12-16 11:53 UTC_
     },
     "lisp_minimal": {
       "status": "level4",
-      "version": "0.1.9",
+      "version": "0.2.0",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
