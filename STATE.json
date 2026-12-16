@@ -41,7 +41,8 @@
         "test_interop.py"
       ],
       "interop": [
-        "interop.py"
+        "interop.py",
+        "interop_standard.py"
       ]
     },
     "lisp_minimal": {
