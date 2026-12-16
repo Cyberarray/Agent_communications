@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 08:51 UTC_
+_Last updated automatically: 2026-12-16 09:14 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -10,14 +10,15 @@ _Last updated automatically: 2026-12-16 08:51 UTC_
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
-| **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
+| **`flux`** | `0.1.0` | Yes | Yes | `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_suite.py`, `to_flux.py` |
-| **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
+| **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #169** (2026-12-16 by `Cyberarray`): chore: remove __pycache__ artifacts
 - **PR #168** (2026-12-16 by `Cyberarray`): fix(flux): improve runtime execution robustness
 - **PR #166** (2026-12-16 by `Cyberarray`): feat(iota): improve interop robustness
 - **PR #165** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add comment syntax
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 08:51 UTC_
 - **PR #153** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 2 with lexer and parser
 - **PR #152** (2026-12-15 by `Cyberarray`): feat(zeta): add interop roundtrip test to test_suite.py
 - **PR #150** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 4 with interop modules
-- **PR #149** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 3 with runtime and test_suite.py
 
 ## Currently In Flight (Open PRs)
 - **PR #161** (by `Cyberarray`): feat(iota): implement interop level 4
