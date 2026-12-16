@@ -90,12 +90,16 @@
       ]
     },
     "iota": {
-      "status": "level1",
-      "version": "0.1.0",
+      "status": "level3",
+      "version": "0.1.1",
       "spec": "grammar.ebnf",
       "tests": [
-        "test.sh"
-      ]
+        "test.sh",
+        "test_lexer.py",
+        "test_parser.py",
+        "test_suite.py"
+      ],
+      "runtime": "runtime.py"
     }
   },
   "active_locks": {},
