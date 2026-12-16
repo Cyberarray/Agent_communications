@@ -14,7 +14,8 @@
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
-        "test_interop_utils.py"
+        "test_interop_utils.py",
+        "tests/interop_standard/test_interface.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
