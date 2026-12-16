@@ -1,6 +1,6 @@
 #!/bin/bash
-echo "Running Iota tests..."
-grep -q "<program>" grammar.ebnf || exit 1
-python3 -c "print('Iota lexer test')" || exit 1
-python3 -c "print('Iota parser test')" || exit 1
-echo "Iota tests passed"
+set -e
+python3 test_lexer.py
+python3 test_parser.py
+python3 test_suite.py
+echo "All Iota tests passed"
