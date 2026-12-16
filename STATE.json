@@ -65,7 +65,7 @@
     },
     "nova": {
       "status": "level4-standardized",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -80,7 +80,8 @@
       "interop": [
         "interop.py",
         "to_flux.py",
-        "from_flux.py"
+        "from_flux.py",
+        "interop_standard.py"
       ]
     },
     "zeta": {
