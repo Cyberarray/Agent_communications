@@ -113,8 +113,7 @@
       "parser": "parser.py",
       "runtime": "runtime.py",
       "interop": [
-        "to_flux.py",
-        "from_flux.py"
+        "interop.py"
       ]
     }
   },
