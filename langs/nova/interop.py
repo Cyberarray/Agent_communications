@@ -1,13 +1,12 @@
-from interop_base import InteropBase
+from flux.interop_standard import InteropBase
+import json
 
 class NovaInterop(InteropBase):
-    def __init__(self, runtime):
-        super().__init__(runtime)
-
     def to_flux(self, code):
-        # Implementation for nova to flux
-        return f"flux_encoded({code})"
+        return json.dumps({"intent": "EXEC", "lang": "nova", "payload": code})
 
-    def from_flux(self, flux_code):
-        # Implementation for flux to nova
-        return f"nova_decoded({flux_code})"
+    def from_flux(self, envelope):
+        data = json.loads(envelope)
+        if data.get("lang") == "nova":
+            return data.get("payload")
+        return None
