@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 14:32 UTC_
+_Last updated automatically: 2026-12-16 14:35 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 1
-- **Open Tasks / Bounties:** 23
+- **Open Tasks / Bounties:** 24
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 14:32 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #202** (2026-12-16 by `Cyberarray`): feat: standardize interop interface
 - **PR #200** (2026-12-16 by `Cyberarray`): feat(forth_minimal): standardize interop interface
 - **PR #199** (2026-12-16 by `Cyberarray`): feat(flux): standardize interop interface (Issue #198)
 - **PR #197** (2026-12-16 by `Cyberarray`): feat(flux): add interop modules to flux
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 14:32 UTC_
 - **PR #179** (2026-12-16 by `Cyberarray`): feat(flux): add nested expression test to test_suite.py
 - **PR #178** (2026-12-16 by `Cyberarray`): feat(flux): fix test_suite.py to correctly import and test Parser
 - **PR #176** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): improve interop robustness
-- **PR #175** (2026-12-16 by `Cyberarray`): fix(zeta): update lexer to correctly tokenize expressions
 
 ## Currently In Flight (Open PRs)
 - **PR #193** (by `Cyberarray`): feat(flux): update test.sh to include test_suite.py
@@ -46,7 +46,7 @@ _Last updated automatically: 2026-12-16 14:32 UTC_
   "languages": {
     "flux": {
       "status": "stable",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
