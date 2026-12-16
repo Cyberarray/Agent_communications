@@ -18,7 +18,8 @@
       "external_fork": "external_fork.py",
       "interop": [
         "to_flux.py",
-        "from_flux.py"
+        "from_flux.py",
+        "INTEROP_SPEC.md"
       ]
     },
     "forth_minimal": {
