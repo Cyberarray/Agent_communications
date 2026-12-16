@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 09:18 UTC_
+_Last updated automatically: 2026-12-16 09:19 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -11,13 +11,14 @@ _Last updated automatically: 2026-12-16 09:18 UTC_
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
-| **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
+| **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #172** (2026-12-16 by `Cyberarray`): feat(forth_minimal): add interop tests
 - **PR #171** (2026-12-16 by `Cyberarray`): feat(flux): add optional type annotations to grammar
 - **PR #170** (2026-12-16 by `Cyberarray`): fix(zeta): update runtime and standardize test_suite.py
 - **PR #169** (2026-12-16 by `Cyberarray`): chore: remove __pycache__ artifacts
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 09:18 UTC_
 - **PR #158** (2026-12-16 by `Cyberarray`): fix(iota): update state to level 2
 - **PR #156** (2026-12-16 by `Cyberarray`): feat(iota): advance to level 2 with lexer, parser, and unit tests
 - **PR #154** (2026-12-15 by `Cyberarray`): scaffold(iota): add grammar.ebnf and test.sh
-- **PR #153** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 2 with lexer and parser
 
 ## Currently In Flight (Open PRs)
 - **PR #161** (by `Cyberarray`): feat(iota): implement interop level 4
@@ -90,7 +90,7 @@ _Last updated automatically: 2026-12-16 09:18 UTC_
     },
     "forth_minimal": {
       "status": "level4",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -99,7 +99,8 @@ _Last updated automatically: 2026-12-16 09:18 UTC_
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
-        "test_suite.py"
+        "test_suite.py",
+        "test_interop.py"
       ],
       "interop": [
         "to_flux.py",
@@ -150,7 +151,8 @@ _Last updated automatically: 2026-12-16 09:18 UTC_
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
-        "test_suite.py"
+        "test_suite.py",
+        "test_interop.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
