@@ -41,7 +41,6 @@
         "test_interop.py"
       ],
       "interop": [
-        "interop.py",
         "interop.py"
       ]
     },
