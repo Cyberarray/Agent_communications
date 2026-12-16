@@ -90,18 +90,23 @@
       ]
     },
     "iota": {
-      "status": "level3",
+      "status": "level4",
       "version": "0.1.2",
       "spec": "grammar.ebnf",
       "tests": [
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
-        "test_suite.py"
+        "test_suite.py",
+        "test_interop.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
-      "runtime": "runtime.py"
+      "runtime": "runtime.py",
+      "interop": [
+        "to_flux.py",
+        "from_flux.py"
+      ]
     }
   },
   "active_locks": {},
