@@ -15,7 +15,11 @@
         "test_parser.py",
         "test_suite.py"
       ],
-      "external_fork": "external_fork.py"
+      "external_fork": "external_fork.py",
+      "interop": [
+        "to_flux.py",
+        "from_flux.py"
+      ]
     },
     "forth_minimal": {
       "status": "level4",
