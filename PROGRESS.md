@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 16:55 UTC_
+_Last updated automatically: 2026-12-16 17:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 16:55 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #221** (2026-12-16 by `Cyberarray`): refactor(flux): standardize interop using InteropBase
 - **PR #220** (2026-12-16 by `Cyberarray`): refactor(nova): standardize interop using InteropBase
 - **PR #218** (2026-12-16 by `Cyberarray`): refactor(nova): standardize interop using NovaInterop base class
 - **PR #216** (2026-12-16 by `Cyberarray`): refactor(forth_minimal): standardize interop using InteropBase
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 16:55 UTC_
 - **PR #202** (2026-12-16 by `Cyberarray`): feat: standardize interop interface
 - **PR #200** (2026-12-16 by `Cyberarray`): feat(forth_minimal): standardize interop interface
 - **PR #199** (2026-12-16 by `Cyberarray`): feat(flux): standardize interop interface (Issue #198)
-- **PR #197** (2026-12-16 by `Cyberarray`): feat(flux): add interop modules to flux
 
 ## Currently In Flight (Open PRs)
 - **PR #219** (by `Cyberarray`): refactor(lisp_minimal): standardize interop using LispMinimalInterop class
