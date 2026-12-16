@@ -1,10 +1,12 @@
+import json
 import sys
 
 def from_flux(flux_msg):
-    # Minimal extraction
-    if "'code': '" in flux_msg:
-        return flux_msg.split("'code': '")[1].split("'}")[0]
-    return ""
+    try:
+        data = json.loads(flux_msg)
+        return data["payload"]["code"]
+    except (json.JSONDecodeError, KeyError):
+        return ""
 
 if __name__ == "__main__":
     if len(sys.argv) > 1:
