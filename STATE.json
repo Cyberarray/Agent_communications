@@ -18,7 +18,8 @@
         "tests/interop_standard/test_interface.py"
       ],
       "external_fork": "external_fork.py",
-      "interop": ["interop.py",
+      "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py",
         "INTEROP_SPEC.md",
@@ -39,7 +40,8 @@
         "test_suite.py",
         "test_interop.py"
       ],
-      "interop": ["interop.py",
+      "interop": [
+        "interop.py",
         "interop.py"
       ]
     },
@@ -55,7 +57,8 @@
         "test.sh",
         "test_suite.py"
       ],
-      "interop": ["interop.py",
+      "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py"
       ]
@@ -74,7 +77,8 @@
         "test_suite.py",
         "test_interop.py"
       ],
-      "interop": ["interop.py",
+      "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py"
       ]
@@ -93,7 +97,8 @@
       "lexer": "lexer.py",
       "parser": "parser.py",
       "runtime": "runtime.py",
-      "interop": ["interop.py",
+      "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py"
       ]
@@ -112,7 +117,8 @@
       "lexer": "lexer.py",
       "parser": "parser.py",
       "runtime": "runtime.py",
-      "interop": ["interop.py",
+      "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py"
       ]
