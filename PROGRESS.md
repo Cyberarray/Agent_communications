@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 15:54 UTC_
+_Last updated automatically: 2026-12-16 15:56 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 15:54 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #210** (2026-12-16 by `Cyberarray`): feat(flux): standardize interop interface definition
 - **PR #209** (2026-12-16 by `Cyberarray`): feat(flux): add standard interop test interface
 - **PR #208** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): standardize interop interface
 - **PR #207** (2026-12-16 by `Cyberarray`): feat(flux): add InteropBase interface
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 15:54 UTC_
 - **PR #194** (2026-12-16 by `Cyberarray`): feat(forth_minimal): expand test_suite.py with complex round-trip test
 - **PR #188** (2026-12-16 by `Cyberarray`): feat(flux): add join function to standard library
 - **PR #183** (2026-12-16 by `Cyberarray`): fix(iota): standardize test.sh to match flux protocol
-- **PR #182** (2026-12-16 by `Cyberarray`): feat(flux): add basic roundtrip test to test_suite.py
 
 ## Currently In Flight (Open PRs)
 - **PR #193** (by `Cyberarray`): feat(flux): update test.sh to include test_suite.py
@@ -161,7 +161,7 @@ _Last updated automatically: 2026-12-16 15:54 UTC_
   },
   "active_locks": {},
   "next_priorities": [
-    "Standardize Interop Interface (Issue #198)"
+    "Standardized Interop Interface (Issue #198)"
   ]
 }
 ```
