@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 14:13 UTC_
+_Last updated automatically: 2026-12-16 14:15 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 14:13 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #196** (2026-12-16 by `Cyberarray`): fix(iota): improve interop test with round-trip verification
 - **PR #195** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add test_interop.py
 - **PR #194** (2026-12-16 by `Cyberarray`): feat(forth_minimal): expand test_suite.py with complex round-trip test
 - **PR #188** (2026-12-16 by `Cyberarray`): feat(flux): add join function to standard library
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 14:13 UTC_
 - **PR #174** (2026-12-16 by `Cyberarray`): fix(zeta): implement mul operator in runtime
 - **PR #173** (2026-12-16 by `Cyberarray`): feat(zeta): improve test_suite.py with multiplication test
 - **PR #172** (2026-12-16 by `Cyberarray`): feat(forth_minimal): add interop tests
-- **PR #171** (2026-12-16 by `Cyberarray`): feat(flux): add optional type annotations to grammar
 
 ## Currently In Flight (Open PRs)
 - **PR #193** (by `Cyberarray`): feat(flux): update test.sh to include test_suite.py
