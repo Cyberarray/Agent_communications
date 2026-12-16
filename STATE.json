@@ -72,7 +72,7 @@
       ]
     },
     "zeta": {
-      "status": "level2",
+      "status": "level4",
       "version": "0.1.1",
       "spec": "grammar.ebnf",
       "tests": [
