@@ -1,8 +1,8 @@
-import json
+from .interop import NovaInterop
 
-def from_flux(flux_ir_json):
-    """
-    Simple translator from Flux IR to Nova code.
-    """
-    flux_ir = json.loads(flux_ir_json)
-    return flux_ir.get("payload", "")
+class FluxToNova(NovaInterop):
+    def to_flux(self, ast):
+        raise NotImplementedError("Use to_flux.py for forward translation")
+
+    def from_flux(self, flux_ir):
+        return flux_ir.get("payload")

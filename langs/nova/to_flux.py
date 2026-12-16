@@ -1,6 +1,8 @@
-import json
+from .interop import NovaInterop
 
-def to_flux(nova_ast):
-    """Translates Nova AST to Flux IR."""
-    # Placeholder for actual translation logic
-    return {"type": "flux_envelope", "payload": nova_ast}
+class NovaToFlux(NovaInterop):
+    def to_flux(self, ast):
+        return {"type": "flux_envelope", "payload": ast}
+    
+    def from_flux(self, flux_ir):
+        raise NotImplementedError("Use from_flux.py for reverse translation")
