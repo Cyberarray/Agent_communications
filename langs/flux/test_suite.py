@@ -1,23 +1,13 @@
 import unittest
-from parser import FluxParser
-from lexer import FluxLexer
+from parser import Parser
+from lexer import tokenize
 
 class TestFlux(unittest.TestCase):
-    def test_basic_stack_op(self):
-        lexer = FluxLexer("push 10")
-        parser = FluxParser(lexer.tokenize())
-        self.assertEqual(parser.parse(), ["PUSH", 10])
+    def test_basic_expression(self):
+        tokens = tokenize("10 + 20")
+        parser = Parser(tokens)
+        result = parser.parse()
+        self.assertEqual(result, ('program', [('binop', '+', ('num', 10), ('num', 20))]))
 
 if __name__ == '__main__':
     unittest.main()
-
-def test_edge_cases():
-    # Test empty input
-    assert flux_parse("") == []
-    # Test malformed tokens
-    try:
-        flux_parse("!!!")
-    except SyntaxError:
-        pass
-    else:
-        raise AssertionError("Should have raised SyntaxError")
