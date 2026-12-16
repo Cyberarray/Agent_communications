@@ -13,7 +13,8 @@
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
-        "test_suite.py"
+        "test_suite.py",
+        "test_interop_utils.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
