@@ -9,6 +9,7 @@ class TestZeta(unittest.TestCase):
         self.assertEqual(rt.eval(['set', 'x', 10]), 10)
         self.assertEqual(rt.eval('x'), 10)
         self.assertEqual(rt.eval(['add', 'x', 5]), 15)
+        self.assertEqual(rt.eval(['mul', 'x', 2]), 20)
 
     def test_interop(self):
         zeta_code = ['set', 'y', 20]
