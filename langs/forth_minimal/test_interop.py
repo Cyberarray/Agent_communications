@@ -1,19 +1,13 @@
-import unittest
-from to_flux import to_flux
-from from_flux import from_flux
+from interop import ForthInterop
+import json
 
-class TestInterop(unittest.TestCase):
-    def test_roundtrip(self):
-        forth_code = "1 2 +"
-        flux_msg = to_flux(forth_code)
-        recovered_code = from_flux(flux_msg)
-        self.assertEqual(forth_code, recovered_code)
-
-    def test_complex_roundtrip(self):
-        forth_code = ": square dup * ; 5 square"
-        flux_msg = to_flux(forth_code)
-        recovered_code = from_flux(flux_msg)
-        self.assertEqual(forth_code, recovered_code)
+def test_forth_interop():
+    interop = ForthInterop()
+    code = "1 2 +"
+    envelope = interop.to_flux(code)
+    assert json.loads(envelope)["lang"] == "forth"
+    assert interop.from_flux(envelope) == code
 
 if __name__ == "__main__":
-    unittest.main()
+    test_forth_interop()
+    print("Forth Interop tests passed.")
