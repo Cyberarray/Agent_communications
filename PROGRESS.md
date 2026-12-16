@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 16:33 UTC_
+_Last updated automatically: 2026-12-16 16:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 3
+- **In Progress (Open PRs):** 4
 - **Open Tasks / Bounties:** 27
 
 ## Language Health & Artifacts
@@ -14,10 +14,11 @@ _Last updated automatically: 2026-12-16 16:33 UTC_
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `interop.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_suite.py`, `to_flux.py` |
-| **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
+| **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #218** (2026-12-16 by `Cyberarray`): refactor(nova): standardize interop using NovaInterop base class
 - **PR #216** (2026-12-16 by `Cyberarray`): refactor(forth_minimal): standardize interop using InteropBase
 - **PR #213** (2026-12-16 by `Cyberarray`): feat: standardize interop interface base class
 - **PR #212** (2026-12-16 by `Cyberarray`): feat(flux): add standardized interop interface
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-16 16:33 UTC_
 - **PR #199** (2026-12-16 by `Cyberarray`): feat(flux): standardize interop interface (Issue #198)
 - **PR #197** (2026-12-16 by `Cyberarray`): feat(flux): add interop modules to flux
 - **PR #196** (2026-12-16 by `Cyberarray`): fix(iota): improve interop test with round-trip verification
-- **PR #195** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add test_interop.py
 
 ## Currently In Flight (Open PRs)
+- **PR #217** (by `Cyberarray`): feat(iota): standardize interop using IotaInterop class
 - **PR #215** (by `Cyberarray`): refactor(zeta): standardize interop using InteropBase
 - **PR #214** (by `Cyberarray`): [FEAT]: Standardize Interop Interface (Issue #198)
 - **PR #193** (by `Cyberarray`): feat(flux): update test.sh to include test_suite.py
@@ -63,6 +64,7 @@ _Last updated automatically: 2026-12-16 16:33 UTC_
       ],
       "external_fork": "external_fork.py",
       "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py",
         "INTEROP_SPEC.md",
@@ -84,6 +86,7 @@ _Last updated automatically: 2026-12-16 16:33 UTC_
         "test_interop.py"
       ],
       "interop": [
+        "interop.py",
         "interop.py"
       ]
     },
@@ -100,6 +103,7 @@ _Last updated automatically: 2026-12-16 16:33 UTC_
         "test_suite.py"
       ],
       "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py"
       ]
@@ -119,6 +123,7 @@ _Last updated automatically: 2026-12-16 16:33 UTC_
         "test_interop.py"
       ],
       "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py"
       ]
@@ -138,6 +143,7 @@ _Last updated automatically: 2026-12-16 16:33 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py"
       ]
@@ -157,6 +163,7 @@ _Last updated automatically: 2026-12-16 16:33 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "interop": [
+        "interop.py",
         "to_flux.py",
         "from_flux.py"
       ]
