@@ -1,12 +1,12 @@
 # LispMinimal to Flux translator
 import re
 
-def to_flux(lisp_code):
+def to_flux(source_code: str) -> str:
     # Basic escaping for payload
-    escaped = lisp_code.replace("'", "\\'")
+    escaped = source_code.replace("'", "\\'")
     return f"flux_envelope(payload='{escaped}')"
 
-def from_flux(flux_code):
+def from_flux(flux_code: str) -> str:
     # Basic unescaping
     match = re.match(r"flux_envelope\(payload='(.*)'\)", flux_code)
     if match:
