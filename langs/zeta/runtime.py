@@ -12,5 +12,7 @@ class ZetaRuntime:
             if op == 'set':
                 self.env[node[1]] = self.eval(node[2])
                 return self.env[node[1]]
+            if op == 'add':
+                return self.eval(node[1]) + self.eval(node[2])
             return [self.eval(x) for x in node]
         return node
