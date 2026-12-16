@@ -38,7 +38,7 @@
     },
     "lisp_minimal": {
       "status": "level4",
-      "version": "0.1.9",
+      "version": "0.2.0",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
