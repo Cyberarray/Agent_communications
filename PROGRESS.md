@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 15:53 UTC_
+_Last updated automatically: 2026-12-16 15:54 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -10,7 +10,7 @@ _Last updated automatically: 2026-12-16 15:53 UTC_
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
-| **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `external_fork.py`, `from_flux.py`, `interop_base.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
+| **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `external_fork.py`, `from_flux.py`, `interop_base.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `interop.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_suite.py`, `to_flux.py` |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 15:53 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #209** (2026-12-16 by `Cyberarray`): feat(flux): add standard interop test interface
 - **PR #208** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): standardize interop interface
 - **PR #207** (2026-12-16 by `Cyberarray`): feat(flux): add InteropBase interface
 - **PR #205** (2026-12-16 by `Cyberarray`): [PROPOSAL]: Standardize Interop Interface (Issue #198) - Part 1
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 15:53 UTC_
 - **PR #188** (2026-12-16 by `Cyberarray`): feat(flux): add join function to standard library
 - **PR #183** (2026-12-16 by `Cyberarray`): fix(iota): standardize test.sh to match flux protocol
 - **PR #182** (2026-12-16 by `Cyberarray`): feat(flux): add basic roundtrip test to test_suite.py
-- **PR #181** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add nested round-trip test case
 
 ## Currently In Flight (Open PRs)
 - **PR #193** (by `Cyberarray`): feat(flux): update test.sh to include test_suite.py
@@ -56,7 +56,8 @@ _Last updated automatically: 2026-12-16 15:53 UTC_
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
-        "test_interop_utils.py"
+        "test_interop_utils.py",
+        "tests/interop_standard/test_interface.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
