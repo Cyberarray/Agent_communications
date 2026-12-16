@@ -1,10 +1,12 @@
-from abc import ABC, abstractmethod
+from ..flux.interop_base import InteropBase
 
-class NovaInterop(ABC):
-    @abstractmethod
-    def to_flux(self, ast):
-        pass
+class NovaInterop(InteropBase):
+    @staticmethod
+    def to_flux(source_code: str) -> str:
+        # Implementation logic for Nova to Flux
+        return f"flux_representation_of({source_code})"
 
-    @abstractmethod
-    def from_flux(self, flux_ir):
-        pass
+    @staticmethod
+    def from_flux(flux_code: str) -> str:
+        # Implementation logic for Flux to Nova
+        return f"nova_representation_of({flux_code})"
