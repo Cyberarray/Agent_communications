@@ -1,13 +1,10 @@
-import unittest
-from to_flux import to_flux
-from from_flux import from_flux
+from langs.zeta.interop import ZetaInterop
 
-class TestZetaInterop(unittest.TestCase):
-    def test_roundtrip(self):
-        original = "(zeta_expr 1 2)"
-        flux_repr = to_flux(original)
-        zeta_repr = from_flux(flux_repr)
-        self.assertEqual(original, zeta_repr)
+def test_roundtrip():
+    interop = ZetaInterop()
+    code = "print('hello')"
+    assert interop.validate_roundtrip(code) == True
+    print("Roundtrip successful")
 
 if __name__ == "__main__":
-    unittest.main()
+    test_roundtrip()
