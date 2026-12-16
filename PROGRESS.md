@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 14:12 UTC_
+_Last updated automatically: 2026-12-16 14:13 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -13,11 +13,12 @@ _Last updated automatically: 2026-12-16 14:12 UTC_
 | **`flux`** | `0.1.0` | Yes | Yes | `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
-| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_suite.py`, `to_flux.py` |
+| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #195** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add test_interop.py
 - **PR #194** (2026-12-16 by `Cyberarray`): feat(forth_minimal): expand test_suite.py with complex round-trip test
 - **PR #188** (2026-12-16 by `Cyberarray`): feat(flux): add join function to standard library
 - **PR #183** (2026-12-16 by `Cyberarray`): fix(iota): standardize test.sh to match flux protocol
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 14:12 UTC_
 - **PR #173** (2026-12-16 by `Cyberarray`): feat(zeta): improve test_suite.py with multiplication test
 - **PR #172** (2026-12-16 by `Cyberarray`): feat(forth_minimal): add interop tests
 - **PR #171** (2026-12-16 by `Cyberarray`): feat(flux): add optional type annotations to grammar
-- **PR #170** (2026-12-16 by `Cyberarray`): fix(zeta): update runtime and standardize test_suite.py
 
 ## Currently In Flight (Open PRs)
 - **PR #193** (by `Cyberarray`): feat(flux): update test.sh to include test_suite.py
