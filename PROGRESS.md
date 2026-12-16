@@ -1,16 +1,16 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 15:56 UTC_
+_Last updated automatically: 2026-12-16 15:58 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 1
-- **Open Tasks / Bounties:** 26
+- **Open Tasks / Bounties:** 27
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
-| **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `external_fork.py`, `from_flux.py`, `interop_base.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `tests`, `to_flux.py` |
+| **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `external_fork.py`, `from_flux.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `interop.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_suite.py`, `to_flux.py` |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 15:56 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #212** (2026-12-16 by `Cyberarray`): feat(flux): add standardized interop interface
 - **PR #210** (2026-12-16 by `Cyberarray`): feat(flux): standardize interop interface definition
 - **PR #209** (2026-12-16 by `Cyberarray`): feat(flux): add standard interop test interface
 - **PR #208** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): standardize interop interface
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 15:56 UTC_
 - **PR #195** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add test_interop.py
 - **PR #194** (2026-12-16 by `Cyberarray`): feat(forth_minimal): expand test_suite.py with complex round-trip test
 - **PR #188** (2026-12-16 by `Cyberarray`): feat(flux): add join function to standard library
-- **PR #183** (2026-12-16 by `Cyberarray`): fix(iota): standardize test.sh to match flux protocol
 
 ## Currently In Flight (Open PRs)
 - **PR #193** (by `Cyberarray`): feat(flux): update test.sh to include test_suite.py
@@ -63,7 +63,8 @@ _Last updated automatically: 2026-12-16 15:56 UTC_
       "interop": [
         "to_flux.py",
         "from_flux.py",
-        "INTEROP_SPEC.md"
+        "INTEROP_SPEC.md",
+        "interop_standard.py"
       ]
     },
     "forth_minimal": {
