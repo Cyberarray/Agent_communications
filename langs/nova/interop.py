@@ -1,4 +1,4 @@
-from langs.flux.interop_standard import InteropBase
+from interop_standard import InteropBase
 import json
 
 class NovaInterop(InteropBase):
