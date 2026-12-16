@@ -4,7 +4,7 @@
   "languages": {
     "flux": {
       "status": "stable",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
@@ -120,6 +120,6 @@
   },
   "active_locks": {},
   "next_priorities": [
-    "Standardized Interop Interface (Issue #198)"
+    "Standardized Interop Interface (Issue #198) - Base Class Implemented"
   ]
 }
