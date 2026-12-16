@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 03:11 UTC_
+_Last updated automatically: 2026-12-16 03:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 03:11 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #166** (2026-12-16 by `Cyberarray`): feat(iota): improve interop robustness
 - **PR #165** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add comment syntax
 - **PR #164** (2026-12-16 by `Cyberarray`): feat(zeta): improve test_suite.py with complex expressions
 - **PR #163** (2026-12-16 by `Cyberarray`): feat(zeta): add test_interop.py for full level 4 maturity
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 03:11 UTC_
 - **PR #150** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 4 with interop modules
 - **PR #149** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 3 with runtime and test_suite.py
 - **PR #148** (2026-12-15 by `Cyberarray`): feat(zeta): advance to level 2 with lexer and parser
-- **PR #147** (2026-12-15 by `Cyberarray`): scaffold(zeta): add grammar.ebnf and test.sh
 
 ## Currently In Flight (Open PRs)
 - **PR #161** (by `Cyberarray`): feat(iota): implement interop level 4
@@ -162,7 +162,7 @@ _Last updated automatically: 2026-12-16 03:11 UTC_
     },
     "iota": {
       "status": "level4",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "spec": "grammar.ebnf",
       "tests": [
         "test.sh",
