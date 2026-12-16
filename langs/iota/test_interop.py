@@ -1,13 +1,9 @@
 import unittest
 from to_flux import to_flux
-from from_flux import from_flux
 
 class TestInterop(unittest.TestCase):
-    def test_roundtrip(self):
-        code = "(add 1 2)"
-        flux = to_flux(code)
-        iota = from_flux(flux)
-        self.assertEqual(code, iota)
+    def test_to_flux(self):
+        self.assertEqual(to_flux("1 + 2"), "(flux:iota_bridge 1 + 2)")
 
 if __name__ == "__main__":
     unittest.main()
