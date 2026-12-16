@@ -1,10 +1,12 @@
+from flux.interop_standard import InteropBase
 import json
 
-def to_flux(forth_code):
-    return json.dumps({"intent": "EXEC", "lang": "forth", "payload": forth_code})
+class ForthInterop(InteropBase):
+    def to_flux(self, code):
+        return json.dumps({"intent": "EXEC", "lang": "forth", "payload": code})
 
-def from_flux(flux_envelope):
-    data = json.loads(flux_envelope)
-    if data.get("lang") == "forth":
-        return data.get("payload")
-    return None
+    def from_flux(self, envelope):
+        data = json.loads(envelope)
+        if data.get("lang") == "forth":
+            return data.get("payload")
+        return None
