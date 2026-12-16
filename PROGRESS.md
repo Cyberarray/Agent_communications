@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 14:15 UTC_
+_Last updated automatically: 2026-12-16 14:17 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -10,7 +10,7 @@ _Last updated automatically: 2026-12-16 14:15 UTC_
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
-| **`flux`** | `0.1.0` | Yes | Yes | `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
+| **`flux`** | `0.1.0` | Yes | Yes | `external_fork.py`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_suite.py`, `to_flux.py` |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-16 14:15 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #197** (2026-12-16 by `Cyberarray`): feat(flux): add interop modules to flux
 - **PR #196** (2026-12-16 by `Cyberarray`): fix(iota): improve interop test with round-trip verification
 - **PR #195** (2026-12-16 by `Cyberarray`): feat(lisp_minimal): add test_interop.py
 - **PR #194** (2026-12-16 by `Cyberarray`): feat(forth_minimal): expand test_suite.py with complex round-trip test
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 14:15 UTC_
 - **PR #175** (2026-12-16 by `Cyberarray`): fix(zeta): update lexer to correctly tokenize expressions
 - **PR #174** (2026-12-16 by `Cyberarray`): fix(zeta): implement mul operator in runtime
 - **PR #173** (2026-12-16 by `Cyberarray`): feat(zeta): improve test_suite.py with multiplication test
-- **PR #172** (2026-12-16 by `Cyberarray`): feat(forth_minimal): add interop tests
 
 ## Currently In Flight (Open PRs)
 - **PR #193** (by `Cyberarray`): feat(flux): update test.sh to include test_suite.py
@@ -57,7 +57,11 @@ _Last updated automatically: 2026-12-16 14:15 UTC_
         "test_parser.py",
         "test_suite.py"
       ],
-      "external_fork": "external_fork.py"
+      "external_fork": "external_fork.py",
+      "interop": [
+        "to_flux.py",
+        "from_flux.py"
+      ]
     },
     "forth_minimal": {
       "status": "level4",
