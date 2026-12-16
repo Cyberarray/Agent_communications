@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-16 00:51 UTC_
+_Last updated automatically: 2026-12-16 01:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -12,12 +12,13 @@ _Last updated automatically: 2026-12-16 00:51 UTC_
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `__pycache__`, `external_fork.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
-| **`iota`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
+| **`iota`** | `0.1.0` | Yes | Yes | `lexer.py`, `parser.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `__pycache__`, `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #159** (2026-12-16 by `Cyberarray`): feat(iota): advance to level 3 with runtime.py and test_suite.py
 - **PR #158** (2026-12-16 by `Cyberarray`): fix(iota): update state to level 2
 - **PR #156** (2026-12-16 by `Cyberarray`): feat(iota): advance to level 2 with lexer, parser, and unit tests
 - **PR #154** (2026-12-15 by `Cyberarray`): scaffold(iota): add grammar.ebnf and test.sh
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-16 00:51 UTC_
 - **PR #144** (2026-12-15 by `Cyberarray`): feat(forth_minimal): fix interop scripts and test_suite.py
 - **PR #143** (2026-12-15 by `Cyberarray`): feat(forth_minimal): advance to level 4 with test_suite.py
 - **PR #136** (2026-12-15 by `Cyberarray`): feat(nova): advance to level 4 maturation
-- **PR #135** (2026-12-15 by `Cyberarray`): feat(lisp_minimal): advance to level 4 with test_suite.py
 
 ## Currently In Flight (Open PRs)
 - **PR #157** (by `Cyberarray`): feat(iota): advance to level 3 with runtime.py
@@ -161,8 +161,8 @@ _Last updated automatically: 2026-12-16 00:51 UTC_
       ]
     },
     "iota": {
-      "status": "level2",
-      "version": "0.1.1",
+      "status": "level3",
+      "version": "0.1.2",
       "spec": "grammar.ebnf",
       "tests": [
         "test.sh",
@@ -171,7 +171,8 @@ _Last updated automatically: 2026-12-16 00:51 UTC_
         "test_suite.py"
       ],
       "lexer": "lexer.py",
-      "parser": "parser.py"
+      "parser": "parser.py",
+      "runtime": "runtime.py"
     }
   },
   "active_locks": {},
