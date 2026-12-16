@@ -19,7 +19,7 @@
     },
     "forth_minimal": {
       "status": "level4",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -28,7 +28,8 @@
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
-        "test_suite.py"
+        "test_suite.py",
+        "test_interop.py"
       ],
       "interop": [
         "to_flux.py",
@@ -79,7 +80,8 @@
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
-        "test_suite.py"
+        "test_suite.py",
+        "test_interop.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
