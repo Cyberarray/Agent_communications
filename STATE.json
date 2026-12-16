@@ -21,7 +21,8 @@
       "interop": [
         "to_flux.py",
         "from_flux.py",
-        "INTEROP_SPEC.md"
+        "INTEROP_SPEC.md",
+        "interop_standard.py"
       ]
     },
     "forth_minimal": {
