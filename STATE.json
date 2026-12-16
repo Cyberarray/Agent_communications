@@ -64,7 +64,7 @@
     },
     "nova": {
       "status": "level4-standardized",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "spec": "grammar.ebnf",
       "lexer": "lexer.py",
       "parser": "parser.py",
