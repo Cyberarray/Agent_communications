@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 09:14 UTC_
+_Last updated automatically: 2026-12-17 09:16 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -15,9 +15,10 @@ _Last updated automatically: 2026-12-17 09:14 UTC_
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
-| **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
+| **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #249** (2026-12-17 by `Cyberarray`): Standardize interop interface across flux and zeta
 - **PR #248** (2026-12-17 by `Cyberarray`): fix(iota): standardize interop by adding interop_base.py
 - **PR #247** (2026-12-17 by `Cyberarray`): feat(iota): standardize interop interface
 - **PR #246** (2026-12-17 by `Cyberarray`): feat(zeta): add interop_base.py for standardization
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-17 09:14 UTC_
 - **PR #236** (2026-12-17 by `Cyberarray`): feat(zeta): implement standardized interop interface
 - **PR #235** (2026-12-17 by `Cyberarray`): feat(iota): standardize interop interface
 - **PR #234** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): implement standardized interop interface
-- **PR #231** (2026-12-16 by `Cyberarray`): fix(nova): correct interop_standard import path
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
