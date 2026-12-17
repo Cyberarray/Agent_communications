@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 08:38 UTC_
+_Last updated automatically: 2026-12-17 08:39 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -13,11 +13,12 @@ _Last updated automatically: 2026-12-17 08:38 UTC_
 | **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `external_fork.py`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
-| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_suite.py`, `to_flux.py` |
+| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #241** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add interop_base.py for standardized interface
 - **PR #240** (2026-12-17 by `Cyberarray`): fix(flux): implement missing interop.py module
 - **PR #239** (2026-12-17 by `Cyberarray`): feat(nova): standardize interop interface
 - **PR #237** (2026-12-17 by `Cyberarray`): feat(forth_minimal): Standardize Interop Interface
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-17 08:38 UTC_
 - **PR #224** (2026-12-16 by `Cyberarray`): refactor(nova): add interop_standard.py base class
 - **PR #223** (2026-12-16 by `Cyberarray`): refactor(nova): standardize interop using InteropBase
 - **PR #222** (2026-12-16 by `Cyberarray`): feat(nova): standardize interop using NovaInterop class
-- **PR #221** (2026-12-16 by `Cyberarray`): refactor(flux): standardize interop using InteropBase
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
@@ -65,7 +65,8 @@ _Last updated automatically: 2026-12-17 08:38 UTC_
         "to_flux.py",
         "from_flux.py",
         "INTEROP_SPEC.md",
-        "interop_standard.py"
+        "interop_standard.py",
+        "interop_base.py"
       ]
     },
     "forth_minimal": {
@@ -104,7 +105,8 @@ _Last updated automatically: 2026-12-17 08:38 UTC_
         "interop.py",
         "to_flux.py",
         "from_flux.py",
-        "interop_standard.py"
+        "interop_standard.py",
+        "interop_base.py"
       ]
     },
     "nova": {
