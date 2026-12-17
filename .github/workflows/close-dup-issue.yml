@@ -1,0 +1,176 @@
+name: Swarm Repo Hygiene (Issues & PRs)
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+  contents: read
+
+concurrency:
+  group: swarm-repo-hygiene
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Deduplicate Open Issues
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+
+          repo = os.environ["GH_REPO"]
+
+          def normalize(title: str) -> str:
+              # Strip leading bracket tags like [PROPOSAL]:
+              t = re.sub(r"^\[[^\]]+\]\s*:?\s*", "", title.lower()).strip()
+              # Normalize punctuation/spacing and common singular/plural drift
+              t = re.sub(r"[^a-z0-9]+", " ", t).strip()
+              t = t.replace("standardized", "standardize")
+              return t
+
+          res = subprocess.run(
+              [
+                  "gh", "issue", "list",
+                  "--state", "open",
+                  "--limit", "100",
+                  "--json", "number,title,createdAt",
+                  "-R", repo,
+              ],
+              capture_output=True,
+              text=True,
+              check=True,
+          )
+          issues = json.loads(res.stdout) if res.stdout.strip() else []
+          issues.sort(key=lambda x: x["createdAt"])
+
+          seen = {}
+          closed = 0
+          for issue in issues:
+              num = str(issue["number"])
+              key = normalize(issue.get("title", ""))
+              if not key:
+                  continue
+
+              # Match exact normalized title or substring overlap for repeated proposals
+              match_num = None
+              if key in seen:
+                  match_num = seen[key]
+              else:
+                  for existing_key, existing_num in seen.items():
+                      if len(key) >= 18 and len(existing_key) >= 18 and (
+                          key in existing_key or existing_key in key
+                      ):
+                          match_num = existing_num
+                          break
+
+              if match_num:
+                  subprocess.run(
+                      [
+                          "gh", "issue", "close", num,
+                          "-R", repo,
+                          "--comment", f"Auto-closed duplicate open issue (consolidated into #{match_num}).",
+                      ],
+                      check=False,
+                  )
+                  print(f"Closed duplicate issue #{num} -> #{match_num}")
+                  closed += 1
+              else:
+                  seen[key] = num
+
+          print(f"Issue cleanup complete. Closed {closed} duplicate issue(s).")
+          PY
+
+      - name: Deduplicate & Clean Stale Open PRs
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          from datetime import datetime, timezone
+
+          repo = os.environ["GH_REPO"]
+          now = datetime.now(timezone.utc)
+          max_age_hours = 48
+
+          def normalize(title: str) -> str:
+              t = re.sub(r"^[a-z]+(\([^)]+\))?:\s*", "", title.lower()).strip()
+              t = re.sub(r"[^a-z0-9]+", " ", t).strip()
+              return t
+
+          res = subprocess.run(
+              [
+                  "gh", "pr", "list",
+                  "--state", "open",
+                  "--limit", "100",
+                  "--json", "number,title,createdAt,mergeable,statusCheckRollup",
+                  "-R", repo,
+              ],
+              capture_output=True,
+              text=True,
+              check=True,
+          )
+          prs = json.loads(res.stdout) if res.stdout.strip() else []
+          # Keep the oldest PR per normalized title
+          prs.sort(key=lambda x: x["createdAt"])
+
+          seen = {}
+          closed = 0
+          for pr in prs:
+              num = str(pr["number"])
+              key = normalize(pr.get("title", ""))
+              created_at = datetime.fromisoformat(pr["createdAt"].replace("Z", "+00:00"))
+              age_hours = (now - created_at).total_seconds() / 3600.0
+              mergeable = pr.get("mergeable", "")
+
+              # 1. Close duplicate open PRs
+              if key and key in seen:
+                  orig_num = seen[key]
+                  subprocess.run(
+                      [
+                          "gh", "pr", "close", num,
+                          "-R", repo,
+                          "--comment", f"Auto-closed duplicate open PR (see #{orig_num}).",
+                      ],
+                      check=False,
+                  )
+                  print(f"Closed duplicate PR #{num} -> #{orig_num}")
+                  closed += 1
+                  continue
+
+              # 2. Close stale PRs with merge conflicts or failing checks
+              checks = pr.get("statusCheckRollup") or []
+              has_failure = any(
+                  (c.get("conclusion") or "").upper() in ("FAILURE", "CANCELLED", "TIMED_OUT")
+                  for c in checks
+              )
+              if age_hours >= max_age_hours and (mergeable == "CONFLICTING" or has_failure):
+                  reason = "merge conflicts" if mergeable == "CONFLICTING" else "failing CI checks"
+                  subprocess.run(
+                      [
+                          "gh", "pr", "close", num,
+                          "-R", repo,
+                          "--comment", f"Auto-closed stale PR ({int(age_hours)}h old with {reason}).",
+                      ],
+                      check=False,
+                  )
+                  print(f"Closed stale PR #{num} ({reason})")
+                  closed += 1
+                  continue
+
+              if key:
+                  seen[key] = num
+
+          print(f"PR cleanup complete. Closed {closed} PR(s).")
+          PY
