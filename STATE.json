@@ -18,7 +18,8 @@
         "tests/interop_standard/test_interface.py",
         "tests/interop_cross/test_flux_lisp_roundtrip.py",
         "tests/test_interop_deep_v2.py",
-        "tests/test_interop_deep_v2.py"
+        "tests/test_interop_deep_v2.py",
+        "tests/interop_cross/test_flux_zeta_roundtrip.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
