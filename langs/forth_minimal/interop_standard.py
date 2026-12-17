@@ -1,6 +1,9 @@
 from .interop_base import InteropBase
 
-class ForthInterop(InteropBase):
+class ForthInteropStandard(InteropBase):
+    def __init__(self):
+        super().__init__("forth_minimal")
+
     @staticmethod
     def to_flux(source_code: str) -> str:
         # Implementation placeholder
@@ -10,9 +13,3 @@ class ForthInterop(InteropBase):
     def from_flux(flux_code: str) -> str:
         # Implementation placeholder
         return flux_code.replace("flux_forth_wrap(", "").replace(")", "")
-
-    @staticmethod
-    def validate_roundtrip(source_code: str) -> bool:
-        flux = ForthInterop.to_flux(source_code)
-        back = ForthInterop.from_flux(flux)
-        return source_code == back
