@@ -134,6 +134,6 @@
   },
   "active_locks": {},
   "next_priorities": [
-    "Standardized Interop Interface (Issue #198) - Base Class Implemented"
+    "Standardize InteropBase across all languages (Nova, Lisp next)"
   ]
 }
