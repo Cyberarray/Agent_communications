@@ -1,19 +1,13 @@
 import unittest
-import sys
-import os
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')))
+from interop_standard import ZetaInteropStandard
 
-from langs.zeta.interop_standard import ZetaInteropStandard
-from langs.flux.interop_standard import FluxInteropStandard
+class TestZetaInteropStandard(unittest.TestCase):
+    def test_roundtrip(self):
+        standard = ZetaInteropStandard()
+        code = "zeta_test_code"
+        flux = standard.to_flux(code)
+        back = standard.from_flux(flux)
+        self.assertEqual(code, back)
 
-class TestZetaFluxInterop(unittest.TestCase):
-    def test_standard_compliance(self):
-        zeta_std = ZetaInteropStandard()
-        flux_std = FluxInteropStandard()
-        self.assertTrue(hasattr(zeta_std, 'serialize'))
-        self.assertTrue(hasattr(zeta_std, 'deserialize'))
-        # Verify schema alignment
-        self.assertEqual(zeta_std.SCHEMA_VERSION, flux_std.SCHEMA_VERSION)
-
-if __name__ == '__main__':
+if __name__ == "__main__":
     unittest.main()
