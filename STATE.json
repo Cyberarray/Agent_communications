@@ -79,7 +79,8 @@
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v6.py",
         "tests/test_roundtrip_deep_v7.py",
-        "tests/test_roundtrip_deep_v8.py"
+        "tests/test_roundtrip_deep_v8.py",
+        "tests/test_roundtrip_deep_v9.py"
       ],
       "interop": [
         "interop.py",
