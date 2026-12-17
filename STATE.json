@@ -48,6 +48,7 @@
         "test_roundtrip.py",
         "test_roundtrip_consistency.py",
         "test_roundtrip_stress.py",
+        "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v2.py"
       ],
       "interop": [
