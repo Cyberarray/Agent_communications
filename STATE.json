@@ -23,7 +23,8 @@
         "to_flux.py",
         "from_flux.py",
         "INTEROP_SPEC.md",
-        "interop_standard.py"
+        "interop_standard.py",
+        "interop_base.py"
       ]
     },
     "forth_minimal": {
@@ -62,7 +63,8 @@
         "interop.py",
         "to_flux.py",
         "from_flux.py",
-        "interop_standard.py"
+        "interop_standard.py",
+        "interop_base.py"
       ]
     },
     "nova": {
