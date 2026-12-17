@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 08:57 UTC_
+_Last updated automatically: 2026-12-17 09:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-17 08:57 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #247** (2026-12-17 by `Cyberarray`): feat(iota): standardize interop interface
 - **PR #246** (2026-12-17 by `Cyberarray`): feat(zeta): add interop_base.py for standardization
 - **PR #245** (2026-12-17 by `Cyberarray`): feat(iota): add standard interop test suite
 - **PR #244** (2026-12-17 by `Cyberarray`): refactor(nova): standardize interop_standard.py
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-17 08:57 UTC_
 - **PR #234** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): implement standardized interop interface
 - **PR #231** (2026-12-16 by `Cyberarray`): fix(nova): correct interop_standard import path
 - **PR #228** (2026-12-16 by `Cyberarray`): refactor(forth_minimal): standardize interop using InteropBase
-- **PR #227** (2026-12-16 by `Cyberarray`): fix(nova): correct interop import path and update test_interop.py
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
@@ -158,7 +158,7 @@ _Last updated automatically: 2026-12-17 08:57 UTC_
     },
     "iota": {
       "status": "level4-standardized",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "spec": "grammar.ebnf",
       "tests": [
         "test.sh",
