@@ -66,7 +66,8 @@
         "test_interop_standard.py",
         "test_roundtrip.py",
         "test_interop_robust.py",
-        "test_roundtrip_consistency.py"
+        "test_roundtrip_consistency.py",
+        "test_roundtrip_robust.py"
       ],
       "interop": [
         "interop.py",
