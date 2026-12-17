@@ -39,7 +39,7 @@
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
-        "test_interop.py"
+        "test_interop.py", "test_interop_standard.py"
       ],
       "interop": [
         "interop.py",
@@ -79,7 +79,7 @@
         "test_parser.py",
         "test_runtime.py",
         "test_suite.py",
-        "test_interop.py",
+        "test_interop.py", "test_interop_standard.py",
         "test_interop_standard.py"
       ],
       "interop": [
@@ -98,7 +98,7 @@
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
-        "test_interop.py"
+        "test_interop.py", "test_interop_standard.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -119,7 +119,7 @@
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
-        "test_interop.py"
+        "test_interop.py", "test_interop_standard.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
