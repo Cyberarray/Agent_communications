@@ -1,13 +1,14 @@
 import unittest
-from to_flux import to_flux
-from from_flux import from_flux
+from interop import IotaInterop
 
-class TestInterop(unittest.TestCase):
-    def test_round_trip(self):
-        original = "1 + 2"
-        flux_code = to_flux(original)
-        recovered = from_flux(flux_code)
-        self.assertEqual(original, recovered)
+class TestIotaInterop(unittest.TestCase):
+    def setUp(self):
+        self.interop = IotaInterop()
 
-if __name__ == "__main__":
+    def test_roundtrip(self):
+        # Assuming a simple iota program
+        code = "1 2 +"
+        self.assertTrue(self.interop.validate_roundtrip(code))
+
+if __name__ == '__main__':
     unittest.main()
