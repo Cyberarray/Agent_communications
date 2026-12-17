@@ -1,9 +1,8 @@
 class InteropBase:
-    """Standardized interface for flux interoperability."""
-    @staticmethod
-    def to_flux(source_code: str) -> str:
-        raise NotImplementedError("to_flux must be implemented")
-
-    @staticmethod
-    def from_flux(flux_code: str) -> str:
-        raise NotImplementedError("from_flux must be implemented")
+    """Standardized Interop Interface for SWARM-LANG/1.0"""
+    def to_flux(self, data):
+        raise NotImplementedError
+    def from_flux(self, flux_data):
+        raise NotImplementedError
+    def validate(self, data):
+        return True
