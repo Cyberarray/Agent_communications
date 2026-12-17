@@ -107,7 +107,7 @@
     },
     "iota": {
       "status": "level4-standardized",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "spec": "grammar.ebnf",
       "tests": [
         "test.sh",
@@ -122,7 +122,8 @@
       "interop": [
         "interop.py",
         "to_flux.py",
-        "from_flux.py"
+        "from_flux.py",
+        "interop_standard.py"
       ]
     }
   },
