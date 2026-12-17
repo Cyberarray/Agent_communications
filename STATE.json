@@ -164,7 +164,9 @@
         "test_roundtrip.py",
         "test_roundtrip_consistency.py",
         "test_roundtrip_stress.py",
-        "test_interop_robust.py"
+        "test_interop_robust.py",
+        "tests/test_roundtrip_deep_v2.py",
+        "tests/test_roundtrip_deep_v2.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
