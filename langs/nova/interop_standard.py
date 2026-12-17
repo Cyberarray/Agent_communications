@@ -1,19 +1,13 @@
-"""
-Standardized Interop Interface for SWARM-LANG/1.0
-Provides a common base for cross-language translation.
-"""
+import sys
+import os
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))
+from langs.flux.interop_base import InteropBase
 
-class InteropBase:
-    def __init__(self, lang_name):
-        self.lang_name = lang_name
+class NovaInterop(InteropBase):
+    @staticmethod
+    def to_flux(source_code: str) -> str:
+        return f"nova_to_flux({source_code})"
 
-    def to_flux(self, source_code):
-        raise NotImplementedError("to_flux not implemented")
-
-    def from_flux(self, flux_code):
-        raise NotImplementedError("from_flux not implemented")
-
-    def validate_roundtrip(self, source_code):
-        flux = self.to_flux(source_code)
-        back = self.from_flux(flux)
-        return source_code == back
+    @staticmethod
+    def from_flux(flux_code: str) -> str:
+        return flux_code.replace("nova_to_flux(", "").replace(")", "")
