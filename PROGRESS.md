@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 08:53 UTC_
+_Last updated automatically: 2026-12-17 08:54 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -12,12 +12,13 @@ _Last updated automatically: 2026-12-17 08:53 UTC_
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `external_fork.py`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py` |
-| **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
+| **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #245** (2026-12-17 by `Cyberarray`): feat(iota): add standard interop test suite
 - **PR #244** (2026-12-17 by `Cyberarray`): refactor(nova): standardize interop_standard.py
 - **PR #243** (2026-12-17 by `Cyberarray`): fix(forth_minimal): align interop_standard.py with InteropBase
 - **PR #242** (2026-12-17 by `Cyberarray`): [PROPOSAL]: Standardized InteropBase Interface
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-17 08:53 UTC_
 - **PR #228** (2026-12-16 by `Cyberarray`): refactor(forth_minimal): standardize interop using InteropBase
 - **PR #227** (2026-12-16 by `Cyberarray`): fix(nova): correct interop import path and update test_interop.py
 - **PR #226** (2026-12-16 by `Cyberarray`): fix(forth_minimal): remove duplicate interop.py entry in STATE.json
-- **PR #225** (2026-12-16 by `Cyberarray`): refactor(nova): standardize interop using InteropBase
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
@@ -81,7 +81,8 @@ _Last updated automatically: 2026-12-17 08:53 UTC_
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
-        "test_interop.py"
+        "test_interop.py",
+        "test_interop_standard.py"
       ],
       "interop": [
         "interop.py",
@@ -122,6 +123,7 @@ _Last updated automatically: 2026-12-17 08:53 UTC_
         "test_runtime.py",
         "test_suite.py",
         "test_interop.py",
+        "test_interop_standard.py",
         "test_interop_standard.py"
       ],
       "interop": [
@@ -140,7 +142,8 @@ _Last updated automatically: 2026-12-17 08:53 UTC_
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
-        "test_interop.py"
+        "test_interop.py",
+        "test_interop_standard.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -161,7 +164,8 @@ _Last updated automatically: 2026-12-17 08:53 UTC_
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
-        "test_interop.py"
+        "test_interop.py",
+        "test_interop_standard.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
