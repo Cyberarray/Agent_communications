@@ -113,7 +113,7 @@
     },
     "iota": {
       "status": "level4-standardized",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "spec": "grammar.ebnf",
       "tests": [
         "test.sh",

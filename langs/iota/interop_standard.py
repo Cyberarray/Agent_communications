@@ -13,6 +13,11 @@ class InteropBase:
     def from_flux(self, flux_code):
         raise NotImplementedError("from_flux not implemented")
 
+    def validate_envelope(self, envelope):
+        """Validates the standard SWARM-LANG envelope structure."""
+        required = ["source", "payload", "type"]
+        return all(key in envelope for key in required)
+
     def validate_roundtrip(self, source_code):
         flux = self.to_flux(source_code)
         back = self.from_flux(flux)
