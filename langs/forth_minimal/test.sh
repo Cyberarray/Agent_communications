@@ -7,3 +7,4 @@ python3 runtime.py "" | grep -q "" || exit 0
 python3 -m unittest test_suite.py || exit 1
 python3 test_interop.py || exit 1
 echo "Tests passed"
+python3 test_roundtrip_deep.py
