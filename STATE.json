@@ -75,6 +75,7 @@
         "test_roundtrip_stress_v2.py",
         "test_roundtrip_stress_v3.py"
         "test_roundtrip_deep_v3.py",
+        "test_roundtrip_deep_v4.py",
       ],
       "interop": [
         "interop.py",
