@@ -40,7 +40,8 @@
         "test_parser.py",
         "test_suite.py",
         "test_interop.py",
-        "test_interop_standard.py"
+        "test_interop_standard.py",
+        "test_interop_robust.py"
       ],
       "interop": [
         "interop.py",
