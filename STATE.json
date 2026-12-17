@@ -97,7 +97,8 @@
         "tests/test_roundtrip_deep_v19.py",
         "tests/test_roundtrip_deep_v20.py",
         "tests/test_roundtrip_deep_v21.py",
-        "tests/test_roundtrip_deep_v22.py"
+        "tests/test_roundtrip_deep_v22.py",
+        "tests/test_roundtrip_deep_v23.py"
       ],
       "interop": [
         "interop.py",
