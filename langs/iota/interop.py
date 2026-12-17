@@ -1,4 +1,4 @@
-from interop_standard import InteropBase
+from interop_base import InteropBase
 from to_flux import to_flux
 from from_flux import from_flux
 
