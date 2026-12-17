@@ -45,8 +45,10 @@
         "test_interop_robust.py",
         "test_roundtrip.py",
         "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
         "test_interop_robust.py",
         "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
         
       ],
       "interop": [
@@ -69,8 +71,10 @@
         "test_interop_standard.py",
         "test_roundtrip.py",
         "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
         "test_interop_robust.py",
         "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
         "test_roundtrip_robust.py",
         "test_roundtrip_deep.py",
         "test_roundtrip_robust.py",
@@ -122,6 +126,7 @@
         "test_interop_standard.py",
         "test_roundtrip.py",
         "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
         "test_interop_robust.py"
       ],
       "lexer": "lexer.py",
@@ -148,6 +153,7 @@
         "test_interop_standard.py",
         "test_roundtrip.py",
         "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
         "test_interop_robust.py"
       ],
       "lexer": "lexer.py",
