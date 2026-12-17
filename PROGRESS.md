@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 12:01 UTC_
+_Last updated automatically: 2026-12-17 12:03 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-17 12:01 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #292** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v12
 - **PR #291** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v11
 - **PR #290** (2026-12-17 by `Cyberarray`): feat(nova): add round-trip consistency test v2
 - **PR #289** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v10
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-17 12:01 UTC_
 - **PR #280** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v3
 - **PR #279** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip stress test v3
 - **PR #278** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add stress round-trip test
-- **PR #277** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v2
 
 ## Currently In Flight (Open PRs)
 - **PR #276** (by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test
@@ -128,7 +128,8 @@ _Last updated automatically: 2026-12-17 12:01 UTC_
         "tests/test_roundtrip_deep_v8.py",
         "tests/test_roundtrip_deep_v9.py",
         "tests/test_roundtrip_deep_v10.py",
-        "tests/test_roundtrip_deep_v11.py"
+        "tests/test_roundtrip_deep_v11.py",
+        "tests/test_roundtrip_deep_v12.py"
       ],
       "interop": [
         "interop.py",
