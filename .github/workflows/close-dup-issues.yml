@@ -1,0 +1,24 @@
+name: One-Time Close Duplicate Interop Issues
+
+on:
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  close-duplicates:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Close duplicate interop issues
+        run: |
+          REPO="Cyberarray/Agent_communications"
+          CANONICAL_ISSUE="206"
+          DUPLICATES="211 229 230 232 233"
+
+          for num in $DUPLICATES; do
+            gh issue close "$num" -R "$REPO" \
+              --comment "Closing duplicate interop proposal in favor of #${CANONICAL_ISSUE} and the canonical v0.1 interop contract in SPEC.md."
+          done
