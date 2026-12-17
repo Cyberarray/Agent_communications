@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 13:45 UTC_
+_Last updated automatically: 2026-12-17 13:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 5
+- **In Progress (Open PRs):** 6
 - **Open Tasks / Bounties:** 18
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-17 13:45 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #316** (2026-12-17 by `Cyberarray`): feat(iota): add deep interop round-trip test v4
 - **PR #315** (2026-12-17 by `Cyberarray`): feat(flux): add flux-zeta cross-language round-trip test
 - **PR #314** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v23
 - **PR #313** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v22
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-17 13:45 UTC_
 - **PR #303** (2026-12-17 by `Cyberarray`): feat(flux): add deep interop round-trip test v2
 - **PR #302** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v18
 - **PR #301** (2026-12-17 by `Cyberarray`): fix(zeta): standardize interop interface
-- **PR #300** (2026-12-17 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test
 
 ## Currently In Flight (Open PRs)
+- **PR #317** (by `Cyberarray`): feat(flux): add flux-iota round-trip test
 - **PR #304** (by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test
 - **PR #264** (by `Cyberarray`): feat(nova): add interop round-trip test
 - **PR #263** (by `Cyberarray`): feat(flux): add deep interop round-trip test
@@ -227,7 +228,8 @@ _Last updated automatically: 2026-12-17 13:45 UTC_
         "test_interop_robust.py",
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v2.py",
-        "tests/test_roundtrip_deep_v3.py"
+        "tests/test_roundtrip_deep_v3.py",
+        "tests/test_roundtrip_deep_v4.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
