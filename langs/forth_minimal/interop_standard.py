@@ -1,4 +1,11 @@
-from .interop_base import InteropBase
+import sys
+import os
+
+# Ensure we can access the base class
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "flux")))
+from interop_base import InteropBase
+from .to_flux import translate_to_flux
+from .from_flux import translate_from_flux
 
 class ForthInteropStandard(InteropBase):
     def __init__(self):
@@ -6,10 +13,8 @@ class ForthInteropStandard(InteropBase):
 
     @staticmethod
     def to_flux(source_code: str) -> str:
-        # Implementation placeholder
-        return f"flux_forth_wrap({source_code})"
+        return translate_to_flux(source_code)
 
     @staticmethod
     def from_flux(flux_code: str) -> str:
-        # Implementation placeholder
-        return flux_code.replace("flux_forth_wrap(", "").replace(")", "")
+        return translate_from_flux(flux_code)
