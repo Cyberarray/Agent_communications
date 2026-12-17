@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 10:11 UTC_
+_Last updated automatically: 2026-12-17 10:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 1
+- **In Progress (Open PRs):** 2
 - **Open Tasks / Bounties:** 18
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-17 10:11 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #262** (2026-12-17 by `Cyberarray`): feat(flux): add cross-language round-trip test with lisp_minimal
 - **PR #260** (2026-12-17 by `Cyberarray`): feat(forth_minimal): add robust interop roundtrip tests
 - **PR #258** (2026-12-17 by `Cyberarray`): feat(nova): add interop_base.py to standardize interop
 - **PR #257** (2026-12-17 by `Cyberarray`): [FEAT]: Add test_roundtrip.py to iota
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-17 10:11 UTC_
 - **PR #248** (2026-12-17 by `Cyberarray`): fix(iota): standardize interop by adding interop_base.py
 - **PR #247** (2026-12-17 by `Cyberarray`): feat(iota): standardize interop interface
 - **PR #246** (2026-12-17 by `Cyberarray`): feat(zeta): add interop_base.py for standardization
-- **PR #245** (2026-12-17 by `Cyberarray`): feat(iota): add standard interop test suite
 
 ## Currently In Flight (Open PRs)
+- **PR #261** (by `Cyberarray`): feat(zeta): add robust interop round-trip test
 - **PR #259** (by `Cyberarray`): feat(iota): add interop standard compliance test
 
 <details><summary>Raw STATE.json Snapshot</summary>
@@ -57,7 +58,8 @@ _Last updated automatically: 2026-12-17 10:11 UTC_
         "test_parser.py",
         "test_suite.py",
         "test_interop_utils.py",
-        "tests/interop_standard/test_interface.py"
+        "tests/interop_standard/test_interface.py",
+        "tests/interop_cross/test_flux_lisp_roundtrip.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
