@@ -118,7 +118,8 @@
         "test_interop.py",
         "test_interop_standard.py",
         "tests/test_roundtrip_consistency_v2.py",
-        "test_roundtrip_consistency_v2.py"
+        "test_roundtrip_consistency_v2.py",
+        "tests/test_roundtrip_deep_v2.py"
       ],
       "interop": [
         "interop.py",
