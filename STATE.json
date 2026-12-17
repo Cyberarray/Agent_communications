@@ -42,7 +42,8 @@
         "test_suite.py",
         "test_interop.py",
         "test_interop_standard.py",
-        "test_interop_robust.py"
+        "test_interop_robust.py",
+        "test_roundtrip.py"
       ],
       "interop": [
         "interop.py",
