@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 11:01 UTC_
+_Last updated automatically: 2026-12-17 11:03 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -13,11 +13,12 @@ _Last updated automatically: 2026-12-17 11:01 UTC_
 | **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `external_fork.py`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_suite.py`, `to_flux.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `to_flux.py` |
-| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_robust.py`, `test_suite.py`, `to_flux.py` |
+| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_robust.py`, `test_suite.py`, `to_flux.py` |
 | **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #272** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test
 - **PR #271** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add robust interop round-trip test
 - **PR #270** (2026-12-17 by `Cyberarray`): feat(forth_minimal): add roundtrip consistency test
 - **PR #269** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add robust interop round-trip test
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-17 11:01 UTC_
 - **PR #256** (2026-12-17 by `Cyberarray`): feat(zeta): add round-trip interop test
 - **PR #255** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add interop standard test
 - **PR #254** (2026-12-17 by `Cyberarray`): fix: standardize forth_minimal interop_standard.py
-- **PR #253** (2026-12-17 by `Cyberarray`): fix(forth_minimal): standardize interop interface
 
 ## Currently In Flight (Open PRs)
 - **PR #264** (by `Cyberarray`): feat(nova): add interop round-trip test
@@ -116,7 +116,8 @@ _Last updated automatically: 2026-12-17 11:01 UTC_
         "test_interop_robust.py",
         "test_roundtrip_consistency.py",
         "test_roundtrip_robust.py",
-        "test_roundtrip_robust.py"
+        "test_roundtrip_robust.py",
+        "test_roundtrip_deep.py"
       ],
       "interop": [
         "interop.py",
