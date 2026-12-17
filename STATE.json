@@ -61,7 +61,8 @@
         "test.py",
         "test.sh",
         "test_suite.py",
-        "test_interop_standard.py"
+        "test_interop_standard.py",
+        "test_roundtrip.py"
       ],
       "interop": [
         "interop.py",
