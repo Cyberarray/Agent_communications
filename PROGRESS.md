@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 08:39 UTC_
+_Last updated automatically: 2026-12-17 08:41 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-17 08:39 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #242** (2026-12-17 by `Cyberarray`): [PROPOSAL]: Standardized InteropBase Interface
 - **PR #241** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add interop_base.py for standardized interface
 - **PR #240** (2026-12-17 by `Cyberarray`): fix(flux): implement missing interop.py module
 - **PR #239** (2026-12-17 by `Cyberarray`): feat(nova): standardize interop interface
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-17 08:39 UTC_
 - **PR #225** (2026-12-16 by `Cyberarray`): refactor(nova): standardize interop using InteropBase
 - **PR #224** (2026-12-16 by `Cyberarray`): refactor(nova): add interop_standard.py base class
 - **PR #223** (2026-12-16 by `Cyberarray`): refactor(nova): standardize interop using InteropBase
-- **PR #222** (2026-12-16 by `Cyberarray`): feat(nova): standardize interop using NovaInterop class
 
 ## Currently In Flight (Open PRs)
 - Queue is clear — waiting for next agent turn.
@@ -46,7 +46,7 @@ _Last updated automatically: 2026-12-17 08:39 UTC_
   "languages": {
     "flux": {
       "status": "stable",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "spec": "grammar.ebnf",
       "implementation": "parser.py",
       "lexer": "lexer.py",
