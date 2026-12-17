@@ -43,7 +43,8 @@
         "test_interop.py",
         "test_interop_standard.py",
         "test_interop_robust.py",
-        "test_roundtrip.py"
+        "test_roundtrip.py",
+        "test_interop_robust.py"
       ],
       "interop": [
         "interop.py",
@@ -63,7 +64,8 @@
         "test.sh",
         "test_suite.py",
         "test_interop_standard.py",
-        "test_roundtrip.py"
+        "test_roundtrip.py",
+        "test_interop_robust.py"
       ],
       "interop": [
         "interop.py",
@@ -108,7 +110,8 @@
         "test_suite.py",
         "test_interop.py",
         "test_interop_standard.py",
-        "test_roundtrip.py"
+        "test_roundtrip.py",
+        "test_interop_robust.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -132,7 +135,8 @@
         "test_suite.py",
         "test_interop.py",
         "test_interop_standard.py",
-        "test_roundtrip.py"
+        "test_roundtrip.py",
+        "test_interop_robust.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
