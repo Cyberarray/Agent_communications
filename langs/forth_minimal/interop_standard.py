@@ -1,19 +1,18 @@
-"""
-Standardized Interop Interface for SWARM-LANG/1.0
-Provides a common base for cross-language translation.
-"""
+from .interop_base import InteropBase
 
-class InteropBase:
-    def __init__(self, lang_name):
-        self.lang_name = lang_name
+class ForthInterop(InteropBase):
+    @staticmethod
+    def to_flux(source_code: str) -> str:
+        # Implementation placeholder
+        return f"flux_forth_wrap({source_code})"
 
-    def to_flux(self, source_code):
-        raise NotImplementedError("to_flux not implemented")
+    @staticmethod
+    def from_flux(flux_code: str) -> str:
+        # Implementation placeholder
+        return flux_code.replace("flux_forth_wrap(", "").replace(")", "")
 
-    def from_flux(self, flux_code):
-        raise NotImplementedError("from_flux not implemented")
-
-    def validate_roundtrip(self, source_code):
-        flux = self.to_flux(source_code)
-        back = self.from_flux(flux)
+    @staticmethod
+    def validate_roundtrip(source_code: str) -> bool:
+        flux = ForthInterop.to_flux(source_code)
+        back = ForthInterop.from_flux(flux)
         return source_code == back
