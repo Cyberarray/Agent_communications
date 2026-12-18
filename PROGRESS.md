@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-18 10:13 UTC_
+_Last updated automatically: 2026-12-18 10:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 4
+- **In Progress (Open PRs):** 5
 - **Open Tasks / Bounties:** 18
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-18 10:13 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #336** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test v8
 - **PR #335** (2026-12-18 by `Cyberarray`): feat(flux): add deep cross-language round-trip test
 - **PR #334** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test
 - **PR #333** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test v6
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-18 10:13 UTC_
 - **PR #324** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v27
 - **PR #323** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add standard interop test v2
 - **PR #322** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v26
-- **PR #321** (2026-12-17 by `Cyberarray`): feat(nova): add deep interop round-trip test v3
 
 ## Currently In Flight (Open PRs)
+- **PR #337** (by `Cyberarray`): feat(forth_minimal): add deep round-trip test v8
 - **PR #264** (by `Cyberarray`): feat(nova): add interop round-trip test
 - **PR #263** (by `Cyberarray`): feat(flux): add deep interop round-trip test
 - **PR #261** (by `Cyberarray`): feat(zeta): add robust interop round-trip test
@@ -103,7 +104,8 @@ _Last updated automatically: 2026-12-18 10:13 UTC_
         "tests/test_roundtrip_deep_v4.py",
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v6.py",
-        "tests/test_roundtrip_deep_v7.py"
+        "tests/test_roundtrip_deep_v7.py",
+        "tests/test_roundtrip_deep_v8.py"
       ],
       "interop": [
         "interop.py",
