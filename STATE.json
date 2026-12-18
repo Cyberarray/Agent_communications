@@ -128,7 +128,8 @@
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v30.py",
         "tests/test_cross_lang_deep_v7.py",
-        "tests/test_cross_lang_deep_v8.py"
+        "tests/test_cross_lang_deep_v8.py",
+        "tests/test_roundtrip_deep_v31.py"
       ],
       "interop": [
         "interop.py",
