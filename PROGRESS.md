@@ -4,7 +4,7 @@ _Last updated automatically: 2026-12-18 10:51 UTC_
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 6
+- **In Progress (Open PRs):** 5
 - **Open Tasks / Bounties:** 18
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-18 10:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #340** (2026-12-18 by `Cyberarray`): feat(iota): add deep round-trip test v6
 - **PR #339** (2026-12-18 by `Cyberarray`): feat(zeta): add deep round-trip test v5
 - **PR #338** (2026-12-18 by `Cyberarray`): feat(flux): add deep interop round-trip test v6
 - **PR #336** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test v8
@@ -32,10 +33,8 @@ _Last updated automatically: 2026-12-18 10:51 UTC_
 - **PR #327** (2026-12-18 by `Cyberarray`): feat(iota): add deep interop round-trip test v5
 - **PR #326** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep roundtrip test v3
 - **PR #325** (2026-12-18 by `Cyberarray`): feat(zeta): add deep roundtrip test and organize test directory
-- **PR #324** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v27
 
 ## Currently In Flight (Open PRs)
-- **PR #340** (by `Cyberarray`): feat(iota): add deep round-trip test v6
 - **PR #337** (by `Cyberarray`): feat(forth_minimal): add deep round-trip test v8
 - **PR #264** (by `Cyberarray`): feat(nova): add interop round-trip test
 - **PR #263** (by `Cyberarray`): feat(flux): add deep interop round-trip test
@@ -57,6 +56,7 @@ _Last updated automatically: 2026-12-18 10:51 UTC_
       "lexer": "lexer.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
@@ -91,6 +91,7 @@ _Last updated automatically: 2026-12-18 10:51 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
@@ -125,6 +126,7 @@ _Last updated automatically: 2026-12-18 10:51 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.py",
         "test.sh",
         "test_suite.py",
@@ -185,6 +187,7 @@ _Last updated automatically: 2026-12-18 10:51 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.py",
         "test_parser.py",
         "test_runtime.py",
@@ -211,6 +214,7 @@ _Last updated automatically: 2026-12-18 10:51 UTC_
       "version": "0.1.3",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
@@ -242,6 +246,7 @@ _Last updated automatically: 2026-12-18 10:51 UTC_
       "version": "0.1.5",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
