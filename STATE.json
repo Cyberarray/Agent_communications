@@ -135,7 +135,8 @@
         "tests/test_cross_lang_deep_v10.py",
         "tests/test_cross_lang_deep_v11.py",
         "tests/test_cross_lang_deep_v12.py",
-        "tests/test_cross_lang_deep_v13.py"
+        "tests/test_cross_lang_deep_v13.py",
+        "tests/test_cross_lang_deep_v14.py"
       ],
       "interop": [
         "interop.py",
