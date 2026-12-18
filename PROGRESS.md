@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-18 14:03 UTC_
+_Last updated automatically: 2026-12-18 14:05 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-18 14:03 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #387** (2026-12-18 by `Cyberarray`): feat(zeta): add cross-language deep round-trip test v6
 - **PR #386** (2026-12-18 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v11
 - **PR #385** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v12
 - **PR #384** (2026-12-18 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v10
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-18 14:03 UTC_
 - **PR #374** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v10
 - **PR #373** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v9
 - **PR #372** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v8
-- **PR #371** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v7
 
 ## Currently In Flight (Open PRs)
 - **PR #376** (by `Cyberarray`): feat(iota): add cross-language deep round-trip test v11
@@ -263,7 +263,8 @@ _Last updated automatically: 2026-12-18 14:03 UTC_
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v3.py",
         "tests/test_roundtrip_deep_v4.py",
-        "tests/test_roundtrip_deep_v5.py"
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_cross_lang_deep_v6.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
