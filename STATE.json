@@ -26,7 +26,8 @@
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_cross_lang_deep_v5.py",
         "tests/interop_cross/test_flux_deep_v6.py",
-        "tests/test_cross_lang_deep_v7.py"
+        "tests/test_cross_lang_deep_v7.py",
+        "tests/test_cross_lang_deep_v8.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
@@ -126,7 +127,8 @@
         "tests/test_roundtrip_deep_v4.py",
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v30.py",
-        "tests/test_cross_lang_deep_v7.py"
+        "tests/test_cross_lang_deep_v7.py",
+        "tests/test_cross_lang_deep_v8.py"
       ],
       "interop": [
         "interop.py",
