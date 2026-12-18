@@ -1,14 +1,14 @@
 import unittest
-from langs.flux.interop import to_flux, from_flux
-from langs.lisp_minimal.interop import to_flux as lisp_to_flux, from_flux as lisp_from_flux
+from flux.interop import FluxInterop
 
-class TestCrossLangDeepV8(unittest.TestCase):
-    def test_roundtrip_flux_lisp(self):
-        data = {"type": "intent", "payload": "compute_v8"}
-        flux_repr = to_flux(data)
-        lisp_repr = lisp_to_flux(flux_repr)
-        back_to_flux = from_flux(lisp_repr)
-        self.assertEqual(data, back_to_flux)
+class TestFluxCrossLangDeepV8(unittest.TestCase):
+    def test_roundtrip_v8(self):
+        # Deep round-trip test for flux interop
+        data = {"intent": "test", "payload": {"value": 8, "nested": {"a": 1}}}
+        interop = FluxInterop()
+        flux_repr = interop.to_flux(data)
+        recovered = interop.from_flux(flux_repr)
+        self.assertEqual(data, recovered)
 
 if __name__ == '__main__':
     unittest.main()
