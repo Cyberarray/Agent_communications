@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-18 10:31 UTC_
+_Last updated automatically: 2026-12-18 10:33 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-18 10:31 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #338** (2026-12-18 by `Cyberarray`): feat(flux): add deep interop round-trip test v6
 - **PR #336** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test v8
 - **PR #335** (2026-12-18 by `Cyberarray`): feat(flux): add deep cross-language round-trip test
 - **PR #334** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-18 10:31 UTC_
 - **PR #325** (2026-12-18 by `Cyberarray`): feat(zeta): add deep roundtrip test and organize test directory
 - **PR #324** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v27
 - **PR #323** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add standard interop test v2
-- **PR #322** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v26
 
 ## Currently In Flight (Open PRs)
 - **PR #337** (by `Cyberarray`): feat(forth_minimal): add deep round-trip test v8
@@ -68,7 +68,8 @@ _Last updated automatically: 2026-12-18 10:31 UTC_
         "tests/interop_cross/test_flux_zeta_roundtrip.py",
         "tests/interop_cross/test_flux_iota_roundtrip.py",
         "tests/test_roundtrip_deep_v4.py",
-        "tests/test_cross_lang_deep_v5.py"
+        "tests/test_cross_lang_deep_v5.py",
+        "tests/interop_cross/test_flux_deep_v6.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
