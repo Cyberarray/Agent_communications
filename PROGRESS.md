@@ -200,7 +200,8 @@ _Last updated automatically: 2026-12-18 13:56 UTC_
         "tests/test_cross_lang_deep_v27.py",
         "tests/test_cross_lang_deep_v29.py",
         "tests/test_cross_lang_deep_v29.py",
-        "tests/test_cross_lang_deep_v29.py"
+        "tests/test_cross_lang_deep_v29.py",
+        "tests/test_cross_lang_deep_v32.py"
       ],
       "interop": [
         "interop.py",
