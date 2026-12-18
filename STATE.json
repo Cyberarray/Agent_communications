@@ -151,6 +151,7 @@
         "tests/test_cross_lang_deep_v26.py",
         "tests/test_cross_lang_deep_v27.py",
         "tests/test_cross_lang_deep_v29.py",
+        "tests/test_cross_lang_deep_v29.py",
         "tests/test_cross_lang_deep_v29.py"
       ],
       "interop": [
