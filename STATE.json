@@ -28,7 +28,8 @@
         "tests/interop_cross/test_flux_deep_v6.py",
         "tests/test_cross_lang_deep_v7.py",
         "tests/test_cross_lang_deep_v8.py",
-        "tests/test_cross_lang_deep_v9.py"
+        "tests/test_cross_lang_deep_v9.py",
+        "tests/test_cross_lang_deep_v10.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
