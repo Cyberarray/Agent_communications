@@ -82,6 +82,7 @@ _Last updated automatically: 2026-12-18 15:11 UTC_
         "tests/test_cross_lang_deep_v12.py",
         "tests/test_cross_lang_deep_v13.py",
         "tests/interop_cross/test_flux_deep_v7.py",
+        "tests/test_cross_lang_deep_v8.py",
         "tests/test_cross_lang_deep_v8.py"
       ],
       "external_fork": "external_fork.py",
