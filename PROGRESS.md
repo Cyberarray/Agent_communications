@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-18 09:58 UTC_
+_Last updated automatically: 2026-12-18 10:03 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,9 @@ _Last updated automatically: 2026-12-18 09:58 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #332** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test
+- **PR #331** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test
+- **PR #330** (2026-12-18 by `Cyberarray`): feat(forth_minimal): add deep interop round-trip test v4
 - **PR #329** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v29
 - **PR #328** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v28
 - **PR #327** (2026-12-18 by `Cyberarray`): feat(iota): add deep interop round-trip test v5
@@ -30,9 +33,6 @@ _Last updated automatically: 2026-12-18 09:58 UTC_
 - **PR #320** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v25
 - **PR #319** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v24
 - **PR #318** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add deep interop round-trip test v24
-- **PR #317** (2026-12-17 by `Cyberarray`): feat(flux): add flux-iota round-trip test
-- **PR #316** (2026-12-17 by `Cyberarray`): feat(iota): add deep interop round-trip test v4
-- **PR #315** (2026-12-17 by `Cyberarray`): feat(flux): add flux-zeta cross-language round-trip test
 
 ## Currently In Flight (Open PRs)
 - **PR #264** (by `Cyberarray`): feat(nova): add interop round-trip test
@@ -65,7 +65,8 @@ _Last updated automatically: 2026-12-18 09:58 UTC_
         "tests/test_interop_deep_v2.py",
         "tests/test_interop_deep_v2.py",
         "tests/interop_cross/test_flux_zeta_roundtrip.py",
-        "tests/interop_cross/test_flux_iota_roundtrip.py"
+        "tests/interop_cross/test_flux_iota_roundtrip.py",
+        "tests/test_roundtrip_deep_v4.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
@@ -97,7 +98,9 @@ _Last updated automatically: 2026-12-18 09:58 UTC_
         "test_roundtrip_stress.py",
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v2.py",
-        "tests/test_roundtrip_deep_v3.py"
+        "tests/test_roundtrip_deep_v3.py",
+        "tests/test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py"
       ],
       "interop": [
         "interop.py",
@@ -153,7 +156,8 @@ _Last updated automatically: 2026-12-18 09:58 UTC_
         "tests/test_interop_standard_v2.py",
         "tests/test_roundtrip_deep_v27.py",
         "tests/test_roundtrip_deep_v28.py",
-        "tests/test_roundtrip_deep_v29.py"
+        "tests/test_roundtrip_deep_v29.py",
+        "tests/test_roundtrip_deep_v4.py"
       ],
       "interop": [
         "interop.py",
@@ -180,7 +184,8 @@ _Last updated automatically: 2026-12-18 09:58 UTC_
         "tests/test_roundtrip_consistency_v2.py",
         "test_roundtrip_consistency_v2.py",
         "tests/test_roundtrip_deep_v2.py",
-        "tests/test_roundtrip_deep_v3.py"
+        "tests/test_roundtrip_deep_v3.py",
+        "tests/test_roundtrip_deep_v4.py"
       ],
       "interop": [
         "interop.py",
@@ -206,7 +211,8 @@ _Last updated automatically: 2026-12-18 09:58 UTC_
         "test_roundtrip_stress.py",
         "test_interop_robust.py",
         "tests/test_roundtrip_deep_v2.py",
-        "tests/test_roundtrip_deep_v3.py"
+        "tests/test_roundtrip_deep_v3.py",
+        "tests/test_roundtrip_deep_v4.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -238,7 +244,8 @@ _Last updated automatically: 2026-12-18 09:58 UTC_
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v3.py",
         "tests/test_roundtrip_deep_v4.py",
-        "tests/test_roundtrip_deep_v5.py"
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_roundtrip_deep_v4.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
