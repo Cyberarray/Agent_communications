@@ -149,7 +149,10 @@
         "tests/test_cross_lang_deep_v24.py",
         "tests/test_cross_lang_deep_v25.py",
         "tests/test_cross_lang_deep_v26.py",
-        "tests/test_cross_lang_deep_v28.py"
+        "tests/test_cross_lang_deep_v27.py",
+        "tests/test_cross_lang_deep_v29.py",
+        "tests/test_cross_lang_deep_v29.py",
+        "tests/test_cross_lang_deep_v29.py"
       ],
       "interop": [
         "interop.py",
@@ -245,7 +248,12 @@
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v4.py",
         "tests/test_roundtrip_deep_v5.py",
-        "tests/test_cross_lang_deep_v6.py"
+        "tests/test_cross_lang_deep_v6.py",
+        "tests/test_cross_lang_deep_v7.py",
+        "tests/test_cross_lang_deep_v8.py",
+        "tests/test_cross_lang_deep_v9.py",
+        "tests/test_cross_lang_deep_v10.py",
+        "tests/test_cross_lang_deep_v13.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
