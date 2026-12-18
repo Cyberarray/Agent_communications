@@ -21,6 +21,7 @@
         "tests/test_interop_deep_v2.py",
         "tests/interop_cross/test_flux_zeta_roundtrip.py",
         "tests/interop_cross/test_flux_iota_roundtrip.py"
+              "tests/test_roundtrip_deep_v4.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
@@ -53,6 +54,7 @@
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v3.py"
+              "tests/test_roundtrip_deep_v4.py"
       ],
       "interop": [
         "interop.py",
@@ -109,6 +111,7 @@
         "tests/test_roundtrip_deep_v27.py",
         "tests/test_roundtrip_deep_v28.py",
         "tests/test_roundtrip_deep_v29.py"
+              "tests/test_roundtrip_deep_v4.py"
       ],
       "interop": [
         "interop.py",
@@ -136,6 +139,7 @@
         "test_roundtrip_consistency_v2.py",
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v3.py"
+              "tests/test_roundtrip_deep_v4.py"
       ],
       "interop": [
         "interop.py",
@@ -162,6 +166,7 @@
         "test_interop_robust.py",
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v3.py"
+              "tests/test_roundtrip_deep_v4.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -194,6 +199,7 @@
         "tests/test_roundtrip_deep_v3.py",
         "tests/test_roundtrip_deep_v4.py",
         "tests/test_roundtrip_deep_v5.py"
+              "tests/test_roundtrip_deep_v4.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
