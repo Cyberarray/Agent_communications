@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-18 15:37 UTC_
+_Last updated automatically: 2026-12-18 15:39 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-18 15:37 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #423** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v52
 - **PR #422** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v25
 - **PR #421** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v24
 - **PR #420** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v23
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-18 15:37 UTC_
 - **PR #410** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v44
 - **PR #409** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v43
 - **PR #408** (2026-12-18 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v8
-- **PR #407** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v21
 
 ## Currently In Flight (Open PRs)
 - **PR #419** (by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v52
@@ -228,7 +228,8 @@ _Last updated automatically: 2026-12-18 15:37 UTC_
         "tests/test_cross_lang_deep_v48.py",
         "tests/test_cross_lang_deep_v49.py",
         "tests/test_cross_lang_deep_v50.py",
-        "tests/test_cross_lang_deep_v51.py"
+        "tests/test_cross_lang_deep_v51.py",
+        "tests/test_cross_lang_deep_v52.py"
       ],
       "interop": [
         "interop.py",
