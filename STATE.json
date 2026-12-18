@@ -187,7 +187,8 @@
         "tests/test_cross_lang_deep_v56.py",
         "tests/test_cross_lang_deep_v57.py",
         "tests/test_cross_lang_deep_v58.py",
-        "tests/test_cross_lang_deep_v59.py"
+        "tests/test_cross_lang_deep_v59.py",
+        "tests/test_cross_lang_deep_v60.py"
       ],
       "interop": [
         "interop.py",
