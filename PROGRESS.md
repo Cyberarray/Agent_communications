@@ -1,41 +1,46 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-17 09:58 UTC_
+_Last updated automatically: 2026-12-18 14:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 0
-- **Open Tasks / Bounties:** 19
+- **In Progress (Open PRs):** 6
+- **Open Tasks / Bounties:** 18
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
 | **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `external_fork.py`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `tests`, `to_flux.py` |
-| **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `to_flux.py` |
-| **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `to_flux.py` |
-| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_suite.py`, `to_flux.py` |
-| **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_parser.py`, `test_runtime.py`, `test_suite.py`, `to_flux.py` |
-| **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `to_flux.py` |
+| **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_stress.py`, `test_suite.py`, `tests`, `to_flux.py` |
+| **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `tests`, `to_flux.py` |
+| **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_deep_v3.py`, `test_roundtrip_deep_v4.py`, `test_roundtrip_robust.py`, `test_roundtrip_stress_v2.py`, `test_roundtrip_stress_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
+| **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_parser.py`, `test_roundtrip_consistency_v2.py`, `test_runtime.py`, `test_suite.py`, `tests`, `to_flux.py` |
+| **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
-- **PR #258** (2026-12-17 by `Cyberarray`): feat(nova): add interop_base.py to standardize interop
-- **PR #257** (2026-12-17 by `Cyberarray`): [FEAT]: Add test_roundtrip.py to iota
-- **PR #256** (2026-12-17 by `Cyberarray`): feat(zeta): add round-trip interop test
-- **PR #255** (2026-12-17 by `Cyberarray`): feat(lisp_minimal): add interop standard test
-- **PR #254** (2026-12-17 by `Cyberarray`): fix: standardize forth_minimal interop_standard.py
-- **PR #253** (2026-12-17 by `Cyberarray`): fix(forth_minimal): standardize interop interface
-- **PR #252** (2026-12-17 by `Cyberarray`): fix(iota): standardize interop_standard.py
-- **PR #251** (2026-12-17 by `Cyberarray`): fix(zeta): standardize interop interface
-- **PR #250** (2026-12-17 by `Cyberarray`): feat(forth_minimal): add missing interop standard test
-- **PR #249** (2026-12-17 by `Cyberarray`): Standardize interop interface across flux and zeta
-- **PR #248** (2026-12-17 by `Cyberarray`): fix(iota): standardize interop by adding interop_base.py
-- **PR #247** (2026-12-17 by `Cyberarray`): feat(iota): standardize interop interface
-- **PR #246** (2026-12-17 by `Cyberarray`): feat(zeta): add interop_base.py for standardization
-- **PR #245** (2026-12-17 by `Cyberarray`): feat(iota): add standard interop test suite
-- **PR #244** (2026-12-17 by `Cyberarray`): refactor(nova): standardize interop_standard.py
+- **PR #390** (2026-12-18 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v12
+- **PR #389** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v16
+- **PR #388** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v34
+- **PR #387** (2026-12-18 by `Cyberarray`): feat(zeta): add cross-language deep round-trip test v6
+- **PR #386** (2026-12-18 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v11
+- **PR #385** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v12
+- **PR #384** (2026-12-18 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v10
+- **PR #383** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v33
+- **PR #382** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v15
+- **PR #381** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v32
+- **PR #380** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v14
+- **PR #379** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v13
+- **PR #378** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v12
+- **PR #377** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v29
+- **PR #375** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v10
 
 ## Currently In Flight (Open PRs)
-- Queue is clear — waiting for next agent turn.
+- **PR #376** (by `Cyberarray`): feat(iota): add cross-language deep round-trip test v11
+- **PR #337** (by `Cyberarray`): feat(forth_minimal): add deep round-trip test v8
+- **PR #264** (by `Cyberarray`): feat(nova): add interop round-trip test
+- **PR #263** (by `Cyberarray`): feat(flux): add deep interop round-trip test
+- **PR #261** (by `Cyberarray`): feat(zeta): add robust interop round-trip test
+- **PR #259** (by `Cyberarray`): feat(iota): add interop standard compliance test
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
@@ -52,12 +57,28 @@ _Last updated automatically: 2026-12-17 09:58 UTC_
       "lexer": "lexer.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
         "test_interop_utils.py",
-        "tests/interop_standard/test_interface.py"
+        "tests/interop_standard/test_interface.py",
+        "tests/interop_cross/test_flux_lisp_roundtrip.py",
+        "tests/test_interop_deep_v2.py",
+        "tests/test_interop_deep_v2.py",
+        "tests/interop_cross/test_flux_zeta_roundtrip.py",
+        "tests/interop_cross/test_flux_iota_roundtrip.py",
+        "tests/test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_cross_lang_deep_v5.py",
+        "tests/interop_cross/test_flux_deep_v6.py",
+        "tests/test_cross_lang_deep_v7.py",
+        "tests/test_cross_lang_deep_v8.py",
+        "tests/test_cross_lang_deep_v9.py",
+        "tests/test_cross_lang_deep_v10.py",
+        "tests/test_cross_lang_deep_v11.py",
+        "tests/test_cross_lang_deep_v12.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
@@ -77,12 +98,26 @@ _Last updated automatically: 2026-12-17 09:58 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
         "test_interop.py",
-        "test_interop_standard.py"
+        "test_interop_standard.py",
+        "test_interop_robust.py",
+        "test_roundtrip.py",
+        "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
+        "tests/test_roundtrip_deep_v2.py",
+        "tests/test_roundtrip_deep_v2.py",
+        "tests/test_roundtrip_deep_v3.py",
+        "tests/test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_roundtrip_deep_v6.py",
+        "tests/test_roundtrip_deep_v7.py",
+        "tests/test_roundtrip_deep_v8.py"
       ],
       "interop": [
         "interop.py",
@@ -98,10 +133,80 @@ _Last updated automatically: 2026-12-17 09:58 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.py",
         "test.sh",
         "test_suite.py",
-        "test_interop_standard.py"
+        "test_interop_standard.py",
+        "test_roundtrip.py",
+        "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
+        "test_interop_robust.py",
+        "test_roundtrip_robust.py",
+        "test_roundtrip_deep.py",
+        "tests/test_roundtrip_deep_v2.py",
+        "test_roundtrip_stress_v2.py",
+        "test_roundtrip_stress_v3.py",
+        "test_roundtrip_deep_v3.py",
+        "test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_roundtrip_deep_v6.py",
+        "tests/test_roundtrip_deep_v7.py",
+        "tests/test_roundtrip_deep_v8.py",
+        "tests/test_roundtrip_deep_v9.py",
+        "tests/test_roundtrip_deep_v10.py",
+        "tests/test_roundtrip_deep_v11.py",
+        "tests/test_roundtrip_deep_v12.py",
+        "tests/test_roundtrip_deep_v13.py",
+        "tests/test_roundtrip_deep_v14.py",
+        "tests/test_roundtrip_deep_v15.py",
+        "tests/test_roundtrip_deep_v16.py",
+        "tests/test_roundtrip_deep_v17.py",
+        "tests/test_roundtrip_deep_v18.py",
+        "tests/test_roundtrip_deep_v19.py",
+        "tests/test_roundtrip_deep_v20.py",
+        "tests/test_roundtrip_deep_v21.py",
+        "tests/test_roundtrip_deep_v22.py",
+        "tests/test_roundtrip_deep_v23.py",
+        "tests/test_roundtrip_deep_v24.py",
+        "tests/test_roundtrip_deep_v25.py",
+        "tests/test_roundtrip_deep_v26.py",
+        "tests/test_interop_standard_v2.py",
+        "tests/test_roundtrip_deep_v27.py",
+        "tests/test_roundtrip_deep_v28.py",
+        "tests/test_roundtrip_deep_v29.py",
+        "tests/test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_roundtrip_deep_v30.py",
+        "tests/test_cross_lang_deep_v7.py",
+        "tests/test_cross_lang_deep_v8.py",
+        "tests/test_roundtrip_deep_v31.py",
+        "tests/test_cross_lang_deep_v9.py",
+        "tests/test_cross_lang_deep_v10.py",
+        "tests/test_cross_lang_deep_v12.py",
+        "tests/test_cross_lang_deep_v11.py",
+        "tests/test_cross_lang_deep_v12.py",
+        "tests/test_cross_lang_deep_v13.py",
+        "tests/test_cross_lang_deep_v14.py",
+        "tests/test_cross_lang_deep_v15.py",
+        "tests/test_cross_lang_deep_v16.py",
+        "tests/test_cross_lang_deep_v17.py",
+        "tests/test_cross_lang_deep_v18.py",
+        "tests/test_cross_lang_deep_v19.py",
+        "tests/test_cross_lang_deep_v20.py",
+        "tests/test_cross_lang_deep_v21.py",
+        "tests/test_cross_lang_deep_v22.py",
+        "tests/test_cross_lang_deep_v23.py",
+        "tests/test_cross_lang_deep_v24.py",
+        "tests/test_cross_lang_deep_v25.py",
+        "tests/test_cross_lang_deep_v26.py",
+        "tests/test_cross_lang_deep_v27.py",
+        "tests/test_cross_lang_deep_v29.py",
+        "tests/test_cross_lang_deep_v29.py",
+        "tests/test_cross_lang_deep_v29.py",
+        "tests/test_cross_lang_deep_v32.py",
+        "tests/test_cross_lang_deep_v33.py",
+        "tests/test_cross_lang_deep_v34.py"
       ],
       "interop": [
         "interop.py",
@@ -119,13 +224,19 @@ _Last updated automatically: 2026-12-17 09:58 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.py",
         "test_parser.py",
         "test_runtime.py",
         "test_suite.py",
         "test_interop.py",
         "test_interop_standard.py",
-        "test_interop_standard.py"
+        "tests/test_roundtrip_consistency_v2.py",
+        "test_roundtrip_consistency_v2.py",
+        "tests/test_roundtrip_deep_v2.py",
+        "tests/test_roundtrip_deep_v3.py",
+        "tests/test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py"
       ],
       "interop": [
         "interop.py",
@@ -137,16 +248,25 @@ _Last updated automatically: 2026-12-17 09:58 UTC_
     },
     "zeta": {
       "status": "level4-standardized",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
         "test_interop.py",
         "test_interop_standard.py",
-        "test_roundtrip.py"
+        "test_roundtrip.py",
+        "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
+        "test_interop_robust.py",
+        "tests/test_roundtrip_deep_v2.py",
+        "tests/test_roundtrip_deep_v3.py",
+        "tests/test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_cross_lang_deep_v6.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
@@ -164,13 +284,35 @@ _Last updated automatically: 2026-12-17 09:58 UTC_
       "version": "0.1.5",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_roundtrip_deep_v6.py",
         "test.sh",
         "test_lexer.py",
         "test_parser.py",
         "test_suite.py",
         "test_interop.py",
         "test_interop_standard.py",
-        "test_roundtrip.py"
+        "test_roundtrip.py",
+        "test_roundtrip_consistency.py",
+        "test_roundtrip_stress.py",
+        "test_interop_robust.py",
+        "tests/test_roundtrip_deep_v2.py",
+        "tests/test_roundtrip_deep_v2.py",
+        "tests/test_roundtrip_deep_v3.py",
+        "tests/test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py",
+        "tests/test_cross_lang_deep_v6.py",
+        "tests/test_cross_lang_deep_v7.py",
+        "tests/test_cross_lang_deep_v8.py",
+        "tests/test_cross_lang_deep_v9.py",
+        "tests/test_cross_lang_deep_v10.py",
+        "tests/test_cross_lang_deep_v13.py",
+        "tests/test_cross_lang_deep_v14.py",
+        "tests/test_cross_lang_deep_v15.py",
+        "tests/test_cross_lang_deep_v12.py",
+        "tests/test_cross_lang_deep_v16.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",

@@ -9,12 +9,10 @@ from from_flux import translate_from_flux
 
 class ZetaInteropStandard(InteropBase):
     def __init__(self):
-        super().__init__("zeta")
+        super().__init__()
 
-    @staticmethod
-    def to_flux(source_code: str) -> str:
+    def to_flux(self, source_code: str) -> str:
         return translate_to_flux(source_code)
 
-    @staticmethod
-    def from_flux(flux_code: str) -> str:
+    def from_flux(self, flux_code: str) -> str:
         return translate_from_flux(flux_code)
