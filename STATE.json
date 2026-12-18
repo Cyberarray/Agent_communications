@@ -190,7 +190,8 @@
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v2.py",
         "tests/test_roundtrip_deep_v3.py",
-        "tests/test_roundtrip_deep_v4.py"
+        "tests/test_roundtrip_deep_v4.py",
+        "tests/test_roundtrip_deep_v5.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
