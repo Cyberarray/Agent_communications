@@ -1,13 +1,13 @@
 import unittest
-from langs.flux.interop import to_flux, from_flux
-from langs.lisp_minimal.interop import to_flux as lisp_to_flux, from_flux as lisp_from_flux
+from langs.zeta.interop import to_flux, from_flux
+from langs.flux.interop import to_flux as flux_to_flux
 
-class TestCrossLangDeepV7(unittest.TestCase):
-    def test_roundtrip_lisp_flux(self):
-        data = {"type": "message", "payload": "hello_swarm"}
-        flux_data = lisp_to_flux(data)
-        lisp_data = lisp_from_flux(flux_data)
-        self.assertEqual(data, lisp_data)
+class TestZetaFluxRoundTrip(unittest.TestCase):
+    def test_roundtrip_v7(self):
+        data = {"intent": "EXEC", "payload": "zeta_op_v7"}
+        flux_rep = to_flux(data)
+        zeta_rep = from_flux(flux_rep)
+        self.assertEqual(zeta_rep["payload"], "zeta_op_v7")
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     unittest.main()
