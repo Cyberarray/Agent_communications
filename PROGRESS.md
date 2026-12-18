@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-18 13:53 UTC_
+_Last updated automatically: 2026-12-18 13:54 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 8
+- **In Progress (Open PRs):** 7
 - **Open Tasks / Bounties:** 18
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-18 13:53 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #380** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v14
 - **PR #379** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v13
 - **PR #377** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v29
 - **PR #375** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v10
@@ -27,17 +28,15 @@ _Last updated automatically: 2026-12-18 13:53 UTC_
 - **PR #371** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v7
 - **PR #370** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v29
 - **PR #369** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v29
+- **PR #368** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v28
 - **PR #367** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v27
 - **PR #366** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v26
 - **PR #365** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add deep cross-language round-trip test v25
 - **PR #364** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v24
-- **PR #363** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add deep round-trip test v27
-- **PR #362** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v23
 
 ## Currently In Flight (Open PRs)
 - **PR #378** (by `Cyberarray`): feat(iota): add cross-language deep round-trip test v12
 - **PR #376** (by `Cyberarray`): feat(iota): add cross-language deep round-trip test v11
-- **PR #368** (by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v28
 - **PR #337** (by `Cyberarray`): feat(forth_minimal): add deep round-trip test v8
 - **PR #264** (by `Cyberarray`): feat(nova): add interop round-trip test
 - **PR #263** (by `Cyberarray`): feat(flux): add deep interop round-trip test
