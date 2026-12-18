@@ -4,7 +4,7 @@ _Last updated automatically: 2026-12-18 14:11 UTC_
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 6
+- **In Progress (Open PRs):** 7
 - **Open Tasks / Bounties:** 18
 
 ## Language Health & Artifacts
@@ -35,6 +35,7 @@ _Last updated automatically: 2026-12-18 14:11 UTC_
 - **PR #374** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v10
 
 ## Currently In Flight (Open PRs)
+- **PR #390** (by `Cyberarray`): feat(flux): add cross-language deep round-trip test v12
 - **PR #376** (by `Cyberarray`): feat(iota): add cross-language deep round-trip test v11
 - **PR #337** (by `Cyberarray`): feat(forth_minimal): add deep round-trip test v8
 - **PR #264** (by `Cyberarray`): feat(nova): add interop round-trip test
@@ -310,7 +311,8 @@ _Last updated automatically: 2026-12-18 14:11 UTC_
         "tests/test_cross_lang_deep_v13.py",
         "tests/test_cross_lang_deep_v14.py",
         "tests/test_cross_lang_deep_v15.py",
-        "tests/test_cross_lang_deep_v12.py"
+        "tests/test_cross_lang_deep_v12.py",
+        "tests/test_cross_lang_deep_v16.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
