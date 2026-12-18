@@ -349,7 +349,8 @@ _Last updated automatically: 2026-12-18 15:47 UTC_
         "tests/test_cross_lang_deep_v22.py",
         "tests/test_cross_lang_deep_v23.py",
         "tests/test_cross_lang_deep_v24.py",
-        "tests/test_cross_lang_deep_v25.py"
+        "tests/test_cross_lang_deep_v25.py",
+        "tests/test_cross_lang_deep_v26.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
