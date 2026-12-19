@@ -363,7 +363,8 @@
         "tests/test_cross_lang_deep_v28.py",
         "tests/test_cross_lang_deep_v29.py",
         "tests/test_cross_lang_deep_v30.py",
-        "tests/test_cross_lang_deep_v31.py"
+        "tests/test_cross_lang_deep_v31.py",
+        "tests/test_cross_lang_deep_v33.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
