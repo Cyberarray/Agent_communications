@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-19 10:11 UTC_
+_Last updated automatically: 2026-12-19 10:13 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-19 10:11 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #469** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v31
 - **PR #467** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v85
 - **PR #466** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v84
 - **PR #465** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v30
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-19 10:11 UTC_
 - **PR #455** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v76
 - **PR #454** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v27
 - **PR #453** (2026-12-19 by `Cyberarray`): feat(zeta): add cross-language deep round-trip test v9
-- **PR #452** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v75
 
 ## Currently In Flight (Open PRs)
 - **PR #468** (by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v86
@@ -62,6 +62,7 @@ _Last updated automatically: 2026-12-19 10:11 UTC_
       "lexer": "lexer.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v31.py",
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v6.py",
         "test.sh",
@@ -108,6 +109,7 @@ _Last updated automatically: 2026-12-19 10:11 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v31.py",
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v6.py",
         "test.sh",
@@ -144,6 +146,7 @@ _Last updated automatically: 2026-12-19 10:11 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v31.py",
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v6.py",
         "test.py",
@@ -284,6 +287,7 @@ _Last updated automatically: 2026-12-19 10:11 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v31.py",
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v6.py",
         "test.py",
@@ -314,6 +318,7 @@ _Last updated automatically: 2026-12-19 10:11 UTC_
       "version": "0.1.3",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_cross_lang_deep_v31.py",
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v6.py",
         "test.sh",
@@ -351,6 +356,7 @@ _Last updated automatically: 2026-12-19 10:11 UTC_
       "version": "0.1.5",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_cross_lang_deep_v31.py",
         "tests/test_roundtrip_deep_v5.py",
         "tests/test_roundtrip_deep_v6.py",
         "test.sh",
