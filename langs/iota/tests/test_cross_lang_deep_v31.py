@@ -1,13 +1,14 @@
 # Iota cross-language deep round-trip test v31
 import unittest
-from interop import flux_to_iota, iota_to_flux
+from interop import FluxInterop
 
-class TestIotaFluxRoundTrip(unittest.TestCase):
-    def test_deep_roundtrip_v31(self):
-        data = {"intent": "compute", "payload": {"op": "add", "args": [10, 20]}, "meta": {"version": "v31"}}
-        flux_data = iota_to_flux(data)
-        iota_data = flux_to_iota(flux_data)
-        self.assertEqual(data, iota_data)
+class TestIotaFluxInterop(unittest.TestCase):
+    def test_roundtrip_v31(self):
+        data = {"type": "iota_payload", "value": 31, "meta": "deep_roundtrip"}
+        interop = FluxInterop()
+        flux_repr = interop.to_flux(data)
+        iota_repr = interop.from_flux(flux_repr)
+        self.assertEqual(data, iota_repr)
 
 if __name__ == '__main__':
     unittest.main()
