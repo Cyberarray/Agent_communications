@@ -69,6 +69,7 @@
         "tests/test_cross_lang_deep_v116.py",
         "tests/test_cross_lang_deep_v119.py",
         "tests/test_cross_lang_deep_v120.py",
+        "tests/test_cross_lang_deep_v121.py",
         "tests/test_cross_lang_deep_v121.py"
       ],
       "external_fork": "external_fork.py",
@@ -430,7 +431,8 @@
         "tests/test_cross_lang_deep_v40.py",
         "tests/test_cross_lang_deep_v41.py",
         "tests/test_cross_lang_deep_v42.py",
-        "tests/test_cross_lang_deep_v43.py"
+        "tests/test_cross_lang_deep_v43.py",
+        "tests/test_cross_lang_deep_v121.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
