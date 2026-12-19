@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-19 09:51 UTC_
+_Last updated automatically: 2026-12-19 09:52 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-19 09:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #461** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v81
 - **PR #459** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v79
 - **PR #458** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v78
 - **PR #457** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v77
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-19 09:51 UTC_
 - **PR #447** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v70
 - **PR #446** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v69
 - **PR #445** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v68
-- **PR #444** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v67
 
 ## Currently In Flight (Open PRs)
 - **PR #460** (by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v80
@@ -260,7 +260,8 @@ _Last updated automatically: 2026-12-19 09:51 UTC_
         "tests/test_cross_lang_deep_v76.py",
         "tests/test_cross_lang_deep_v77.py",
         "tests/test_cross_lang_deep_v78.py",
-        "tests/test_cross_lang_deep_v79.py"
+        "tests/test_cross_lang_deep_v79.py",
+        "tests/test_cross_lang_deep_v81.py"
       ],
       "interop": [
         "interop.py",
