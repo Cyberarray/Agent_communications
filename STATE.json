@@ -182,6 +182,7 @@
         "tests/test_cross_lang_deep_v34.py",
         "tests/test_cross_lang_deep_v35.py",
         "tests/test_cross_lang_deep_v36.py",
+        "tests/test_cross_lang_deep_v36.py",
         "tests/test_cross_lang_deep_v37.py",
         "tests/test_cross_lang_deep_v38.py",
         "tests/test_cross_lang_deep_v40.py",
@@ -373,7 +374,8 @@
         "tests/test_cross_lang_deep_v31.py",
         "tests/test_cross_lang_deep_v33.py",
         "tests/test_cross_lang_deep_v34.py",
-        "tests/test_cross_lang_deep_v35.py"
+        "tests/test_cross_lang_deep_v35.py",
+        "tests/test_cross_lang_deep_v36.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
