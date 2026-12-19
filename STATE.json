@@ -405,7 +405,8 @@
         "tests/test_cross_lang_deep_v39.py",
         "tests/test_cross_lang_deep_v40.py",
         "tests/test_cross_lang_deep_v41.py",
-        "tests/test_cross_lang_deep_v42.py"
+        "tests/test_cross_lang_deep_v42.py",
+        "tests/test_cross_lang_deep_v43.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
