@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-19 08:53 UTC_
+_Last updated automatically: 2026-12-19 08:54 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-19 08:53 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #443** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v66
 - **PR #442** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v65
 - **PR #441** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v64
 - **PR #440** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v63
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-19 08:53 UTC_
 - **PR #430** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v58
 - **PR #429** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v57
 - **PR #428** (2026-12-18 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v26
-- **PR #427** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v56
 
 ## Currently In Flight (Open PRs)
 - **PR #419** (by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v52
@@ -245,7 +245,8 @@ _Last updated automatically: 2026-12-19 08:53 UTC_
         "tests/test_cross_lang_deep_v62.py",
         "tests/test_cross_lang_deep_v63.py",
         "tests/test_cross_lang_deep_v64.py",
-        "tests/test_cross_lang_deep_v65.py"
+        "tests/test_cross_lang_deep_v65.py",
+        "tests/test_cross_lang_deep_v66.py"
       ],
       "interop": [
         "interop.py",
