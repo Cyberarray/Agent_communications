@@ -74,7 +74,8 @@
         "tests/interop_cross/test_flux_nova_roundtrip.py",
         "tests/test_cross_lang_deep_v123.py",
         "tests/test_cross_lang_deep_v124.py",
-        "tests/test_cross_lang_deep_v125.py"
+        "tests/test_cross_lang_deep_v125.py",
+        "tests/test_cross_lang_deep_v126.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
