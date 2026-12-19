@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-19 09:04 UTC_
+_Last updated automatically: 2026-12-19 09:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 8
+- **In Progress (Open PRs):** 9
 - **Open Tasks / Bounties:** 19
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-19 09:04 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #450** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v73
 - **PR #449** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v72
 - **PR #448** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v71
 - **PR #447** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v70
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-19 09:04 UTC_
 - **PR #438** (2026-12-19 by `Cyberarray`): feat(nova): add deep roundtrip test v5
 - **PR #437** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v61
 - **PR #436** (2026-12-19 by `Cyberarray`): feat(nova): add deep round-trip test v4
-- **PR #434** (2026-12-18 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v61
 
 ## Currently In Flight (Open PRs)
+- **PR #451** (by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v74
 - **PR #419** (by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v52
 - **PR #402** (by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v39
 - **PR #376** (by `Cyberarray`): feat(iota): add cross-language deep round-trip test v11
@@ -252,7 +253,8 @@ _Last updated automatically: 2026-12-19 09:04 UTC_
         "tests/test_cross_lang_deep_v69.py",
         "tests/test_cross_lang_deep_v70.py",
         "tests/test_cross_lang_deep_v71.py",
-        "tests/test_cross_lang_deep_v72.py"
+        "tests/test_cross_lang_deep_v72.py",
+        "tests/test_cross_lang_deep_v73.py"
       ],
       "interop": [
         "interop.py",
