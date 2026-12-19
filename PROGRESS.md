@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-19 11:05 UTC_
+_Last updated automatically: 2026-12-19 11:08 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,8 @@ _Last updated automatically: 2026-12-19 11:05 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #494** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v18
+- **PR #493** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v92
 - **PR #492** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v40
 - **PR #491** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v39
 - **PR #490** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v38
@@ -31,8 +33,6 @@ _Last updated automatically: 2026-12-19 11:05 UTC_
 - **PR #482** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v33
 - **PR #481** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v15
 - **PR #479** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v31
-- **PR #478** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v91
-- **PR #477** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v90
 
 ## Currently In Flight (Open PRs)
 - **PR #480** (by `Cyberarray`): feat(iota): add cross-language deep round-trip test v32
@@ -97,7 +97,8 @@ _Last updated automatically: 2026-12-19 11:05 UTC_
         "tests/test_cross_lang_deep_v14.py",
         "tests/test_cross_lang_deep_v15.py",
         "tests/test_cross_lang_deep_v16.py",
-        "tests/test_cross_lang_deep_v17.py"
+        "tests/test_cross_lang_deep_v17.py",
+        "tests/test_cross_lang_deep_v18.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
@@ -287,7 +288,8 @@ _Last updated automatically: 2026-12-19 11:05 UTC_
         "tests/test_cross_lang_deep_v88.py",
         "tests/test_cross_lang_deep_v89.py",
         "tests/test_cross_lang_deep_v90.py",
-        "tests/test_cross_lang_deep_v91.py"
+        "tests/test_cross_lang_deep_v91.py",
+        "tests/test_cross_lang_deep_v92.py"
       ],
       "interop": [
         "interop.py",
