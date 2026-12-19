@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-19 12:53 UTC_
+_Last updated automatically: 2026-12-19 12:55 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-19 12:53 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #547** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v136
 - **PR #546** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v135
 - **PR #545** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v134
 - **PR #543** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v132
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-19 12:53 UTC_
 - **PR #534** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v124
 - **PR #533** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v123
 - **PR #532** (2026-12-19 by `Cyberarray`): feat: deepen flux <-> nova roundtrip testing
-- **PR #531** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v122
 
 ## Currently In Flight (Open PRs)
 - **PR #544** (by `Cyberarray`): feat(flux): add cross-language deep round-trip test v133
@@ -67,6 +67,7 @@ _Last updated automatically: 2026-12-19 12:53 UTC_
       "lexer": "lexer.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
         "tests/test_cross_lang_deep_v118.py",
@@ -160,6 +161,7 @@ _Last updated automatically: 2026-12-19 12:53 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
         "tests/test_cross_lang_deep_v118.py",
@@ -204,6 +206,7 @@ _Last updated automatically: 2026-12-19 12:53 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
         "tests/test_cross_lang_deep_v118.py",
@@ -365,6 +368,7 @@ _Last updated automatically: 2026-12-19 12:53 UTC_
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
         "tests/test_cross_lang_deep_v118.py",
@@ -404,6 +408,7 @@ _Last updated automatically: 2026-12-19 12:53 UTC_
       "version": "0.1.3",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
         "tests/test_cross_lang_deep_v118.py",
@@ -449,6 +454,7 @@ _Last updated automatically: 2026-12-19 12:53 UTC_
       "version": "0.1.5",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
         "tests/test_cross_lang_deep_v118.py",
