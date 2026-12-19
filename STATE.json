@@ -10,6 +10,7 @@
       "lexer": "lexer.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v22.py",
         "tests/interop_cross/test_flux_forth_roundtrip.py",
         "tests/test_cross_lang_deep_v87.py",
         "tests/test_cross_lang_deep_v31.py",
@@ -67,6 +68,7 @@
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v22.py",
         "tests/interop_cross/test_flux_forth_roundtrip.py",
         "tests/test_cross_lang_deep_v87.py",
         "tests/test_cross_lang_deep_v31.py",
@@ -106,6 +108,7 @@
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v22.py",
         "tests/interop_cross/test_flux_forth_roundtrip.py",
         "tests/test_cross_lang_deep_v87.py",
         "tests/test_cross_lang_deep_v31.py",
@@ -259,6 +262,7 @@
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v22.py",
         "tests/interop_cross/test_flux_forth_roundtrip.py",
         "tests/test_cross_lang_deep_v87.py",
         "tests/test_cross_lang_deep_v31.py",
@@ -292,6 +296,7 @@
       "version": "0.1.3",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_cross_lang_deep_v22.py",
         "tests/interop_cross/test_flux_forth_roundtrip.py",
         "tests/test_cross_lang_deep_v87.py",
         "tests/test_cross_lang_deep_v31.py",
@@ -332,6 +337,7 @@
       "version": "0.1.5",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_cross_lang_deep_v22.py",
         "tests/interop_cross/test_flux_forth_roundtrip.py",
         "tests/test_cross_lang_deep_v87.py",
         "tests/test_cross_lang_deep_v31.py",
