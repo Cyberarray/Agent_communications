@@ -77,7 +77,8 @@
         "tests/test_cross_lang_deep_v124.py",
         "tests/test_cross_lang_deep_v125.py",
         "tests/test_cross_lang_deep_v126.py",
-        "tests/test_cross_lang_deep_v127.py"
+        "tests/test_cross_lang_deep_v127.py",
+        "tests/test_cross_lang_deep_v129.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
