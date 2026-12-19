@@ -80,7 +80,8 @@
         "tests/test_cross_lang_deep_v127.py",
         "tests/test_cross_lang_deep_v129.py",
         "tests/test_cross_lang_deep_v130.py",
-        "tests/test_cross_lang_deep_v131.py"
+        "tests/test_cross_lang_deep_v131.py",
+        "tests/test_cross_lang_deep_v132.py"
       ],
       "external_fork": "external_fork.py",
       "interop": [
