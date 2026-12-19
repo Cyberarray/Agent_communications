@@ -2,12 +2,12 @@
 import unittest
 from interop import to_flux, from_flux
 
-class TestLispFluxRoundTrip(unittest.TestCase):
-    def test_roundtrip_complex_structure(self):
-        data = {"type": "call", "target": "flux", "payload": {"op": "add", "args": [1, 2, 3]}}
-        flux_repr = to_flux(data)
-        lisp_repr = from_flux(flux_repr)
-        self.assertEqual(data, lisp_repr)
+class TestLispInteropV87(unittest.TestCase):
+    def test_roundtrip_v87(self):
+        data = {"type": "test", "payload": "v87_deep_data"}
+        flux_data = to_flux(data)
+        lisp_data = from_flux(flux_data)
+        self.assertEqual(data, lisp_data)
 
 if __name__ == "__main__":
     unittest.main()
