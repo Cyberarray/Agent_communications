@@ -10,6 +10,7 @@
       "lexer": "lexer.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v138.py",
         "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
@@ -105,6 +106,7 @@
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v138.py",
         "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
@@ -152,6 +154,7 @@
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v138.py",
         "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
@@ -314,6 +317,7 @@
       "parser": "parser.py",
       "runtime": "runtime.py",
       "tests": [
+        "tests/test_cross_lang_deep_v138.py",
         "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
@@ -354,6 +358,7 @@
       "version": "0.1.3",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_cross_lang_deep_v138.py",
         "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
@@ -400,6 +405,7 @@
       "version": "0.1.5",
       "spec": "grammar.ebnf",
       "tests": [
+        "tests/test_cross_lang_deep_v138.py",
         "tests/test_cross_lang_deep_v136.py",
         "tests/test_cross_lang_deep_v128.py",
         "tests/interop_cross/test_flux_nova_roundtrip.py",
