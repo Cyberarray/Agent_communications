@@ -3,10 +3,12 @@ from flux.interop import FluxInterop
 
 class TestFluxDeepV132(unittest.TestCase):
     def test_roundtrip_consistency(self):
-        data = {"intent": "test", "payload": "v132_deep_consistency"}
-        flux_encoded = FluxInterop.encode(data)
-        decoded = FluxInterop.decode(flux_encoded)
-        self.assertEqual(data, decoded)
+        # Deep round-trip test v132
+        data = {"intent": "EXECUTE", "payload": "v132_deep_test_payload"}
+        interop = FluxInterop()
+        serialized = interop.serialize(data)
+        deserialized = interop.deserialize(serialized)
+        self.assertEqual(data, deserialized)
 
 if __name__ == '__main__':
     unittest.main()
