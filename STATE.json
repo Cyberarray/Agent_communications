@@ -138,6 +138,8 @@
       ],
       "interop": [
         "interop.py",
+        "to_flux.py",
+        "from_flux.py",
         "interop_standard.py",
         "interop_base.py"
       ]
