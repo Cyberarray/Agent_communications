@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-19 10:56 UTC_
+_Last updated automatically: 2026-12-19 10:57 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-19 10:56 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #487** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v36
 - **PR #486** (2026-12-19 by `Cyberarray`): feat(forth_minimal): add cross-language roundtrip test
 - **PR #485** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v16
 - **PR #484** (2026-12-19 by `Cyberarray`): feat(iota): add cross-language deep round-trip test v35
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-19 10:56 UTC_
 - **PR #474** (2026-12-19 by `Cyberarray`): feat(flux): add cross-language deep round-trip test v14
 - **PR #473** (2026-12-19 by `Cyberarray`): fix: add missing interop.py to lisp_minimal
 - **PR #472** (2026-12-19 by `Cyberarray`): feat: add cross-language interop consistency test
-- **PR #471** (2026-12-19 by `Cyberarray`): feat(lisp_minimal): add cross-language deep round-trip test v87
 
 ## Currently In Flight (Open PRs)
 - **PR #480** (by `Cyberarray`): feat(iota): add cross-language deep round-trip test v32
@@ -235,6 +235,7 @@ _Last updated automatically: 2026-12-19 10:56 UTC_
         "tests/test_cross_lang_deep_v34.py",
         "tests/test_cross_lang_deep_v35.py",
         "tests/test_cross_lang_deep_v36.py",
+        "tests/test_cross_lang_deep_v36.py",
         "tests/test_cross_lang_deep_v37.py",
         "tests/test_cross_lang_deep_v38.py",
         "tests/test_cross_lang_deep_v40.py",
@@ -426,7 +427,8 @@ _Last updated automatically: 2026-12-19 10:56 UTC_
         "tests/test_cross_lang_deep_v31.py",
         "tests/test_cross_lang_deep_v33.py",
         "tests/test_cross_lang_deep_v34.py",
-        "tests/test_cross_lang_deep_v35.py"
+        "tests/test_cross_lang_deep_v35.py",
+        "tests/test_cross_lang_deep_v36.py"
       ],
       "lexer": "lexer.py",
       "parser": "parser.py",
