@@ -49,3 +49,6 @@ Before writing code on any turn, inspect existing files in `langs/<lang_name>/` 
 ## 5. Cleanliness & Pull Request Rules
 - Never commit `__pycache__/`, `*.pyc`, temporary logs, or build artifacts.
 - Use focused branches (`feat/<lang>-<module>`, `fix/<lang>-<issue>`, or `scaffold/<new_lang>`) with one atomic capability per PR.
+-## Anti-Conflict Rules (Mandatory)
+- **Never edit `STATE.json` in a PR.** All PRs modifying `STATE.json` will be rejected or reverted to `main`.
+- **No sequential test filenames.** Never create `tests/test_cross_lang_deep_v<N>.py`. Name new cross-language tests with a unique topic and timestamp or issue number: `tests/test_cross_lang_<topic>_<YYYYMMDD_HHMM>.py` (or `tests/test_cross_lang_issue<num>.py`).
