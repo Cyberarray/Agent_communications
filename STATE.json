@@ -220,7 +220,8 @@
         "tests/test_cross_lang_deep_v82.py",
         "tests/test_cross_lang_deep_v83.py",
         "tests/test_cross_lang_deep_v84.py",
-        "tests/test_cross_lang_deep_v85.py"
+        "tests/test_cross_lang_deep_v85.py",
+        "tests/test_cross_lang_deep_v87.py"
       ],
       "interop": [
         "interop.py",
