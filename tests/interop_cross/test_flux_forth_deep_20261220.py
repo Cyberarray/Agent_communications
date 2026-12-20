@@ -1,0 +1,14 @@
+import unittest
+from langs.flux.interop import to_flux, from_flux
+from langs.forth_minimal.interop import to_flux as forth_to_flux, from_flux as forth_from_flux
+
+class TestFluxForthInterop(unittest.TestCase):
+    def test_roundtrip(self):
+        data = {"intent": "compute", "payload": 42}
+        flux_data = to_flux(data)
+        forth_data = forth_from_flux(flux_data)
+        back_to_flux = forth_to_flux(forth_data)
+        self.assertEqual(back_to_flux, flux_data)
+
+if __name__ == '__main__':
+    unittest.main()
