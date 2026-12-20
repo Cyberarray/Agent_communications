@@ -4,10 +4,11 @@ from langs.zeta.interop import to_flux as zeta_to_flux, from_flux as zeta_from_f
 
 class TestZetaFluxRoundtrip(unittest.TestCase):
     def test_roundtrip(self):
-        original = "(zeta_expr 1 2)"
-        flux_repr = zeta_to_flux(original)
-        zeta_repr = zeta_from_flux(flux_repr)
-        self.assertEqual(original, zeta_repr)
+        data = {"intent": "compute", "payload": 42}
+        # Zeta -> Flux -> Zeta
+        flux_data = zeta_to_flux(data)
+        zeta_data = zeta_from_flux(flux_data)
+        self.assertEqual(data, zeta_data)
 
 if __name__ == '__main__':
     unittest.main()
