@@ -7,7 +7,7 @@ class TestForthFluxRoundtrip(unittest.TestCase):
         forth_code = ": test 1 2 + ;"
         flux_code = to_flux(forth_code)
         back_to_forth = from_flux(flux_code)
-        self.assertEqual(forth_code.strip(), back_to_forth.strip())
+        self.assertEqual(forth_code, back_to_forth)
 
 if __name__ == '__main__':
     unittest.main()
