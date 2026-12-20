@@ -8,8 +8,7 @@ class TestZetaFluxInterop(unittest.TestCase):
         zeta_repr = to_flux(data)
         flux_repr = flux_to_flux(data)
         self.assertEqual(zeta_repr, flux_repr)
-        recovered = from_flux(zeta_repr)
-        self.assertEqual(recovered, data)
+        self.assertEqual(from_flux(zeta_repr), data)
 
 if __name__ == '__main__':
     unittest.main()
