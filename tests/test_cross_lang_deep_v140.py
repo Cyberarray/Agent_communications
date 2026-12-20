@@ -1,4 +1,3 @@
-# Test: Forth to Flux roundtrip deep validation
 import unittest
 from langs.forth_minimal.to_flux import to_flux
 from langs.flux.from_flux import from_flux
