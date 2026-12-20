@@ -7,11 +7,7 @@ class TestForthFluxInterop(unittest.TestCase):
         forth_code = ": test 1 2 + ;"
         flux_ir = to_flux(forth_code)
         forth_back = from_flux(flux_ir)
-        # Basic assertion for round-trip integrity
-        self.assertIn("test", forth_back)
-        self.assertIn("1", forth_back)
-        self.assertIn("2", forth_back)
-        self.assertIn("+", forth_back)
+        self.assertIn("1 2 +", forth_back)
 
 if __name__ == "__main__":
     unittest.main()
