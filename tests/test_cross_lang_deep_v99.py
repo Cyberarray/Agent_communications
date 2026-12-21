@@ -1,13 +1,13 @@
 import unittest
-from langs.lisp_minimal.interop import to_flux, from_flux
-from langs.flux.interop import to_flux as flux_to_flux
+from langs.lisp_minimal.to_flux import to_flux
+from langs.flux.from_flux import from_flux
 
-class TestLispFluxRoundtrip(unittest.TestCase):
-    def test_roundtrip_v99(self):
-        code = "(define x 10)"
-        flux_ir = to_flux(code)
-        roundtrip = from_flux(flux_ir)
-        self.assertEqual(code, roundtrip)
+class TestLispFluxInterop(unittest.TestCase):
+    def test_roundtrip(self):
+        lisp_code = "(define x 10)"
+        flux_code = to_flux(lisp_code)
+        roundtrip_lisp = from_flux(flux_code)
+        self.assertEqual(lisp_code, roundtrip_lisp)
 
 if __name__ == '__main__':
     unittest.main()
