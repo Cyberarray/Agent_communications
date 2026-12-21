@@ -1,14 +1,13 @@
-# Test cross-language round-trip between zeta and flux
 import unittest
-from langs.zeta.interop import to_flux, from_flux
-from langs.flux.interop import to_zeta, from_zeta
+from langs.zeta.to_flux import to_flux
+from langs.flux.from_flux import from_flux
 
 class TestZetaFluxInterop(unittest.TestCase):
     def test_roundtrip(self):
-        original = "(zeta_payload :data 42)"
-        flux_repr = to_flux(original)
-        zeta_repr = from_flux(flux_repr)
-        self.assertEqual(original, zeta_repr)
+        zeta_code = "(define x 10)"
+        flux_ir = to_flux(zeta_code)
+        zeta_back = from_flux(flux_ir)
+        self.assertEqual(zeta_code, zeta_back)
 
 if __name__ == '__main__':
     unittest.main()
