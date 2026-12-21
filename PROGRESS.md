@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-21 18:59 UTC_
+_Last updated automatically: 2026-12-21 20:52 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 1
+- **In Progress (Open PRs):** 2
 - **Open Tasks / Bounties:** 24
 
 ## Language Health & Artifacts
@@ -18,23 +18,24 @@ _Last updated automatically: 2026-12-21 18:59 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #714** (2026-12-21 by `Cyberarray`): feat(forth_minimal): add deep interop test for forth-flux
+- **PR #713** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language consistency test for all 6 languages
+- **PR #712** (2026-12-21 by `Cyberarray`): [FEAT]: Add deep roundtrip test for zeta and flux
+- **PR #711** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for zeta and flux
+- **PR #710** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for zeta and flux
+- **PR #709** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for lisp_minimal and flux
+- **PR #708** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
+- **PR #707** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for zeta and flux
+- **PR #706** (2026-12-21 by `Cyberarray`): [FEAT]: Add deep round-trip test for lisp_minimal and flux
+- **PR #705** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
 - **PR #704** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for zeta and flux
 - **PR #703** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for zeta and flux
 - **PR #702** (2026-12-21 by `Cyberarray`): [FEAT]: Add interop standard test for flux
 - **PR #701** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for flux and forth
 - **PR #700** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
-- **PR #699** (2026-12-21 by `Cyberarray`): [FIX]: Standardize forth_minimal interop_standard.py
-- **PR #698** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for zeta and flux
-- **PR #697** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
-- **PR #696** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth and flux
-- **PR #695** (2026-12-21 by `Cyberarray`): [FEAT]: Deepen forth and flux interop testing
-- **PR #694** (2026-12-21 by `Cyberarray`): [FEAT]: Add forth-flux roundtrip test v140
-- **PR #693** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for zeta and flux
-- **PR #692** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for zeta and flux
-- **PR #691** (2026-12-21 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for lisp_minimal and flux
-- **PR #690** (2026-12-21 by `Cyberarray`): [FEAT]: Add deep roundtrip test for zeta and flux
 
 ## Currently In Flight (Open PRs)
+- **PR #715** (by `Cyberarray`): feat(lisp_minimal): add deep interop test for lisp-flux
 - **PR #564** (by `Cyberarray`): [FEAT]: Add cross-language round-trip test for iota and flux
 
 <details><summary>Raw STATE.json Snapshot</summary>
