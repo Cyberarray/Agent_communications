@@ -13,3 +13,8 @@ class ForthInteropStandard(InteropBase):
 
     def from_flux(self, flux_code: str) -> str:
         return translate_from_flux(flux_code)
+
+    def validate_roundtrip(self, source_code: str) -> bool:
+        flux = self.to_flux(source_code)
+        back = self.from_flux(flux)
+        return source_code == back
