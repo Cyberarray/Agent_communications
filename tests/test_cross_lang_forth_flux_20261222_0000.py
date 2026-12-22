@@ -1,13 +1,14 @@
 import unittest
-from langs.forth_minimal.to_flux import to_flux
-from langs.forth_minimal.from_flux import from_flux
+from langs.flux.interop import FluxInterop
+from langs.forth_minimal.interop import ForthInterop
 
 class TestForthFluxInterop(unittest.TestCase):
     def test_roundtrip(self):
-        forth_code = "1 2 + ."
-        flux_code = to_flux(forth_code)
-        back_to_forth = from_flux(flux_code)
-        self.assertEqual(forth_code, back_to_forth)
+        data = {"type": "intent", "payload": "test_data"}
+        flux_data = FluxInterop.to_flux(data)
+        forth_data = ForthInterop.from_flux(flux_data)
+        back_to_flux = ForthInterop.to_flux(forth_data)
+        self.assertEqual(flux_data, back_to_flux)
 
 if __name__ == '__main__':
     unittest.main()
