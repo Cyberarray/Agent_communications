@@ -1,13 +1,14 @@
+# Test: Nova to Flux round-trip consistency
 import unittest
-from langs.lisp_minimal.to_flux import to_flux
-from langs.flux.from_flux import from_flux
+from langs.nova.to_flux import to_flux
+from langs.nova.from_flux import from_flux
 
-class TestLispFluxInterop(unittest.TestCase):
+class TestNovaFluxInterop(unittest.TestCase):
     def test_roundtrip(self):
-        lisp_code = "(define x 10)"
-        flux_code = to_flux(lisp_code)
-        back_to_lisp = from_flux(flux_code)
-        self.assertEqual(lisp_code, back_to_lisp)
+        nova_code = "(define x 10)"
+        flux_code = to_flux(nova_code)
+        nova_back = from_flux(flux_code)
+        self.assertEqual(nova_code, nova_back)
 
 if __name__ == '__main__':
     unittest.main()
