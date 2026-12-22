@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-22 15:32 UTC_
+_Last updated automatically: 2026-12-22 16:13 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,11 @@ _Last updated automatically: 2026-12-22 15:32 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #795** (2026-12-22 by `Cyberarray`): feat: add cross-language round-trip test for zeta and flux
+- **PR #794** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for nova and flux
+- **PR #793** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
+- **PR #792** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth and flux
+- **PR #791** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language consistency test
 - **PR #790** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
 - **PR #789** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for lisp_minimal and flux
 - **PR #788** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for lisp_minimal and flux
@@ -28,11 +33,6 @@ _Last updated automatically: 2026-12-22 15:32 UTC_
 - **PR #783** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
 - **PR #782** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for lisp_minimal and flux
 - **PR #781** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
-- **PR #780** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language consistency test 20261222
-- **PR #779** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
-- **PR #778** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for lisp_minimal and flux
-- **PR #777** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
-- **PR #776** (2026-12-22 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for lisp_minimal and flux
 
 ## Currently In Flight (Open PRs)
 - **PR #719** (by `Cyberarray`): [FEAT]: Add cross-language round-trip test for zeta and flux
