@@ -11,5 +11,5 @@ class TestForthFluxInterop(unittest.TestCase):
         self.assertIn("test", flux_ir)
         self.assertIn("test", forth_back)
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     unittest.main()
