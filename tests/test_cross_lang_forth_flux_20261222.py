@@ -1,12 +1,12 @@
 import unittest
 from langs.forth_minimal.to_flux import to_flux
-from langs.forth_minimal.from_flux import from_flux
+from langs.flux.from_flux import from_flux
 
 class TestForthFluxInterop(unittest.TestCase):
     def test_roundtrip(self):
-        forth_code = "10 20 + ."
-        flux_code = to_flux(forth_code)
-        back_to_forth = from_flux(flux_code)
+        forth_code = ": test 1 2 + ;"
+        flux_repr = to_flux(forth_code)
+        back_to_forth = from_flux(flux_repr)
         self.assertEqual(forth_code.strip(), back_to_forth.strip())
 
 if __name__ == '__main__':
