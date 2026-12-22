@@ -1,13 +1,14 @@
-from interop_standard import InteropBase
+# Forth Interop Module
+from .to_flux import to_flux
+from .from_flux import from_flux
+from .interop_standard import InteropStandard
 
-class ForthInterop(InteropBase):
+class ForthInterop(InteropStandard):
     def __init__(self):
         super().__init__("forth_minimal")
 
-    def to_flux(self, source_code):
-        # Implementation logic
-        return f"flux_repr({source_code})"
+    def export(self, data):
+        return to_flux(data)
 
-    def from_flux(self, flux_code):
-        # Implementation logic
-        return flux_code.replace("flux_repr(", "").replace(")", "")
+    def import_data(self, flux_data):
+        return from_flux(flux_data)
