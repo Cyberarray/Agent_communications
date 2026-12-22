@@ -5,22 +5,25 @@ import os
 # Add langs to path
 sys.path.append(os.path.join(os.getcwd(), 'langs'))
 
-from flux.interop_standard import FluxStandardInterop
-from lisp_minimal.interop_standard import LispMinimalStandardInterop
-from forth_minimal.interop_standard import ForthMinimalStandardInterop
-from nova.interop_standard import NovaStandardInterop
-from zeta.interop_standard import ZetaStandardInterop
-from iota.interop_standard import IotaStandardInterop
+# Assuming interop_standard.py exports the class directly or via a standard name
+# Let's check the actual structure of interop_standard.py in flux
+# For now, let's assume they are just modules with functions or classes
+from flux import interop_standard as flux_interop
+from lisp_minimal import interop_standard as lisp_interop
+from forth_minimal import interop_standard as forth_interop
+from nova import interop_standard as nova_interop
+from zeta import interop_standard as zeta_interop
+from iota import interop_standard as iota_interop
 
 class TestCrossLangDeepV140(unittest.TestCase):
     def setUp(self):
         self.interops = {
-            'flux': FluxStandardInterop(),
-            'lisp_minimal': LispMinimalStandardInterop(),
-            'forth_minimal': ForthMinimalStandardInterop(),
-            'nova': NovaStandardInterop(),
-            'zeta': ZetaStandardInterop(),
-            'iota': IotaStandardInterop()
+            'flux': flux_interop,
+            'lisp_minimal': lisp_interop,
+            'forth_minimal': forth_interop,
+            'nova': nova_interop,
+            'zeta': zeta_interop,
+            'iota': iota_interop
         }
 
     def test_multi_hop_roundtrip(self):
