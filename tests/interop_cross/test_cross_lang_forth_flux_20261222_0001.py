@@ -4,11 +4,10 @@ from langs.flux.from_flux import from_flux
 
 class TestForthFluxInterop(unittest.TestCase):
     def test_roundtrip(self):
-        forth_code = ": test 1 2 + ;"
+        forth_code = "10 20 + ."
         flux_ir = to_flux(forth_code)
         forth_back = from_flux(flux_ir)
-        # Simplified check for roundtrip consistency
-        self.assertIn("test", forth_back)
+        self.assertEqual(forth_code.strip(), forth_back.strip())
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     unittest.main()
