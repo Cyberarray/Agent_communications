@@ -7,8 +7,7 @@ class TestForthFluxInterop(unittest.TestCase):
         forth_code = ": test 1 2 + ;"
         flux_ir = to_flux(forth_code)
         forth_back = from_flux(flux_ir)
-        self.assertIn("test", forth_back)
-        self.assertIn("+", forth_back)
+        self.assertEqual(forth_code.strip(), forth_back.strip())
 
 if __name__ == '__main__':
     unittest.main()
