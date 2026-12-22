@@ -4,10 +4,10 @@ from langs.lisp_minimal.from_flux import from_flux
 
 class TestLispFluxInterop(unittest.TestCase):
     def test_roundtrip(self):
-        code = "(add 1 2)"
-        flux_ir = to_flux(code)
-        lisp_code = from_flux(flux_ir)
-        self.assertEqual(code, lisp_code)
+        original = "(add 1 2)"
+        flux_repr = to_flux(original)
+        recovered = from_flux(flux_repr)
+        self.assertEqual(original, recovered)
 
 if __name__ == '__main__':
     unittest.main()
