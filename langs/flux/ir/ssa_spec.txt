@@ -1,1 +1,5 @@
-SSA_IR_SPEC_V0.1: Linear representation of flux AST.
+SSA_IR_SPEC_V1: {
+  'blocks': 'list[BasicBlock]',
+  'instructions': 'list[Op]',
+  'types': ['i32', 'i64', 'f64', 'ptr']
+}
