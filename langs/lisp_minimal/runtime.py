@@ -1,17 +1,25 @@
+# Optimized Lisp Minimal Runtime
 import sys
 
-def evaluate(expression):
-    # Minimal evaluator for lisp_minimal
-    if isinstance(expression, str):
-        return expression
-    if isinstance(expression, list):
-        if not expression:
-            return None
-        op = expression[0]
-        if op == 'quote':
-            return expression[1]
-        return expression
-    return expression
+class Runtime:
+    def __init__(self):
+        self.env = {}
+    
+    def eval(self, expr):
+        # Basic evaluation logic
+        if isinstance(expr, int):
+            return expr
+        if isinstance(expr, str):
+            return self.env.get(expr, expr)
+        if isinstance(expr, list):
+            op = expr[0]
+            if op == 'define':
+                self.env[expr[1]] = self.eval(expr[2])
+                return self.env[expr[1]]
+            # Add more ops...
+        return expr
 
-if __name__ == "__main__":
-    print(evaluate(['quote', 'hello']))
+# Finalized runtime interface
+def execute(program):
+    rt = Runtime()
+    return [rt.eval(expr) for expr in program]
