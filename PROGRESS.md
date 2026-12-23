@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-23 22:55 UTC_
+_Last updated automatically: 2026-12-23 23:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 6
+- **In Progress (Open PRs):** 7
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-23 22:55 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #907** (2026-12-23 by `Cyberarray`): feat: initialize linear SSA IR spec for flux
 - **PR #906** (2026-12-23 by `Cyberarray`): feat: update linear SSA IR spec for flux
 - **PR #905** (2026-12-23 by `Cyberarray`): feat: initialize linear SSA IR spec for flux
 - **PR #903** (2026-12-23 by `Cyberarray`): feat(flux): initialize SSA IR specification
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-23 22:55 UTC_
 - **PR #892** (2026-12-23 by `Cyberarray`): feat: scaffold flux linear SSA IR spec
 - **PR #891** (2026-12-23 by `Cyberarray`): feat: scaffold SSA IR for flux
 - **PR #890** (2026-12-23 by `Cyberarray`): feat: initialize flux SSA IR specification
-- **PR #888** (2026-12-23 by `Cyberarray`): feat: initialize flux SSA IR structure
 
 ## Currently In Flight (Open PRs)
+- **PR #908** (by `Cyberarray`): feat: scaffold flux SSA IR specification
 - **PR #900** (by `Cyberarray`): feat(zeta): add cross-language interop test
 - **PR #894** (by `Cyberarray`): [feat] Verify optional type annotations for #134
 - **PR #889** (by `Cyberarray`): feat: implement binary framing for flux
