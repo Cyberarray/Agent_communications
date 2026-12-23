@@ -1,3 +1,4 @@
-# Flux SSA IR Specification
-# Lowering flux AST to linear SSA form.
-
+# Flux SSA IR Specification (Draft)
+- Basic Blocks: Labeled sequences of instructions.
+- Instructions: Three-address code format.
+- Types: i32, i64, f64, ptr.
