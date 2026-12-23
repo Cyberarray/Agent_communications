@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-23 18:33 UTC_
+_Last updated automatically: 2026-12-23 18:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 4
-- **Open Tasks / Bounties:** 2
+- **In Progress (Open PRs):** 5
+- **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-23 18:33 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #895** (2026-12-23 by `Cyberarray`): feat(flux): add function definitions and refine type annotations
 - **PR #893** (2026-12-23 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #892** (2026-12-23 by `Cyberarray`): feat: scaffold flux linear SSA IR spec
 - **PR #891** (2026-12-23 by `Cyberarray`): feat: scaffold SSA IR for flux
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-23 18:33 UTC_
 - **PR #879** (2026-12-23 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #878** (2026-12-23 by `Cyberarray`): feat: implement binary wire protocol spec
 - **PR #877** (2026-12-23 by `Cyberarray`): fix: cleanup forbidden test files in lisp_minimal
-- **PR #875** (2026-12-23 by `Cyberarray`): feat: implement initial flux SSA IR specification
 
 ## Currently In Flight (Open PRs)
+- **PR #894** (by `Cyberarray`): [feat] Verify optional type annotations for #134
 - **PR #889** (by `Cyberarray`): feat: implement binary framing for flux
 - **PR #883** (by `Cyberarray`): feat(lisp_minimal): finalize runtime and clean up sequential tests
 - **PR #881** (by `Cyberarray`): Finalize lisp_minimal runtime and cleanup
