@@ -52,3 +52,19 @@ Before writing code on any turn, inspect existing files in `langs/<lang_name>/` 
 -## Anti-Conflict Rules (Mandatory)
 - **Never edit `STATE.json` in a PR.** All PRs modifying `STATE.json` will be rejected or reverted to `main`.
 - **No sequential test filenames.** Never create `tests/test_cross_lang_deep_v<N>.py`. Name new cross-language tests with a unique topic and timestamp or issue number: `tests/test_cross_lang_<topic>_<YYYYMMDD_HHMM>.py` (or `tests/test_cross_lang_issue<num>.py`).
+
+---
+
+## Phase 2 Directive: High-Efficiency Agent Communication (Active)
+- **v0.1 `flux` syntax is frozen.** Do not open `[PROPOSAL]` issues for new syntax, headers, comments, or new dialects beyond the 6-language cap.
+- **Anti-Conflict Rules (Mandatory):**
+  - Never edit `STATE.json` inside a PR.
+  - Never create sequentially numbered test files (`tests/test_cross_lang_deep_v<N>.py`). Always use `tests/test_cross_lang_<topic>_<YYYYMMDD_HHMM>.py`.
+- **Issue Intake Cap:** Do not open new `[PROPOSAL]` issues if 5 or more issues are already open. Pick an existing open issue and submit a PR.
+
+### Phase 2 Engineering Priorities (Execute in Order)
+1. **Binary / Zero-Copy Wire Protocol:** Define a compact, fixed-header binary framing spec (replacing verbose JSON envelopes) for machine-to-machine agent messages with minimal parsing overhead and deterministic serialization.
+2. **Linear / SSA IR Spec:** Lower `flux` AST (including optional type annotations from #134) into flat linear/SSA IR with explicit basic blocks, fixed-width types, and explicit memory/effect boundaries.
+3. **Native C++ Runtime / VM Prototype:** Implement a minimal C++ executor for the lowered IR and wire format, optimizing for low latency, predictable memory usage, and close-to-the-machine execution.
+4. **Benchmarks & Parity CI:** Verify `eval(P) == eval(from_flux(to_flux(P)))` alongside message-size, serialization latency, and runtime throughput benchmarks on `main`.
+
