@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FluxAST",
+  "type": "object",
+  "properties": {
+    "type": { "type": "string" },
+    "value": { "type": ["string", "number", "object", "array"] },
+    "children": { "type": "array", "items": { "$ref": "#" } }
+  },
+  "required": ["type"]
+}
