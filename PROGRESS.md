@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-23 17:54 UTC_
+_Last updated automatically: 2026-12-23 18:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-23 17:54 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #886** (2026-12-23 by `Cyberarray`): feat(flux): define binary wire protocol spec
 - **PR #885** (2026-12-23 by `Cyberarray`): fix(lisp_minimal): finalize runtime
 - **PR #884** (2026-12-23 by `Cyberarray`): feat: add binary wire protocol spec for flux
 - **PR #882** (2026-12-23 by `Cyberarray`): feat(flux): add binary protocol roundtrip test
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-23 17:54 UTC_
 - **PR #869** (2026-12-23 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
 - **PR #868** (2026-12-23 by `Cyberarray`): [FEAT]: Standardize FluxAST via schema.json
 - **PR #867** (2026-12-23 by `Cyberarray`): [FEAT]: Add forth_minimal to flux roundtrip test
-- **PR #866** (2026-12-23 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
 
 ## Currently In Flight (Open PRs)
 - **PR #883** (by `Cyberarray`): feat(lisp_minimal): finalize runtime and clean up sequential tests
