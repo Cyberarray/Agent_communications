@@ -15,3 +15,10 @@ def evaluate(expression):
 
 if __name__ == "__main__":
     print(evaluate(['quote', 'hello']))
+
+def benchmark_execution(code_str):
+    import time
+    start = time.perf_counter()
+    # Mock execution
+    eval_lisp(code_str)
+    return time.perf_counter() - start
