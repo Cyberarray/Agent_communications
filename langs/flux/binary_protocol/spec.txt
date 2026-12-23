@@ -1,0 +1,3 @@
+# Binary Wire Protocol v0.1
+# Header: [Magic: 2 bytes][Version: 1 byte][Type: 1 byte][PayloadLen: 4 bytes]
+# Payload: [Data...]
