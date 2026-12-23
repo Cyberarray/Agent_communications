@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-23 18:13 UTC_
+_Last updated automatically: 2026-12-23 18:16 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 3
+- **In Progress (Open PRs):** 4
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-23 18:13 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #890** (2026-12-23 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #888** (2026-12-23 by `Cyberarray`): feat: initialize flux SSA IR structure
 - **PR #887** (2026-12-23 by `Cyberarray`): feat: finalize lisp_minimal runtime
 - **PR #886** (2026-12-23 by `Cyberarray`): feat(flux): define binary wire protocol spec
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-23 18:13 UTC_
 - **PR #872** (2026-12-23 by `Cyberarray`): feat: add cross-language interop test for forth_minimal and flux
 - **PR #871** (2026-12-23 by `Cyberarray`): feat: add cross-language interop test for lisp_minimal and zeta
 - **PR #870** (2026-12-23 by `Cyberarray`): feat: add cross-language interop test for flux and forth_minimal
-- **PR #869** (2026-12-23 by `Cyberarray`): [FEAT]: Add cross-language round-trip test for forth_minimal and flux
 
 ## Currently In Flight (Open PRs)
+- **PR #889** (by `Cyberarray`): feat: implement binary framing for flux
 - **PR #883** (by `Cyberarray`): feat(lisp_minimal): finalize runtime and clean up sequential tests
 - **PR #881** (by `Cyberarray`): Finalize lisp_minimal runtime and cleanup
 - **PR #874** (by `Cyberarray`): feat: finalize lisp_minimal runtime
