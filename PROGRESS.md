@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-23 20:53 UTC_
+_Last updated automatically: 2026-12-23 21:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-23 20:53 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #899** (2026-12-23 by `Cyberarray`): feat: scaffold flux SSA IR specification
 - **PR #898** (2026-12-23 by `Cyberarray`): feat(flux): implement binary wire framing v0.1
 - **PR #897** (2026-12-23 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #896** (2026-12-23 by `Cyberarray`): feat: scaffold flux SSA IR specification
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-23 20:53 UTC_
 - **PR #885** (2026-12-23 by `Cyberarray`): fix(lisp_minimal): finalize runtime
 - **PR #884** (2026-12-23 by `Cyberarray`): feat: add binary wire protocol spec for flux
 - **PR #882** (2026-12-23 by `Cyberarray`): feat(flux): add binary protocol roundtrip test
-- **PR #880** (2026-12-23 by `Cyberarray`): feat: implement basic SSA IR structure for flux
 
 ## Currently In Flight (Open PRs)
 - **PR #894** (by `Cyberarray`): [feat] Verify optional type annotations for #134
