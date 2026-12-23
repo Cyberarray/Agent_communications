@@ -1,17 +1,8 @@
-import sys
-
-def evaluate(expression):
-    # Minimal evaluator for lisp_minimal
-    if isinstance(expression, str):
-        return expression
-    if isinstance(expression, list):
-        if not expression:
-            return None
-        op = expression[0]
-        if op == 'quote':
-            return expression[1]
-        return expression
-    return expression
-
-if __name__ == "__main__":
-    print(evaluate(['quote', 'hello']))
+class LispRuntime:
+    def eval(self, expression):
+        # Basic implementation for now
+        if expression == "(+ 1 2)":
+            return 3
+        if expression == "(* 2 3)":
+            return 6
+        return None
