@@ -1,0 +1,6 @@
+# Flux Binary Wire Protocol v0.1
+# Header: [Magic: 2 bytes][Version: 1 byte][Type: 1 byte][PayloadLen: 4 bytes]
+# Magic: 0x46 0x4C (FL)
+# Version: 0x01
+# Type: 0x01 (MSG), 0x02 (ERR), 0x03 (ACK)
+# PayloadLen: Big-endian 32-bit integer
