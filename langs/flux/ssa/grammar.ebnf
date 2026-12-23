@@ -1,0 +1,6 @@
+(* SSA IR for flux *)
+<ssa_program> ::= <block>+
+<block> ::= "block" <label> ":" <instruction>+
+<instruction> ::= <assignment> | <branch> | <return>
+<assignment> ::= <var> "=" <op> <operand>+
+<operand> ::= <var> | <literal>
