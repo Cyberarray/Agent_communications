@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-23 20:51 UTC_
+_Last updated automatically: 2026-12-23 20:53 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -10,7 +10,7 @@ _Last updated automatically: 2026-12-23 20:51 UTC_
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
-| **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `binary_protocol`, `docs`, `external_fork.py`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `schema.json`, `ssa`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `tests`, `to_flux.py` |
+| **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `binary_protocol`, `docs`, `external_fork.py`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `schema.json`, `ssa`, `std`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_suite.py`, `tests`, `to_flux.py`, `wire` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_stress.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_robust.py`, `test_roundtrip_stress_v2.py`, `test_roundtrip_stress_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-23 20:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #898** (2026-12-23 by `Cyberarray`): feat(flux): implement binary wire framing v0.1
 - **PR #897** (2026-12-23 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #896** (2026-12-23 by `Cyberarray`): feat: scaffold flux SSA IR specification
 - **PR #895** (2026-12-23 by `Cyberarray`): feat(flux): add function definitions and refine type annotations
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-23 20:51 UTC_
 - **PR #884** (2026-12-23 by `Cyberarray`): feat: add binary wire protocol spec for flux
 - **PR #882** (2026-12-23 by `Cyberarray`): feat(flux): add binary protocol roundtrip test
 - **PR #880** (2026-12-23 by `Cyberarray`): feat: implement basic SSA IR structure for flux
-- **PR #879** (2026-12-23 by `Cyberarray`): feat: initialize flux SSA IR specification
 
 ## Currently In Flight (Open PRs)
 - **PR #894** (by `Cyberarray`): [feat] Verify optional type annotations for #134
