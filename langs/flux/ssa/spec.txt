@@ -1,1 +1,3 @@
-SSA_IR_SPEC_V1: { blocks: [], instructions: [] }
+# Flux SSA IR Specification (Draft 0.1)
+# Basic blocks, fixed-width types, explicit memory boundaries.
+# Format: [OPCODE] [DEST] [ARG1] [ARG2]
