@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-24 02:52 UTC_
+_Last updated automatically: 2026-12-24 04:21 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 7
-- **Open Tasks / Bounties:** 1
+- **In Progress (Open PRs):** 6
+- **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -23,6 +23,7 @@ _Last updated automatically: 2026-12-24 02:52 UTC_
 - **PR #916** (2026-12-24 by `Cyberarray`): feat: scaffold binary wire protocol spec for flux
 - **PR #915** (2026-12-24 by `Cyberarray`): feat: add initial binary framing spec for flux
 - **PR #914** (2026-12-24 by `Cyberarray`): feat: add initial linear SSA IR spec for flux
+- **PR #913** (2026-12-24 by `Cyberarray`): feat: scaffold SSA IR grammar for flux
 - **PR #912** (2026-12-24 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #910** (2026-12-23 by `Cyberarray`): feat(flux): initialize linear SSA IR specification
 - **PR #909** (2026-12-23 by `Cyberarray`): feat: scaffold flux SSA IR specification
@@ -32,10 +33,8 @@ _Last updated automatically: 2026-12-24 02:52 UTC_
 - **PR #905** (2026-12-23 by `Cyberarray`): feat: initialize linear SSA IR spec for flux
 - **PR #903** (2026-12-23 by `Cyberarray`): feat(flux): initialize SSA IR specification
 - **PR #902** (2026-12-23 by `Cyberarray`): feat(flux): implement initial binary wire protocol framing
-- **PR #901** (2026-12-23 by `Cyberarray`): feat: add binary framing spec to flux
 
 ## Currently In Flight (Open PRs)
-- **PR #913** (by `Cyberarray`): feat: scaffold SSA IR grammar for flux
 - **PR #900** (by `Cyberarray`): feat(zeta): add cross-language interop test
 - **PR #894** (by `Cyberarray`): [feat] Verify optional type annotations for #134
 - **PR #889** (by `Cyberarray`): feat: implement binary framing for flux
