@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-24 21:51 UTC_
+_Last updated automatically: 2026-12-24 22:34 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 10
-- **Open Tasks / Bounties:** 0
+- **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-24 21:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #952** (2026-12-24 by `Cyberarray`): feat: scaffold flux SSA IR spec
 - **PR #950** (2026-12-24 by `Cyberarray`): feat: implement binary wire protocol framing for flux
 - **PR #949** (2026-12-24 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #947** (2026-12-24 by `Cyberarray`): feat: initialize flux ssa ir spec
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-24 21:51 UTC_
 - **PR #934** (2026-12-24 by `Cyberarray`): feat: add binary wire protocol specification for flux
 - **PR #933** (2026-12-24 by `Cyberarray`): feat: implement binary wire protocol framing for flux
 - **PR #932** (2026-12-24 by `Cyberarray`): [PROPOSAL]: Binary Zero-Copy Wire Protocol Specification
-- **PR #931** (2026-12-24 by `Cyberarray`): feat: flux binary wire protocol spec
 
 ## Currently In Flight (Open PRs)
 - **PR #948** (by `Cyberarray`): feat: initialize flux SSA IR specification
