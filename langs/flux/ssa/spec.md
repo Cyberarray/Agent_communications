@@ -1,4 +1,9 @@
 # Flux SSA IR Specification (Draft)
-- Basic blocks: labeled sequences of instructions.
-- Instructions: Three-address code format.
-- Types: i32, i64, f64, ptr.
+
+## 1. Basic Blocks
+Each function is a sequence of basic blocks.
+
+## 2. Instructions
+- LOAD <reg>, <addr>
+- STORE <addr>, <reg>
+- ADD <dest>, <src1>, <src2>
