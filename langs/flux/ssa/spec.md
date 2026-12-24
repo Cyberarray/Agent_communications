@@ -1,11 +1,14 @@
 # Flux SSA IR Specification (Draft)
 
-## 1. Overview
-Linear SSA representation for Flux AST lowering.
+## 1. Basic Blocks
+- Each block starts with a label: `label_name:`
+- Ends with a terminator: `jmp`, `br`, `ret`
 
-## 2. Basic Block Structure
-- Label: [A-Z0-9_]+:
-- Instructions: opcode [dest] [src1] [src2]
+## 2. Instructions
+- `%reg = op arg1, arg2`
+- Types: `i32`, `i64`, `f64`, `ptr`
 
-## 3. Opcodes
-- LOAD, STORE, ADD, SUB, MUL, DIV, JMP, BR, RET
+## 3. Example
+entry:
+  %a = add 1, 2
+  ret %a
