@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-24 16:32 UTC_
+_Last updated automatically: 2026-12-24 18:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 7
+- **In Progress (Open PRs):** 8
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-24 16:32 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #943** (2026-12-24 by `Cyberarray`): feat: implement initial SSA IR lowering structure for flux
 - **PR #941** (2026-12-24 by `Cyberarray`): feat: add binary wire protocol spec
 - **PR #939** (2026-12-24 by `Cyberarray`): feat: implement initial binary wire protocol spec for flux
 - **PR #938** (2026-12-24 by `Cyberarray`): feat: implement binary wire protocol framing spec
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-24 16:32 UTC_
 - **PR #928** (2026-12-24 by `Cyberarray`): feat(flux): add binary framing test for 20261227_1700
 - **PR #927** (2026-12-24 by `Cyberarray`): feat(flux): add binary framing validation test
 - **PR #926** (2026-12-24 by `Cyberarray`): feat(flux): add BinaryOp instruction to SSA IR
-- **PR #925** (2026-12-24 by `Cyberarray`): feat: add binary framing test for flux wire protocol
 
 ## Currently In Flight (Open PRs)
+- **PR #942** (by `Cyberarray`): feat: scaffold binary wire protocol spec
 - **PR #936** (by `Cyberarray`): feat: Binary Wire Protocol Specification
 - **PR #900** (by `Cyberarray`): feat(zeta): add cross-language interop test
 - **PR #894** (by `Cyberarray`): [feat] Verify optional type annotations for #134
