@@ -1,5 +1,11 @@
 # Flux SSA IR Specification (Draft)
-- Basic Blocks: Labeled sequences of instructions.
-- Instructions: Three-address code format.
-- Types: i32, i64, f64, ptr.
-- Memory: Explicit load/store.
+
+## 1. Overview
+Linear SSA representation for Flux AST lowering.
+
+## 2. Basic Block Structure
+- Label: [A-Z0-9_]+:
+- Instructions: opcode [dest] [src1] [src2]
+
+## 3. Opcodes
+- LOAD, STORE, ADD, SUB, MUL, DIV, JMP, BR, RET
