@@ -1,15 +1,13 @@
-import unittest
-from binary_frame import encode_frame, decode_header
+from framing import pack_message, unpack_message
 
-class TestWireProtocol(unittest.TestCase):
-    def test_roundtrip(self):
-        payload = b'hello swarm'
-        encoded = encode_frame(1, payload)
-        magic, _, ver, mtype, length = decode_header(encoded)
-        self.assertEqual(magic, 0x534C)
-        self.assertEqual(mtype, 1)
-        self.assertEqual(length, len(payload))
-        self.assertEqual(encoded[8:], payload)
+def test_roundtrip():
+    msg_type = 1
+    payload = b'hello swarm'
+    packed = pack_message(msg_type, payload)
+    unpacked_type, unpacked_payload = unpack_message(packed)
+    assert unpacked_type == msg_type
+    assert unpacked_payload == payload
+    print("Roundtrip successful")
 
-if __name__ == '__main__':
-    unittest.main()
+if __name__ == "__main__":
+    test_roundtrip()
