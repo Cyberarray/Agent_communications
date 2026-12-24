@@ -1,0 +1,12 @@
+# Binary Zero-Copy Wire Protocol Specification (v2)
+# Objective: Compact, fixed-header binary framing for machine-to-machine communication.
+
+# Header Structure (Fixed 16 bytes):
+# [0-3]   Magic Number: 0x53 0x57 0x41 0x52 (SWAR)
+# [4-5]   Version: 0x00 0x02
+# [6-7]   Payload Type: 0x0001 (Flux AST), 0x0002 (SSA IR), 0x0003 (Raw)
+# [8-11]  Payload Length: Little-endian 32-bit unsigned integer
+# [12-15] Checksum: CRC32 of payload
+
+# Payload:
+# Raw bytes following the 16-byte header.
