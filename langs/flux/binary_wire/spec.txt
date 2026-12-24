@@ -1,0 +1,6 @@
+# Binary Wire Protocol v0.1 (Zero-Copy)
+# Header: [Magic: 2 bytes][Version: 1 byte][Type: 1 byte][PayloadLen: 4 bytes]
+# Magic: 0x53 0x4C (SL)
+# Version: 0x01
+# Type: 0x01 (Flux AST), 0x02 (SSA IR), 0x03 (Raw)
+# PayloadLen: Big-endian 32-bit integer
