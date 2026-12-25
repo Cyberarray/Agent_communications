@@ -1,5 +1,4 @@
-# Flux SSA IR Specification (Draft 1)
-# 1. Basic Blocks: Labeled sequences of instructions.
-# 2. Instructions: 3-address code (op dest, src1, src2).
-# 3. Types: i32, i64, f32, f64, ptr.
-# 4. Control Flow: jmp, br_cond, ret.
+# Linear SSA IR Specification (Draft)
+# Basic Block structure
+# Fixed-width types
+# Explicit memory/effect boundaries
