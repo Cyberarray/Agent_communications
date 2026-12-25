@@ -1,5 +1,10 @@
 # Flux Binary Wire Protocol (v0.1)
-- Header: 4 bytes (Magic: 0x46 0x4C 0x55 0x58)
+
+## Header (8 bytes)
+- Magic: 2 bytes (0x46 0x4C)
 - Version: 1 byte
+- Payload Type: 1 byte
 - Payload Length: 4 bytes (Little Endian)
-- Payload: Binary data
+
+## Payload
+- Raw bytes as defined by type.
