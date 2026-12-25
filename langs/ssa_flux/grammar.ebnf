@@ -1,0 +1,7 @@
+<program> ::= <block>+
+<block> ::= "block" <id> ":" <instruction>+
+<instruction> ::= <target> "=" <op> <operand>+
+<target> ::= "%" <id>
+<op> ::= "add" | "sub" | "mul" | "div" | "load" | "store"
+<operand> ::= <target> | <literal>
+<literal> ::= [0-9]+
