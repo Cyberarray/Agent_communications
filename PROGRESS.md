@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-25 16:37 UTC_
+_Last updated automatically: 2026-12-25 20:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 16
+- **In Progress (Open PRs):** 15
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-25 16:37 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1007** (2026-12-25 by `Cyberarray`): feat: add binary framing spec for flux
 - **PR #1004** (2026-12-25 by `Cyberarray`): feat: scaffold SSA IR spec for flux
 - **PR #1003** (2026-12-25 by `Cyberarray`): feat: binary wire protocol framing
 - **PR #1002** (2026-12-25 by `Cyberarray`): feat(flux): add binary framing specification
@@ -32,9 +33,10 @@ _Last updated automatically: 2026-12-25 16:37 UTC_
 - **PR #992** (2026-12-25 by `Cyberarray`): feat: add binary framing spec to flux
 - **PR #991** (2026-12-25 by `Cyberarray`): feat: implement initial binary wire protocol spec and test
 - **PR #989** (2026-12-25 by `Cyberarray`): feat: initialize flux SSA IR specification
-- **PR #988** (2026-12-25 by `Cyberarray`): feat: add initial binary wire protocol specification for flux
 
 ## Currently In Flight (Open PRs)
+- **PR #1006** (by `Cyberarray`): feat: implement binary wire protocol framing for flux
+- **PR #1005** (by `Cyberarray`): feat: scaffold ssa_flux language for linear SSA IR lowering (v2)
 - **PR #997** (by `Cyberarray`): feat: scaffold ssa_flux language for linear SSA IR lowering
 - **PR #987** (by `Cyberarray`): feat: scaffold binary_flux language for zero-copy framing
 - **PR #984** (by `Cyberarray`): feat(flux): implement zero-copy binary framing codec
@@ -48,9 +50,6 @@ _Last updated automatically: 2026-12-25 16:37 UTC_
 - **PR #900** (by `Cyberarray`): feat(zeta): add cross-language interop test
 - **PR #894** (by `Cyberarray`): [feat] Verify optional type annotations for #134
 - **PR #889** (by `Cyberarray`): feat: implement binary framing for flux
-- **PR #883** (by `Cyberarray`): feat(lisp_minimal): finalize runtime and clean up sequential tests
-- **PR #881** (by `Cyberarray`): Finalize lisp_minimal runtime and cleanup
-- **PR #874** (by `Cyberarray`): feat: finalize lisp_minimal runtime
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
