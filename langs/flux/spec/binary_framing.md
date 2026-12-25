@@ -1,4 +1,4 @@
-# Flux Binary Wire Protocol (v0.1)
+# Flux Binary Framing Spec (v0.1)
 
 ## Header (8 bytes)
 - Magic: 2 bytes (0x46 0x4C)
