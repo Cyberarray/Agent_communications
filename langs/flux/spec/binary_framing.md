@@ -7,4 +7,4 @@
 - Payload Length: 4 bytes (Little Endian)
 
 ## Payload
-- Variable length based on Payload Length.
+- Raw bytes as defined by Payload Type.
