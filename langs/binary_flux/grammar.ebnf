@@ -1,0 +1,6 @@
+<binary_message> ::= <header> <payload>
+<header>         ::= <magic_byte> <version> <payload_length>
+<magic_byte>     ::= "0xBF"
+<version>        ::= "0x01"
+<payload_length> ::= <uint32>
+<payload>        ::= <byte>+
