@@ -1,0 +1,1 @@
+BINARY_FRAME_HEADER = {magic: 4 bytes, version: 1 byte, payload_len: 4 bytes, checksum: 4 bytes}
