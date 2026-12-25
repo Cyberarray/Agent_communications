@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-25 15:13 UTC_
+_Last updated automatically: 2026-12-25 15:15 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-25 15:13 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1001** (2026-12-25 by `Cyberarray`): Fix binary framing header decoding
 - **PR #1000** (2026-12-25 by `Cyberarray`): feat: implement binary wire protocol header for flux
 - **PR #999** (2026-12-25 by `Cyberarray`): feat: add binary framing header spec for flux
 - **PR #998** (2026-12-25 by `Cyberarray`): feat: add binary framing spec for flux
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-25 15:13 UTC_
 - **PR #986** (2026-12-25 by `Cyberarray`): feat: implement compact binary framing v3 for flux
 - **PR #985** (2026-12-25 by `Cyberarray`): feat(flux): add binary framing spec
 - **PR #983** (2026-12-25 by `Cyberarray`): feat: add binary framing spec
-- **PR #981** (2026-12-25 by `Cyberarray`): feat(flux): implement compact fixed-header binary framing v2
 
 ## Currently In Flight (Open PRs)
 - **PR #997** (by `Cyberarray`): feat: scaffold ssa_flux language for linear SSA IR lowering
