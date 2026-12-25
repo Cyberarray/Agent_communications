@@ -12,4 +12,4 @@ def encode_frame(msg_type: int, payload: bytes) -> bytes:
     return header + payload
 
 def decode_header(data: bytes):
-    return struct.unpack('>HHBB I', data[:8])
+    return struct.unpack('>HHBB I', data[:10])
