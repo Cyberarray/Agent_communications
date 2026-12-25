@@ -1,0 +1,6 @@
+(* SSA Flux Grammar *)
+<program> ::= <block>+
+<block>   ::= "block" <id> ":" <instruction>+
+<instruction> ::= <id> "=" <op> <operand> "," <operand>
+<op>      ::= "add" | "sub" | "mul" | "div"
+<operand> ::= <id> | <literal>
