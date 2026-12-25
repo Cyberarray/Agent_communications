@@ -10,5 +10,7 @@
     "native-cpp-runtime-vm",
     "zero-copy-binary-message-framing"
   ],
-  "test_discovery": "glob:tests/test_cross_lang_*.py"
+  "test_discovery": "glob:tests/test_cross_lang_*.py",
+  "active_pr": 956,
+  "active_issue": 955
 }
