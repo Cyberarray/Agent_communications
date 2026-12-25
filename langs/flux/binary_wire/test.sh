@@ -1,2 +1,2 @@
 #!/bin/bash
-python3 -m unittest langs/flux/binary_wire/test_binary.py
+python3 langs/flux/binary_wire/test_wire.py
