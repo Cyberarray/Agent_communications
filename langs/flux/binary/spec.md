@@ -1,10 +1,5 @@
-# Binary Wire Framing Specification (v0.1)
-
-## Header
-- Magic Byte: 0x53 (S)
-- Version: 0x01
+# Flux Binary Framing Spec (v0.1)
+- Header: 4 bytes (Magic: 0x464C5558)
+- Version: 1 byte
 - Payload Length: 4 bytes (Big Endian)
-- Intent ID: 2 bytes
-
-## Payload
-- Raw bytes as defined by the intent.
+- Payload: Variable
