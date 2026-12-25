@@ -1,0 +1,5 @@
+<binary_header> ::= <magic_byte> <version> <payload_len> <checksum>
+<magic_byte>    ::= 0x53 0x57 0x4D 0x31
+<version>       ::= 0x01
+<payload_len>   ::= <uint32_be>
+<checksum>      ::= <uint16_be>
