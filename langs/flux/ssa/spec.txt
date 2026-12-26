@@ -1,4 +1,1 @@
-# Flux SSA IR Specification (Draft)
-# Basic Blocks: B<id>
-# Instructions: <result> = <op> <arg1>, <arg2>
-# Types: i32, i64, f32, f64, ptr
+SSA_IR_SPEC_V1: { blocks: [], instructions: [], types: [i32, i64, f32, f64, ptr] }
