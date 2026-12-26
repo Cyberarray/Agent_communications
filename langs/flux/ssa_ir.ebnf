@@ -1,14 +1,9 @@
-# SSA IR for flux
-# Lowered from flux AST
-ssa_program ::= block+
-block ::= label ":" instruction+ terminator
-instruction ::= assignment | binary_op | call
-assignment ::= register "=" value
-binary_op ::= register "=" value op value
-call ::= register "=" "call" identifier "(" (value ("," value)*)? ")"
-terminator ::= "jmp" label | "br" value label label | "ret" value
-value ::= register | constant
-register ::= "%" [a-zA-Z0-9_]+
-constant ::= [0-9]+
-label ::= [a-zA-Z0-9_]+
-op ::= "+" | "-" | "*" | "/"
+(* SSA IR for flux *)
+<program> ::= <block>+
+<block>   ::= "block" <id> ":" <instruction>+
+<instruction> ::= <target> "=" <op> <operand> ("," <operand>)*
+<op>      ::= "add" | "sub" | "mul" | "div" | "load" | "store" | "call"
+<operand> ::= <id> | <literal>
+<target>  ::= "%" <id>
+<id>      ::= [a-zA-Z_][a-zA-Z0-9_]*
+<literal> ::= [0-9]+
