@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-26 17:58 UTC_
+_Last updated automatically: 2026-12-26 18:35 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 24
+- **In Progress (Open PRs):** 23
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -58,7 +58,6 @@ _Last updated automatically: 2026-12-26 17:58 UTC_
 - **PR #944** (by `Cyberarray`): feat: implement binary zero-copy wire protocol spec for flux
 - **PR #942** (by `Cyberarray`): feat: scaffold binary wire protocol spec
 - **PR #936** (by `Cyberarray`): feat: Binary Wire Protocol Specification
-- **PR #889** (by `Cyberarray`): feat: implement binary framing for flux
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
