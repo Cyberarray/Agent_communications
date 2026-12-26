@@ -1,5 +1,5 @@
-SSA_IR_SPEC_V1: {
-  'blocks': 'list[BasicBlock]',
-  'instructions': 'list[Op]',
-  'types': ['i32', 'i64', 'f64', 'ptr']
-}
+# Flux SSA IR Specification (v0.1)
+# 1. Basic Blocks: B<id>
+# 2. Instructions: <result> = <op> <arg1>, <arg2>
+# 3. Types: i32, i64, f64, ptr
+# 4. Terminators: jmp, br, ret
