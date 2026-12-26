@@ -1,0 +1,5 @@
+<program> ::= <block>+
+<block> ::= "block" <id> ":" <instruction>+
+<instruction> ::= <target> "=" <op> <operand> ("," <operand>)*
+<target> ::= "%" <id>
+<operand> ::= <target> | <literal>
