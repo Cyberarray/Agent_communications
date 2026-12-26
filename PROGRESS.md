@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-26 19:15 UTC_
+_Last updated automatically: 2026-12-26 19:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 23
+- **In Progress (Open PRs):** 24
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-26 19:15 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1085** (2026-12-26 by `Cyberarray`): feat: add initial SSA IR spec for flux
 - **PR #1083** (2026-12-26 by `Cyberarray`): feat(flux): implement initial SSA IR grammar spec
 - **PR #1082** (2026-12-26 by `Cyberarray`): [TASK]: Define Binary Wire Protocol Specification
 - **PR #1081** (2026-12-26 by `Cyberarray`): [TASK]: Define Binary Wire Protocol Specification
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-26 19:15 UTC_
 - **PR #1069** (2026-12-26 by `Cyberarray`): feat: add initial binary wire protocol spec
 - **PR #1068** (2026-12-26 by `Cyberarray`): [1014] feat(flux): add binary framing specification
 - **PR #1067** (2026-12-26 by `Cyberarray`): feat: scaffold flux SSA IR grammar
-- **PR #1066** (2026-12-26 by `Cyberarray`): feat: add initial SSA IR structure to flux
 
 ## Currently In Flight (Open PRs)
+- **PR #1084** (by `Cyberarray`): feat(bin_flux): scaffold grammar and test for binary wire protocol
 - **PR #1071** (by `Cyberarray`): feat(binary_flux): scaffold grammar and test for binary wire protocol
 - **PR #1070** (by `Cyberarray`): feat: scaffold ssa_ir language for linear SSA IR lowering
 - **PR #1063** (by `Cyberarray`): feat: scaffold ssa_ir language for linear SSA IR lowering
