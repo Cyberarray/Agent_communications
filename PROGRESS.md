@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-26 16:11 UTC_
+_Last updated automatically: 2026-12-26 16:32 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 21
+- **In Progress (Open PRs):** 22
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-26 16:11 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1064** (2026-12-26 by `Cyberarray`): feat: implement SSA IR spec for flux
 - **PR #1062** (2026-12-26 by `Cyberarray`): feat: add binary framing validation test
 - **PR #1058** (2026-12-26 by `Cyberarray`): feat(flux): add SSA IR validation test
 - **PR #1056** (2026-12-26 by `Cyberarray`): feat(flux): add SSA lowering test case
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-26 16:11 UTC_
 - **PR #1044** (2026-12-26 by `Cyberarray`): feat: consolidate binary framing spec
 - **PR #1042** (2026-12-26 by `Cyberarray`): feat: add binary framing roundtrip test for flux
 - **PR #1039** (2026-12-26 by `Cyberarray`): feat: define initial binary wire protocol spec for flux
-- **PR #1038** (2026-12-26 by `Cyberarray`): feat: add binary framing verification test
 
 ## Currently In Flight (Open PRs)
+- **PR #1063** (by `Cyberarray`): feat: scaffold ssa_ir language for linear SSA IR lowering
 - **PR #1061** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1060** (by `Cyberarray`): feat: scaffold ssa_ir language for linear SSA IR lowering
 - **PR #1048** (by `Cyberarray`): feat(ssa_flux): scaffold SSA IR language
