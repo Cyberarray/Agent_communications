@@ -1,13 +1,11 @@
-import struct
+from binary_wire import pack_message, unpack_message
 
-def test_binary_header():
-    magic = b'FLUX'
-    version = 1
-    payload_len = 10
-    header = struct.pack('>4sBI', magic, version, payload_len)
-    assert len(header) == 9
-    assert header[0:4] == b'FLUX'
-    print('Header test passed')
+def test_binary_wire():
+    payload = b"hello world"
+    packed = pack_message(payload)
+    unpacked = unpack_message(packed)
+    assert unpacked == payload
+    print("Binary wire test passed")
 
 if __name__ == '__main__':
-    test_binary_header()
+    test_binary_wire()
