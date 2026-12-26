@@ -1,0 +1,6 @@
+ssa_program ::= block+
+block ::= "block" identifier ":" instruction+
+instruction ::= assignment | jump
+assignment ::= identifier ":=" value
+value ::= identifier | literal
+jump ::= "jmp" identifier
