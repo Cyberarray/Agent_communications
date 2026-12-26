@@ -1,0 +1,7 @@
+(* SSA Flux Grammar *)
+program ::= block+
+block ::= "block" identifier ":" instruction+
+instruction ::= assignment | jump | return
+assignment ::= identifier ":=" expression
+expression ::= identifier | literal | binary_op
+binary_op ::= identifier operator identifier
