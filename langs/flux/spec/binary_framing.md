@@ -7,4 +7,4 @@
 - Payload Length: 4 bytes (Little Endian)
 
 ## Payload
-- Binary serialized data following the header.
+- Binary serialized data according to message type.
