@@ -1,0 +1,5 @@
+binary_packet ::= header payload
+header        ::= magic_byte version_byte length_uint32
+payload       ::= byte_array
+magic_byte    ::= "0xFB"
+version_byte  ::= "0x01"
