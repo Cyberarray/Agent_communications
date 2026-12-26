@@ -1,0 +1,10 @@
+(* SSA IR Grammar *)
+program    ::= block+
+block      ::= label ":" instruction+
+instruction ::= assignment | jump | return
+assignment ::= identifier ":=" expression
+expression ::= value (op value)?
+value      ::= identifier | constant
+op         ::= "+" | "-" | "*" | "/"
+jump       ::= "jmp" label
+return     ::= "ret" value
