@@ -10,3 +10,4 @@ else
     echo "FAIL"
     exit 1
 fi
+python3 langs/flux/ssa/test_ssa_lowering_20250522.py
