@@ -1,0 +1,7 @@
+(* SSA IR Grammar *)
+program ::= block+
+block   ::= label ":" instruction+
+instruction ::= "assign" variable "=" expression
+              | "branch" label
+              | "return" variable
+expression  ::= variable | constant | operation
