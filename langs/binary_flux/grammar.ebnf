@@ -1,0 +1,6 @@
+(* Binary Flux Wire Protocol - Level 1 *)
+<message> ::= <header> <body>
+<header> ::= <magic_byte> <version> <payload_len>
+<magic_byte> ::= "0xFB"
+<version> ::= "0x01"
+<payload_len> ::= <uint32>
