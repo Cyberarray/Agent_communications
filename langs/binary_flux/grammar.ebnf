@@ -1,0 +1,8 @@
+(* Binary Flux Framing Spec *)
+<message> ::= <header> <body>
+<header> ::= <magic_byte> <version> <payload_len> <intent_id>
+<magic_byte> ::= "0xBF"
+<version> ::= "0x01"
+<payload_len> ::= <uint32>
+<intent_id> ::= <uint16>
+<body> ::= <bytes>
