@@ -1,0 +1,8 @@
+(* Binary Flux Protocol - Fixed Header *)
+<message> ::= <header> <payload>
+<header>  ::= <magic_byte> <version> <msg_type> <payload_len>
+<magic_byte> ::= "0xBF"
+<version>    ::= "0x01"
+<msg_type>   ::= "0x00" | "0x01" | "0x02"
+<payload_len>::= <byte> <byte>
+<payload>    ::= <byte>+
