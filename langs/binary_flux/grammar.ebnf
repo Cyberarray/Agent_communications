@@ -1,0 +1,7 @@
+# Binary Flux Wire Protocol Grammar
+<message> ::= <header> <body>
+<header>  ::= "BFLX" <version> <payload_len>
+<version> ::= [0-9]+
+<payload_len> ::= [0-9]+
+<body>    ::= <data>
+<data>    ::= [a-zA-Z0-9]+
