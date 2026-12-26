@@ -1,14 +1,14 @@
-# Flux Linear/SSA IR Specification (v0.1)
+# Flux SSA IR Specification (Draft)
 
-## 1. Overview
-This IR represents a flat, linear form of Flux AST, suitable for low-level optimization and compilation to native code.
+## Basic Block Structure
+- Blocks are identified by labels.
+- Instructions are in SSA form.
 
-## 2. Basic Block Structure
-- A function consists of a sequence of Basic Blocks.
-- Each block ends with a terminator (jump, branch, return).
+## Types
+- i32, i64, f64, ptr
 
-## 3. Instruction Set
-- `load <reg>, <addr>`
-- `store <addr>, <reg>`
-- `add <dst>, <src1>, <src2>`
-- `phi <dst>, [val1, block1], [val2, block2]`
+## Example
+block_0:
+  %1 = load %arg0
+  %2 = add %1, 1
+  br block_1
