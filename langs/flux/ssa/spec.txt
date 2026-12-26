@@ -1,5 +1,15 @@
-# Flux Linear SSA IR Specification (Draft 0.1)
-# 1. Basic Blocks: Labeled blocks of instructions.
-# 2. Instructions: Three-address code format.
-# 3. Types: i32, i64, f32, f64, ptr.
-# 4. Memory: Explicit load/store with alignment.
+# Flux SSA IR Specification (Draft 1)
+# Basic blocks, fixed-width types, explicit memory boundaries.
+
+[BLOCK]
+id: %entry
+instrs:
+  %1 = load i32, [ptr]
+  %2 = add i32, %1, 1
+  store i32, %2, [ptr]
+  br %exit
+
+[BLOCK]
+id: %exit
+instrs:
+  ret void
