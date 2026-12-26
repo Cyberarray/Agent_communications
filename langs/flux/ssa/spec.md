@@ -1,11 +1,12 @@
-# Flux SSA IR Specification (Draft - Updated)
+# Flux SSA IR Specification (Draft)
 
-## 1. Introduction
-This document defines the Linear SSA IR for the Flux language, designed for efficient compilation and optimization.
+## 1. Structure
+- Basic Blocks: Labeled sequences of instructions.
+- Instructions: Three-address code format (dest = op src1, src2).
+- Types: i32, i64, f32, f64, ptr.
 
-## 2. Basic Blocks
-A basic block is a sequence of instructions with a single entry point and a single exit point.
-
-## 3. Instructions
-Instructions are in SSA form, where each variable is assigned exactly once.
-
+## 2. Example
+block_0:
+  %1 = load @var_a
+  %2 = add %1, 1
+  br block_1
