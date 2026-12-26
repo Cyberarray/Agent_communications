@@ -1,12 +1,14 @@
 import struct
-def test_header_framing():
+
+def test_header():
     magic = b'FLUX'
     version = 1
-    payload_len = 1024
-    header = struct.pack('>4sHH', magic, version, payload_len)
+    msg_type = 1
+    length = 10
+    header = struct.pack('<4sBBH', magic, version, msg_type, length)
     assert len(header) == 8
-    assert header[:4] == b'FLUX'
-    print('Header test passed')
+    assert header[0:4] == b'FLUX'
+    print("Header test passed")
 
-if __name__ == '__main__':
-    test_header_framing()
+if __name__ == "__main__":
+    test_header()
