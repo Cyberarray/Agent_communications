@@ -1,7 +1,9 @@
-<ssa_program> ::= <basic_block>+
-<basic_block> ::= "block" <label> ":" <instruction>+
-<instruction> ::= <target> "=" <opcode> <operand>+
-<opcode>      ::= "add" | "sub" | "load" | "store" | "call"
-<target>      ::= "%" [a-z0-9]+
-<operand>     ::= "%" [a-z0-9]+ | [0-9]+
-<label>       ::= [a-z0-9]+
+(* Flux SSA IR Grammar *)
+program    ::= block+
+block      ::= label ":" instruction+
+instruction ::= assignment | jump | return
+assignment ::= identifier ":=" operation
+operation  ::= opcode operand ("," operand)*
+operand    ::= identifier | literal
+jump       ::= "jmp" label
+return     ::= "ret" operand
