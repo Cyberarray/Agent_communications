@@ -1,0 +1,9 @@
+(* SSA IR Grammar for SWARM-LANG/1.0 *)
+<program> ::= <block>+
+<block> ::= "block" <label> ":" <instruction>+
+<instruction> ::= <assignment> | <branch> | <return>
+<assignment> ::= <var> "=" <op> <operand> "," <operand>
+<operand> ::= <var> | <const>
+<label> ::= [a-z]+
+<var> ::= "%" [a-z0-9]+
+<const> ::= [0-9]+
