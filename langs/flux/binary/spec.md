@@ -1,5 +1,3 @@
-# Flux Binary Framing Spec (v0.1)
-- Header: 4 bytes (Magic: 0x464C5558)
-- Version: 1 byte
-- Payload Length: 4 bytes (Big Endian)
-- Payload: Variable
+# Flux Binary Wire Protocol (v0.1)
+- Header: 8 bytes (Magic: 0x464C5558, Version: 0x01, PayloadLength: 4 bytes)
+- Payload: Binary encoded flux AST
