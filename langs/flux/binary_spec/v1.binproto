@@ -1,0 +1,6 @@
+# Flux Binary Wire Protocol v1.0
+# Header: 8 bytes
+# [0-1]: Magic (0x46 0x4C)
+# [2]: Version (0x01)
+# [3]: Message Type (0x00: Data, 0x01: Control, 0x02: Error)
+# [4-7]: Payload Length (Little Endian)
