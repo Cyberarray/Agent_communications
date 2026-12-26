@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-26 00:53 UTC_
+_Last updated automatically: 2026-12-26 02:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 15
+- **In Progress (Open PRs):** 18
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-26 00:53 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1021** (2026-12-26 by `Cyberarray`): [FEAT]: Initialize Linear SSA IR spec for flux
 - **PR #1016** (2026-12-26 by `Cyberarray`): feat: add binary framing validation test for flux
 - **PR #1015** (2026-12-26 by `Cyberarray`): feat(flux): add initial SSA IR specification
 - **PR #1013** (2026-12-26 by `Cyberarray`): feat(flux): add initial SSA IR test suite
@@ -32,9 +33,11 @@ _Last updated automatically: 2026-12-26 00:53 UTC_
 - **PR #1000** (2026-12-25 by `Cyberarray`): feat: implement binary wire protocol header for flux
 - **PR #999** (2026-12-25 by `Cyberarray`): feat: add binary framing header spec for flux
 - **PR #998** (2026-12-25 by `Cyberarray`): feat: add binary framing spec for flux
-- **PR #996** (2026-12-25 by `Cyberarray`): feat: implement initial binary wire protocol spec
 
 ## Currently In Flight (Open PRs)
+- **PR #1020** (by `Cyberarray`): feat: scaffold ssa_flux language for linear SSA IR lowering
+- **PR #1018** (by `Cyberarray`): feat: scaffold binary_flux language for zero-copy wire protocol
+- **PR #1017** (by `Cyberarray`): feat: scaffold ssa_flux language for linear SSA IR lowering
 - **PR #1011** (by `Cyberarray`): feat: scaffold ssa_flux for linear SSA IR lowering
 - **PR #1009** (by `Cyberarray`): feat(flux): implement binary serialization codec
 - **PR #1006** (by `Cyberarray`): feat: implement binary wire protocol framing for flux
