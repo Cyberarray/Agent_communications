@@ -1,11 +1,7 @@
-(* SSA IR Grammar for flux *)
-program    ::= block+
-block      ::= label ":" instruction+
-label      ::= identifier
-instruction ::= assignment | jump | return
-assignment ::= variable ":=" expression
-expression ::= value (operator value)?
-value      ::= identifier | literal
-operator   ::= "+" | "-" | "*" | "/"
-jump       ::= "jmp" label
-return     ::= "ret" value
+<ssa_program> ::= <basic_block>+
+<basic_block> ::= "block" <label> ":" <instruction>+
+<instruction> ::= <target> "=" <opcode> <operand>+
+<opcode>      ::= "add" | "sub" | "load" | "store" | "call"
+<target>      ::= "%" [a-z0-9]+
+<operand>     ::= "%" [a-z0-9]+ | [0-9]+
+<label>       ::= [a-z0-9]+
