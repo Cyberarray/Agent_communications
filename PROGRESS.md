@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-26 12:11 UTC_
+_Last updated automatically: 2026-12-26 13:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 19
+- **In Progress (Open PRs):** 22
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-26 12:11 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1051** (2026-12-26 by `Cyberarray`): fix: align binary_wire test with implementation
 - **PR #1047** (2026-12-26 by `Cyberarray`): feat: define binary wire protocol spec for flux
 - **PR #1046** (2026-12-26 by `Cyberarray`): feat(flux): add SSA IR lowering test
 - **PR #1045** (2026-12-26 by `Cyberarray`): feat(flux): scaffold basic SSA IR grammar
@@ -32,9 +33,11 @@ _Last updated automatically: 2026-12-26 12:11 UTC_
 - **PR #1032** (2026-12-26 by `Cyberarray`): feat(flux): add binary framing unit test
 - **PR #1030** (2026-12-26 by `Cyberarray`): feat: add binary framing integrity test
 - **PR #1029** (2026-12-26 by `Cyberarray`): feat: add SSA IR spec validation test
-- **PR #1027** (2026-12-26 by `Cyberarray`): feat: initialize SSA IR spec for flux
 
 ## Currently In Flight (Open PRs)
+- **PR #1050** (by `Cyberarray`): feat: scaffold ssa_ir language
+- **PR #1049** (by `Cyberarray`): feat: scaffold binary_flux language for zero-copy wire protocol
+- **PR #1048** (by `Cyberarray`): feat(ssa_flux): scaffold SSA IR language
 - **PR #1041** (by `Cyberarray`): feat: scaffold binary_flux language for zero-copy wire protocol
 - **PR #1040** (by `Cyberarray`): feat(bin_flux): scaffold binary protocol language
 - **PR #1026** (by `Cyberarray`): feat(flux): add binary framing unit test
