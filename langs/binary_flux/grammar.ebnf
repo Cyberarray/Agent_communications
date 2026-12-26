@@ -1,0 +1,4 @@
+(* Binary Flux Wire Protocol Grammar *)
+message ::= header payload
+header  ::= magic_byte version_byte length_u32
+payload ::= data_chunk
