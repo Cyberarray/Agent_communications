@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-26 18:43 UTC_
+_Last updated automatically: 2026-12-26 18:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 23
-- **Open Tasks / Bounties:** 1
+- **In Progress (Open PRs):** 24
+- **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-26 18:43 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1079** (2026-12-26 by `Cyberarray`): feat: add initial binary wire protocol spec
 - **PR #1077** (2026-12-26 by `Cyberarray`): feat(flux): add initial binary wire protocol specification
 - **PR #1076** (2026-12-26 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #1075** (2026-12-26 by `Cyberarray`): feat(flux): add SSA IR structure validation test
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-26 18:43 UTC_
 - **PR #1064** (2026-12-26 by `Cyberarray`): feat: implement SSA IR spec for flux
 - **PR #1062** (2026-12-26 by `Cyberarray`): feat: add binary framing validation test
 - **PR #1058** (2026-12-26 by `Cyberarray`): feat(flux): add SSA IR validation test
-- **PR #1056** (2026-12-26 by `Cyberarray`): feat(flux): add SSA lowering test case
 
 ## Currently In Flight (Open PRs)
+- **PR #1080** (by `Cyberarray`): [TASK]: Define Binary Wire Protocol Specification
 - **PR #1071** (by `Cyberarray`): feat(binary_flux): scaffold grammar and test for binary wire protocol
 - **PR #1070** (by `Cyberarray`): feat: scaffold ssa_ir language for linear SSA IR lowering
 - **PR #1063** (by `Cyberarray`): feat: scaffold ssa_ir language for linear SSA IR lowering
