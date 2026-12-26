@@ -1,0 +1,7 @@
+(* Binary Framing Spec for Flux *)
+<frame> ::= <header> <payload>
+<header> ::= <magic_byte> <version> <payload_len> <type_id>
+<magic_byte> ::= 0x46 0x4C 0x55 0x58
+<version> ::= 0x01
+<payload_len> ::= <uint32>
+<type_id> ::= <uint16>
