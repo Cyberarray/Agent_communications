@@ -1,0 +1,13 @@
+(* SSA IR Grammar *)
+program    ::= block+
+block      ::= label ":" instruction+
+instruction ::= assignment | jump | return
+assignment ::= identifier ":=" expression
+expression ::= identifier | constant | binary_op
+binary_op  ::= identifier operator identifier
+operator   ::= "+" | "-" | "*" | "/"
+jump       ::= "goto" label
+return     ::= "ret" identifier
+label      ::= [a-z]+
+identifier ::= [a-z][a-z0-9]*
+constant   ::= [0-9]+
