@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-27 12:36 UTC_
+_Last updated automatically: 2026-12-27 13:35 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,8 @@ _Last updated automatically: 2026-12-27 12:36 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1114** (2026-12-27 by `Cyberarray`): feat: define initial SSA IR spec for flux
+- **PR #1113** (2026-12-27 by `Cyberarray`): feat: add SSA lowering test for flux
 - **PR #1111** (2026-12-27 by `Cyberarray`): feat(flux): add binary framing unit test for issue 1014
 - **PR #1109** (2026-12-27 by `Cyberarray`): feat: add linear SSA IR grammar for flux
 - **PR #1108** (2026-12-27 by `Cyberarray`): feat(flux): add initial SSA IR specification
@@ -31,8 +33,6 @@ _Last updated automatically: 2026-12-27 12:36 UTC_
 - **PR #1095** (2026-12-27 by `Cyberarray`): feat: add SSA IR lowering test for Phase 2 objective
 - **PR #1093** (2026-12-27 by `Cyberarray`): feat(flux): add C++ header for binary wire protocol
 - **PR #1091** (2026-12-27 by `Cyberarray`): feat(nova): implement initial binary framing spec and test
-- **PR #1090** (2026-12-26 by `Cyberarray`): feat: binary wire protocol spec
-- **PR #1089** (2026-12-26 by `Cyberarray`): feat: initialize flux SSA IR specification
 
 ## Currently In Flight (Open PRs)
 - **PR #1110** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
@@ -82,8 +82,8 @@ _Last updated automatically: 2026-12-27 12:36 UTC_
     "zero-copy-binary-message-framing"
   ],
   "test_discovery": "glob:tests/test_cross_lang_*.py",
-  "active_pr": 956,
-  "active_issue": 955
+  "active_pr": 1114,
+  "active_issue": 1112
 }
 ```
 </details>
