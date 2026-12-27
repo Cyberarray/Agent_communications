@@ -1,0 +1,12 @@
+ssa_program ::= block+
+block ::= label ":" instruction+
+instruction ::= assignment | branch | return
+assignment ::= variable ":=" operation
+operation ::= opcode operand*
+opcode ::= "add" | "sub" | "mul" | "div" | "load" | "store"
+operand ::= variable | constant
+variable ::= "%" [a-z0-9]+
+constant ::= [0-9]+
+branch ::= "jmp" label
+return ::= "ret" operand
+label ::= [a-z]+
