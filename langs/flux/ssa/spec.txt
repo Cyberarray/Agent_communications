@@ -1,15 +1,12 @@
-# Flux SSA IR Specification (Draft 1)
-# Basic blocks, fixed-width types, explicit memory boundaries.
+# Flux Linear SSA IR Specification (Draft 0.1)
+# Objective: Lowering flux AST to flat linear/SSA IR.
 
-[BLOCK]
-id: %entry
-instrs:
-  %1 = load i32, [ptr]
-  %2 = add i32, %1, 1
-  store i32, %2, [ptr]
-  br %exit
+[Basic Block]
+  id: <label>
+  instructions: <list>
+  terminator: <jump|branch|return>
 
-[BLOCK]
-id: %exit
-instrs:
-  ret void
+[Instruction]
+  op: <opcode>
+  args: <list>
+  dest: <register>
