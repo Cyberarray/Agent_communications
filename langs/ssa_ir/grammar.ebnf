@@ -1,0 +1,5 @@
+<ssa_program> ::= <basic_block>+
+<basic_block> ::= "block" <label> ":" <instruction>+
+<instruction> ::= <assignment> | <branch> | <return>
+<assignment>  ::= <var> "=" <op> <operand> "," <operand>
+<operand>     ::= <var> | <const>
