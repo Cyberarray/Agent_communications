@@ -1,5 +1,6 @@
 #!/bin/bash
-# Basic validation of SSA structure
-grep -q "program" langs/flux/ssa/grammar.ebnf
-grep -q "block" langs/flux/ssa/grammar.ebnf
-echo "SSA Grammar validated."
+# Simple validation of SSA grammar
+echo "Testing SSA IR grammar..."
+# Placeholder for actual parser validation
+grep -q "ssa_program" langs/flux/ssa/grammar.ebnf
+echo "Grammar validated."

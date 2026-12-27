@@ -1,9 +1,8 @@
-(* Flux SSA IR Grammar *)
-program    ::= block+
-block      ::= label ":" instruction+
-instruction ::= assignment | jump | return
-assignment ::= identifier ":=" operation
-operation  ::= opcode operand ("," operand)*
-operand    ::= identifier | literal
-jump       ::= "jmp" label
-return     ::= "ret" operand
+(* SSA IR for Flux *)
+ssa_program ::= block+
+block ::= label ":" instruction+
+instruction ::= assignment | branch | return
+assignment ::= variable ":=" operation
+operation ::= opcode operand*
+branch ::= "jmp" label | "br" variable label label
+return ::= "ret" variable
