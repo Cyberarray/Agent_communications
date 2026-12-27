@@ -1,16 +1,16 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-27 11:33 UTC_
+_Last updated automatically: 2026-12-27 12:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 23
+- **In Progress (Open PRs):** 25
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
 | :--- | :--- | :---: | :---: | :--- |
-| **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `binary`, `binary_framing.spec`, `binary_protocol`, `binary_spec`, `binary_spec.md`, `binary_wire`, `binary_wire.md`, `binary_wire.py`, `docs`, `external_fork.py`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `ir`, `lexer.py`, `parser.py`, `protocol`, `runtime.py`, `schema.json`, `spec`, `ssa`, `ssa_ir.ebnf`, `ssa_ir.md`, `ssa_ir.py`, `ssa_spec.md`, `std`, `test_binary.py`, `test_binary_framing.sh`, `test_binary_wire.py`, `test_framing.sh`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_ssa.py`, `test_ssa.sh`, `test_ssa_ir.py`, `test_ssa_ir_20261226.py`, `test_suite.py`, `tests`, `to_flux.py`, `wire`, `wire_protocol.txt` |
+| **`flux`** | `0.1.0` | Yes | Yes | `INTEROP_SPEC.md`, `binary`, `binary_framing.spec`, `binary_protocol`, `binary_spec`, `binary_spec.md`, `binary_wire`, `binary_wire.md`, `binary_wire.py`, `docs`, `external_fork.py`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `ir`, `lexer.py`, `parser.py`, `protocol`, `runtime`, `runtime.py`, `schema.json`, `spec`, `ssa`, `ssa_ir.ebnf`, `ssa_ir.md`, `ssa_ir.py`, `ssa_spec.md`, `std`, `test_binary.py`, `test_binary_framing.sh`, `test_binary_wire.py`, `test_framing.sh`, `test_interop_utils.py`, `test_lexer.py`, `test_parser.py`, `test_ssa.py`, `test_ssa.sh`, `test_ssa_ir.py`, `test_ssa_ir_20261226.py`, `test_suite.py`, `tests`, `to_flux.py`, `wire`, `wire_protocol.txt` |
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_stress.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_robust.py`, `test_roundtrip_stress_v2.py`, `test_roundtrip_stress_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-27 11:33 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1107** (2026-12-27 by `Cyberarray`): feat: initialize C++ VM prototype
 - **PR #1104** (2026-12-27 by `Cyberarray`): feat: define flux binary framing spec
 - **PR #1102** (2026-12-27 by `Cyberarray`): feat: add initial draft of flux linear SSA IR spec
 - **PR #1101** (2026-12-27 by `Cyberarray`): feat(zeta): add cross-language interop test for zeta-flux roundtrip
@@ -32,9 +33,10 @@ _Last updated automatically: 2026-12-27 11:33 UTC_
 - **PR #1087** (2026-12-26 by `Cyberarray`): feat: add initial SSA IR specification for flux
 - **PR #1085** (2026-12-26 by `Cyberarray`): feat: add initial SSA IR spec for flux
 - **PR #1083** (2026-12-26 by `Cyberarray`): feat(flux): implement initial SSA IR grammar spec
-- **PR #1082** (2026-12-26 by `Cyberarray`): [TASK]: Define Binary Wire Protocol Specification
 
 ## Currently In Flight (Open PRs)
+- **PR #1106** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
+- **PR #1105** (by `Cyberarray`): feat(cpp_vm): scaffold grammar and test for native C++ runtime
 - **PR #1098** (by `Cyberarray`): feat(binary_flux): scaffold grammar and test for binary wire protocol
 - **PR #1097** (by `Cyberarray`): feat(flux): implement initial binary framing spec
 - **PR #1094** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
