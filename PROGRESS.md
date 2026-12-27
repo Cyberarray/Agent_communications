@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-26 20:36 UTC_
+_Last updated automatically: 2026-12-27 09:41 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 22
+- **In Progress (Open PRs):** 20
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -14,10 +14,11 @@ _Last updated automatically: 2026-12-26 20:36 UTC_
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_stress.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_robust.py`, `test_roundtrip_stress_v2.py`, `test_roundtrip_stress_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
-| **`nova`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_parser.py`, `test_roundtrip_consistency_v2.py`, `test_runtime.py`, `test_suite.py`, `tests`, `to_flux.py` |
+| **`nova`** | `0.1.0` | Yes | Yes | `binary`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_parser.py`, `test_roundtrip_consistency_v2.py`, `test_runtime.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1091** (2026-12-27 by `Cyberarray`): feat(nova): implement initial binary framing spec and test
 - **PR #1090** (2026-12-26 by `Cyberarray`): feat: binary wire protocol spec
 - **PR #1089** (2026-12-26 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #1087** (2026-12-26 by `Cyberarray`): feat: add initial SSA IR specification for flux
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-26 20:36 UTC_
 - **PR #1075** (2026-12-26 by `Cyberarray`): feat(flux): add SSA IR structure validation test
 - **PR #1074** (2026-12-26 by `Cyberarray`): feat(flux): define binary wire protocol spec
 - **PR #1073** (2026-12-26 by `Cyberarray`): feat: add linear/ssa ir spec for flux
-- **PR #1072** (2026-12-26 by `Cyberarray`): feat: scaffold binary framing spec for flux
 
 ## Currently In Flight (Open PRs)
 - **PR #1088** (by `Cyberarray`): feat(iota): implement zero-copy binary framing
@@ -55,8 +55,6 @@ _Last updated automatically: 2026-12-26 20:36 UTC_
 - **PR #961** (by `Cyberarray`): feat: add initial linear SSA IR specification for flux
 - **PR #948** (by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #944** (by `Cyberarray`): feat: implement binary zero-copy wire protocol spec for flux
-- **PR #942** (by `Cyberarray`): feat: scaffold binary wire protocol spec
-- **PR #936** (by `Cyberarray`): feat: Binary Wire Protocol Specification
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
