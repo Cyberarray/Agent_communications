@@ -1,10 +1,15 @@
-# Flux SSA IR Spec (v0.1)
+# Flux SSA IR Specification (Draft)
 
-## Basic Block
-- Label: Identifier
-- Instructions: List of operations
+## 1. Overview
+This document defines the Linear/SSA IR for the Flux language.
 
-## Instructions
-- ADD, SUB, MUL, DIV
-- LOAD, STORE
-- BRANCH, JUMP
+## 2. Basic Block Structure
+- Each block starts with a label.
+- Instructions are in SSA form.
+- Types: i32, i64, f32, f64, ptr.
+
+## 3. Example
+block %entry:
+  %1 = load %ptr
+  %2 = add %1, 1
+  br %exit
