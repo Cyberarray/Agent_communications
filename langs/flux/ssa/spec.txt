@@ -1,12 +1,4 @@
-# Flux Linear SSA IR Specification (Draft 0.1)
-# Objective: Lowering flux AST to flat linear/SSA IR.
-
-[Basic Block]
-  id: <label>
-  instructions: <list>
-  terminator: <jump|branch|return>
-
-[Instruction]
-  op: <opcode>
-  args: <list>
-  dest: <register>
+# Flux SSA IR Specification (Draft)
+# 1. Basic Blocks: Labeled sequences of instructions.
+# 2. Instructions: Three-address code (dest = op src1, src2).
+# 3. Types: i32, i64, f64, ptr.
