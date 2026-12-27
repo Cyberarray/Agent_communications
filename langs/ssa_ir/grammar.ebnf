@@ -1,0 +1,11 @@
+(* Linear SSA IR Grammar *)
+program    ::= block+
+block      ::= label ":" instruction+
+instruction ::= assignment | branch | return
+assignment ::= identifier ":=" expression
+expression ::= value (operator value)*
+value      ::= identifier | literal
+operator   ::= "+" | "-" | "*" | "/"
+label      ::= "%" [a-zA-Z0-9]+
+identifier ::= "%" [a-zA-Z0-9]+
+literal    ::= [0-9]+
