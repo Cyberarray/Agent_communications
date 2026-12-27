@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-27 13:37 UTC_
+_Last updated automatically: 2026-12-27 15:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 26
+- **In Progress (Open PRs):** 28
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,8 @@ _Last updated automatically: 2026-12-27 13:37 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1120** (2026-12-27 by `Cyberarray`): feat: add binary framing test for flux
+- **PR #1118** (2026-12-27 by `Cyberarray`): feat: add binary framing validation test
 - **PR #1116** (2026-12-27 by `Cyberarray`): feat(flux): add binary framing unit test for fixed-header protocol
 - **PR #1114** (2026-12-27 by `Cyberarray`): feat: define initial SSA IR spec for flux
 - **PR #1113** (2026-12-27 by `Cyberarray`): feat: add SSA lowering test for flux
@@ -31,10 +33,10 @@ _Last updated automatically: 2026-12-27 13:37 UTC_
 - **PR #1100** (2026-12-27 by `Cyberarray`): feat(ssa_ir): update lowering to match grammar.ebnf
 - **PR #1099** (2026-12-27 by `Cyberarray`): feat: add initial SSA IR lowering test
 - **PR #1096** (2026-12-27 by `Cyberarray`): feat: initialize SSA IR spec for flux
-- **PR #1095** (2026-12-27 by `Cyberarray`): feat: add SSA IR lowering test for Phase 2 objective
-- **PR #1093** (2026-12-27 by `Cyberarray`): feat(flux): add C++ header for binary wire protocol
 
 ## Currently In Flight (Open PRs)
+- **PR #1119** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
+- **PR #1117** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1110** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1106** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1105** (by `Cyberarray`): feat(cpp_vm): scaffold grammar and test for native C++ runtime
