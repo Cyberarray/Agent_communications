@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-27 10:31 UTC_
+_Last updated automatically: 2026-12-27 11:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 21
+- **In Progress (Open PRs):** 23
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-27 10:31 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1099** (2026-12-27 by `Cyberarray`): feat: add initial SSA IR lowering test
 - **PR #1096** (2026-12-27 by `Cyberarray`): feat: initialize SSA IR spec for flux
 - **PR #1095** (2026-12-27 by `Cyberarray`): feat: add SSA IR lowering test for Phase 2 objective
 - **PR #1093** (2026-12-27 by `Cyberarray`): feat(flux): add C++ header for binary wire protocol
@@ -32,9 +33,10 @@ _Last updated automatically: 2026-12-27 10:31 UTC_
 - **PR #1080** (2026-12-26 by `Cyberarray`): [TASK]: Define Binary Wire Protocol Specification
 - **PR #1079** (2026-12-26 by `Cyberarray`): feat: add initial binary wire protocol spec
 - **PR #1077** (2026-12-26 by `Cyberarray`): feat(flux): add initial binary wire protocol specification
-- **PR #1076** (2026-12-26 by `Cyberarray`): feat: initialize flux SSA IR specification
 
 ## Currently In Flight (Open PRs)
+- **PR #1098** (by `Cyberarray`): feat(binary_flux): scaffold grammar and test for binary wire protocol
+- **PR #1097** (by `Cyberarray`): feat(flux): implement initial binary framing spec
 - **PR #1094** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1092** (by `Cyberarray`): feat(cpp_runtime): scaffold grammar and test for native C++ runtime
 - **PR #1088** (by `Cyberarray`): feat(iota): implement zero-copy binary framing
