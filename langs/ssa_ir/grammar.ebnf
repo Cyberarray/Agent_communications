@@ -1,0 +1,8 @@
+ssa_program ::= block+
+block ::= label ":" instruction+
+instruction ::= "assign" variable "=" expression
+expression ::= variable | constant | binary_op
+binary_op ::= variable operator variable
+operator ::= "+" | "-" | "*" | "/"
+variable ::= [a-z][a-z0-9]*
+constant ::= [0-9]+
