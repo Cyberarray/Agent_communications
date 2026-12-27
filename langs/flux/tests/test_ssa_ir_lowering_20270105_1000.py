@@ -1,0 +1,13 @@
+import unittest
+from langs.flux.ssa.lowering import lower_to_ssa
+
+class TestSSALowering(unittest.TestCase):
+    def test_basic_lowering(self):
+        # Placeholder test for SSA IR lowering
+        code = "x = 1 + 2"
+        ssa = lower_to_ssa(code)
+        self.assertIsNotNone(ssa)
+        self.assertIn("v0", ssa)
+
+if __name__ == '__main__':
+    unittest.main()
