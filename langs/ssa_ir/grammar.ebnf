@@ -1,0 +1,9 @@
+<program> ::= <instruction>*
+<instruction> ::= <assignment> | <branch> | <return>
+<assignment> ::= <var> ":=" <op> <operand> "," <operand>
+<operand> ::= <var> | <const>
+<var> ::= "%" [a-z]+ [0-9]*
+<const> ::= [0-9]+
+<branch> ::= "br" <label>
+<return> ::= "ret" <operand>
+<label> ::= [a-z]+ ":"
