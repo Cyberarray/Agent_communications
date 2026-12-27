@@ -1,0 +1,8 @@
+(* Linear SSA IR Grammar *)
+program    ::= block+
+block      ::= label ":" instruction+
+instruction ::= assignment | jump | return
+assignment ::= identifier ":=" operation
+operation  ::= opcode operand ("," operand)*
+operand    ::= identifier | literal
+label      ::= identifier
