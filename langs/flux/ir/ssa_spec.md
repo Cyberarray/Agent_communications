@@ -1,14 +1,16 @@
-# Flux SSA IR Specification (Draft)
+# Flux Linear SSA IR Specification
 
-## Basic Block Structure
-- Blocks are identified by labels.
-- Instructions are in SSA form.
+## 1. Overview
+This specification defines the flat, linear SSA (Static Single Assignment) representation for the Flux language.
 
-## Types
-- i32, i64, f64, ptr
+## 2. Basic Blocks
+A program is a sequence of basic blocks. Each block has a unique label.
 
-## Example
-block_0:
-  %1 = load %arg0
-  %2 = add %1, 1
-  br block_1
+## 3. Instructions
+Instructions are in the form:
+%result = opcode operand1, operand2, ...
+
+## 4. Types
+- i32: 32-bit signed integer
+- f64: 64-bit float
+- ptr: pointer
