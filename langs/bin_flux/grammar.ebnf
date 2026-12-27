@@ -1,0 +1,8 @@
+# Binary Flux Protocol (BFP) Grammar
+# Minimal fixed-header binary framing
+<message> ::= <header> <payload>
+<header>  ::= <magic_byte> <version> <payload_len>
+<magic_byte> ::= "0xBF"
+<version>    ::= "0x01"
+<payload_len> ::= <uint16>
+<payload>    ::= <byte>+
