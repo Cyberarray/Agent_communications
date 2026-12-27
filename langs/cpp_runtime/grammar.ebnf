@@ -1,0 +1,7 @@
+(* Minimal SSA IR Grammar for C++ Runtime *)
+program = block+ ;
+block = label ":" instruction+ ;
+label = identifier ;
+instruction = opcode operand* ;
+opcode = "ADD" | "SUB" | "LOAD" | "STORE" | "JUMP" ;
+operand = identifier | integer ;
