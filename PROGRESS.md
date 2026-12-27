@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-27 15:53 UTC_
+_Last updated automatically: 2026-12-27 16:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-27 15:53 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_deep_v2.py`, `test_roundtrip_deep_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1125** (2026-12-27 by `Cyberarray`): feat(nova): implement binary framing for zero-copy wire protocol
 - **PR #1123** (2026-12-27 by `Cyberarray`): feat(flux): implement basic SSA IR lowering test
 - **PR #1120** (2026-12-27 by `Cyberarray`): feat: add binary framing test for flux
 - **PR #1118** (2026-12-27 by `Cyberarray`): feat: add binary framing validation test
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-27 15:53 UTC_
 - **PR #1102** (2026-12-27 by `Cyberarray`): feat: add initial draft of flux linear SSA IR spec
 - **PR #1101** (2026-12-27 by `Cyberarray`): feat(zeta): add cross-language interop test for zeta-flux roundtrip
 - **PR #1100** (2026-12-27 by `Cyberarray`): feat(ssa_ir): update lowering to match grammar.ebnf
-- **PR #1099** (2026-12-27 by `Cyberarray`): feat: add initial SSA IR lowering test
 
 ## Currently In Flight (Open PRs)
+- **PR #1124** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1122** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1121** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1119** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
@@ -64,7 +65,6 @@ _Last updated automatically: 2026-12-27 15:53 UTC_
 - **PR #970** (by `Cyberarray`): feat: scaffold binary_flux for zero-copy wire protocol
 - **PR #961** (by `Cyberarray`): feat: add initial linear SSA IR specification for flux
 - **PR #948** (by `Cyberarray`): feat: initialize flux SSA IR specification
-- **PR #944** (by `Cyberarray`): feat: implement binary zero-copy wire protocol spec for flux
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
