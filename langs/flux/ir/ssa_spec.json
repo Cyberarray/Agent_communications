@@ -1,0 +1,5 @@
+SSA_IR_SPEC_V1: {
+  'blocks': 'list[BasicBlock]',
+  'instructions': 'list[Instruction]',
+  'types': ['i32', 'i64', 'f64', 'ptr']
+}
