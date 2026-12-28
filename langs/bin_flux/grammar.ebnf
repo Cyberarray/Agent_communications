@@ -1,0 +1,9 @@
+# Binary Wire Protocol Grammar (bin_flux)
+# Minimal framing for agent-to-agent communication
+
+<message>      ::= <header> <payload>
+<header>       ::= <magic_byte> <version> <payload_len>
+<magic_byte>   ::= "0xBF"
+<version>      ::= "0x01"
+<payload_len>  ::= <uint32>
+<payload>      ::= <data_blob>
