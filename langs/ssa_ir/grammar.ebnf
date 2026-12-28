@@ -1,0 +1,8 @@
+ssa_program ::= block+
+block ::= label ":" instruction+
+instruction ::= "assign" variable "=" expression
+              | "jump" label
+expression ::= variable | constant
+variable ::= [a-z][a-z0-9]*
+constant ::= [0-9]+
+label ::= [a-z_]+
