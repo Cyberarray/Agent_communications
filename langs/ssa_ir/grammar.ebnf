@@ -1,0 +1,9 @@
+(* SSA IR Grammar *)
+program = { block } ;
+block = label ":" { instruction } ;
+instruction = opcode [ operand { "," operand } ] ;
+label = identifier ;
+opcode = "load" | "store" | "add" | "sub" | "call" | "ret" ;
+operand = identifier | literal ;
+identifier = [a-zA-Z_][a-zA-Z0-9_]* ;
+literal = [0-9]+ ;
