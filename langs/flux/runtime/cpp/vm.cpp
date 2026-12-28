@@ -1,6 +1,11 @@
-// Minimal C++ VM Prototype
+#include "vm.hpp"
 #include <iostream>
-int main() {
-    std::cout << "Flux VM Initialized" << std::endl;
-    return 0;
+
+namespace flux {
+    void VM::execute(const std::vector<Instruction>& program) {
+        for (const auto& instr : program) {
+            // Minimal execution loop
+            std::cout << "Executing opcode: " << (int)instr.opcode << std::endl;
+        }
+    }
 }
