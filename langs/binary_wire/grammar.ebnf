@@ -1,0 +1,4 @@
+(* Binary Wire Protocol Grammar *)
+message ::= header payload
+header  ::= "0x" hex_digit{8}
+payload ::= byte*
