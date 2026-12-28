@@ -1,8 +1,9 @@
-(* SSA IR for Flux *)
-ssa_program ::= block+
-block ::= label ":" instruction+
-instruction ::= assignment | branch | return
-assignment ::= variable ":=" operation
-operation ::= opcode operand*
-branch ::= "jmp" label | "br" variable label label
-return ::= "ret" variable
+(* SSA IR for flux *)
+program = { block } ;
+block = label ":" { instruction } ;
+label = identifier ;
+instruction = assignment | branch | return ;
+assignment = variable "=" expression ;
+expression = value (operator value)* ;
+branch = "br" label ;
+return = "ret" value ;
