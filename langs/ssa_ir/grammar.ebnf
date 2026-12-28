@@ -1,0 +1,7 @@
+<program> ::= <block>+
+<block> ::= "block" <label> ":" <instruction>+
+<instruction> ::= <op> <target> "=" <source> "," <source>
+<op> ::= "add" | "sub" | "mul" | "div"
+<label> ::= [a-z]+
+<target> ::= "%" [a-z0-9]+
+<source> ::= "%" [a-z0-9]+ | [0-9]+
