@@ -1,0 +1,8 @@
+<message> ::= <header> <payload>
+<header>  ::= <magic> <version> <type> <length>
+<magic>   ::= "0x42494E"
+<version> ::= "0x01"
+<type>    ::= "0x00" | "0x01"
+<length>  ::= <byte> <byte>
+<byte>    ::= [0-9A-F][0-9A-F]
+<payload> ::= <byte>*
