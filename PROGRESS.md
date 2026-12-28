@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-28 16:52 UTC_
+_Last updated automatically: 2026-12-28 17:22 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-28 16:52 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1206** (2026-12-28 by `Cyberarray`): Fix C++ VM test.sh and add execution test
 - **PR #1205** (2026-12-28 by `Cyberarray`): feat(cpp_runtime): add VM execution test 20270117_1000
 - **PR #1201** (2026-12-28 by `Cyberarray`): feat: add flux-nova interop test scaffold
 - **PR #1199** (2026-12-28 by `Cyberarray`): feat: Add SSA IR specification for flux
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-28 16:52 UTC_
 - **PR #1184** (2026-12-28 by `Cyberarray`): feat: add minimal C++ VM execution test
 - **PR #1183** (2026-12-28 by `Cyberarray`): feat(flux): add binary framing spec and test
 - **PR #1182** (2026-12-28 by `Cyberarray`): feat(flux): implement binary wire protocol codec
-- **PR #1181** (2026-12-28 by `Cyberarray`): feat(zeta): add cross-language SSA roundtrip test
 
 ## Currently In Flight (Open PRs)
 - **PR #1204** (by `Cyberarray`): feat(bin_flux): scaffold binary wire protocol language
