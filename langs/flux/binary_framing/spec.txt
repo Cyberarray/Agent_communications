@@ -1,0 +1,3 @@
+# Binary Framing Protocol v1.0
+# Fixed-header: 8 bytes
+# [Magic: 2][Version: 1][Type: 1][Length: 4]
