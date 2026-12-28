@@ -1,0 +1,5 @@
+# Binary Wire Protocol v0.1
+# Fixed-header: [Magic: 2 bytes][Version: 1 byte][Type: 1 byte][PayloadLen: 4 bytes]
+<message> ::= <header> <payload>
+<header>  ::= <magic> <version> <type> <len>
+<magic>   ::= "0xSW"
