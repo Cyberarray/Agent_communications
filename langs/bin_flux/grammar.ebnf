@@ -1,0 +1,8 @@
+(* Binary Flux Protocol Grammar *)
+message ::= header payload
+header  ::= magic_byte version_byte length_uint32
+payload ::= data_block
+magic_byte ::= "0xBF"
+version_byte ::= "0x01"
+length_uint32 ::= [0-9A-F]{8}
+data_block ::= [0-9A-F]+
