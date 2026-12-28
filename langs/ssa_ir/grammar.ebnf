@@ -1,0 +1,9 @@
+(* SSA IR Grammar *)
+program ::= block+
+block   ::= label ":" instruction+
+instruction ::= "assign" variable "=" value
+              | "branch" label
+              | "return" value
+variable ::= [a-z][a-z0-9]*
+value    ::= [0-9]+ | variable
+label    ::= [A-Z][A-Z0-9]*
