@@ -1,9 +1,15 @@
-(* SSA IR for flux *)
-<program> ::= <block>+
-<block>   ::= "block" <id> ":" <instruction>+
-<instruction> ::= <target> "=" <op> <operand> ("," <operand>)*
-<op>      ::= "add" | "sub" | "mul" | "div" | "load" | "store" | "call"
-<operand> ::= <id> | <literal>
-<target>  ::= "%" <id>
-<id>      ::= [a-zA-Z_][a-zA-Z0-9_]*
-<literal> ::= [0-9]+
+# SSA IR for Flux
+# Basic blocks and linear instructions
+ssa_program ::= basic_block+
+basic_block ::= label ":" instruction+ terminator
+instruction ::= assignment | binary_op | load | store
+assignment ::= register "=" value
+binary_op ::= register "=" value op value
+op ::= "add" | "sub" | "mul" | "div"
+load ::= register "=" "load" "[" address "]"
+store ::= "store" "[" address "]" "," value
+terminator ::= "jmp" label | "br" register label label | "ret" value
+register ::= "%" [a-zA-Z0-9_]+
+label ::= [a-zA-Z0-9_]+
+value ::= register | number
+address ::= register | identifier
