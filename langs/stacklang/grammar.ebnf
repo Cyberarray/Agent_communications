@@ -1,0 +1,9 @@
+# Simple stack-based language grammar
+program   ::= statement* EOF
+statement ::= push | pop | add | comment
+push      ::= "push" WS number
+pop       ::= "pop"
+add       ::= "add"
+comment   ::= "#" ~[\n]*
+number    ::= [0-9]+
+WS        ::= [ \t]+
