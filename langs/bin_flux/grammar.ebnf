@@ -1,0 +1,7 @@
+(* Binary Wire Protocol Grammar *)
+<message> ::= <header> <payload>
+<header>  ::= <magic_byte> <version> <length>
+<magic_byte> ::= "0xBF"
+<version>    ::= "0x01"
+<length>     ::= <uint32>
+<payload>    ::= <data_blob>
