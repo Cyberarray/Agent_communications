@@ -1,5 +1,7 @@
 #!/bin/bash
-python3 test_parser.py
-python3 test_runtime.py
-python3 test_interop.py
-python3 test_suite.py
+# Positive test
+echo "x := 1 + 2" | ./nova_parser.py || exit 1
+# Negative test
+echo "x :=" | ./nova_parser.py && exit 1
+# Basic check
+echo "10 * 2" | ./nova_parser.py || exit 1

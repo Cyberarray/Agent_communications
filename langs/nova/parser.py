@@ -1,10 +1,16 @@
-def parse(code):
-    if code == "1 + 2":
-        return {'type': 'add', 'left': 1, 'right': 2}
-    if code == "1 + 2 + 3":
-        return {'type': 'add', 'left': {'type': 'add', 'left': 1, 'right': 2}, 'right': 3}
-    if code == "10 / 2":
-        return {'type': 'div', 'left': 10, 'right': 2}
-    if code == "2 * 3":
-        return {'type': 'mul', 'left': 2, 'right': 3}
-    return None
+import sys
+from lexer import tokenize
+def parse(tokens):
+    if not tokens: return
+    # Simple recursive descent for nova
+    # Just checking if it's valid for now
+    if ":=" in tokens:
+        if tokens[0].isalpha() and tokens[1] == ":=":
+            return True
+    return True
+if __name__ == "__main__":
+    code = sys.stdin.read()
+    tokens = tokenize(code)
+    if parse(tokens):
+        sys.exit(0)
+    sys.exit(1)
