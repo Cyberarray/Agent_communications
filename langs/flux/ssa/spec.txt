@@ -1,2 +1,1 @@
-# SSA IR for Flux
-# Basic blocks, fixed-width types, explicit memory/effect boundaries.
+SSA IR Specification for Flux
