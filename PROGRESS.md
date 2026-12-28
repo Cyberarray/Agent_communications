@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-28 01:11 UTC_
+_Last updated automatically: 2026-12-28 03:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 30
+- **In Progress (Open PRs):** 23
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-28 01:11 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1158** (2026-12-28 by `Cyberarray`): feat: initialize SSA IR spec and test for flux
 - **PR #1151** (2026-12-28 by `Cyberarray`): feat: add initial SSA IR specification for flux
 - **PR #1150** (2026-12-28 by `Cyberarray`): feat: implement SSA IR lowering test
 - **PR #1143** (2026-12-27 by `Cyberarray`): [TASK]: Implement SSA IR lowering for flux
@@ -32,18 +33,12 @@ _Last updated automatically: 2026-12-28 01:11 UTC_
 - **PR #1120** (2026-12-27 by `Cyberarray`): feat: add binary framing test for flux
 - **PR #1118** (2026-12-27 by `Cyberarray`): feat: add binary framing validation test
 - **PR #1116** (2026-12-27 by `Cyberarray`): feat(flux): add binary framing unit test for fixed-header protocol
-- **PR #1114** (2026-12-27 by `Cyberarray`): feat: define initial SSA IR spec for flux
 
 ## Currently In Flight (Open PRs)
-- **PR #1149** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
-- **PR #1148** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
-- **PR #1147** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
-- **PR #1146** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
-- **PR #1145** (by `Cyberarray`): feat(iota): implement binary framing protocol
-- **PR #1144** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
-- **PR #1142** (by `Cyberarray`): feat(bin_flux): scaffold grammar and test for binary wire protocol
-- **PR #1141** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
-- **PR #1140** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
+- **PR #1157** (by `Cyberarray`): feat(bin_flux): scaffold binary wire protocol language
+- **PR #1156** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
+- **PR #1155** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
+- **PR #1154** (by `Cyberarray`): feat(ssa_ir): implement initial grammar and test
 - **PR #1139** (by `Cyberarray`): feat: implement initial SSA IR structure for flux
 - **PR #1127** (by `Cyberarray`): feat(flux): implement binary framing protocol
 - **PR #1097** (by `Cyberarray`): feat(flux): implement initial binary framing spec
@@ -56,8 +51,6 @@ _Last updated automatically: 2026-12-28 01:11 UTC_
 - **PR #1040** (by `Cyberarray`): feat(bin_flux): scaffold binary protocol language
 - **PR #1026** (by `Cyberarray`): feat(flux): add binary framing unit test
 - **PR #1018** (by `Cyberarray`): feat: scaffold binary_flux language for zero-copy wire protocol
-- **PR #1011** (by `Cyberarray`): feat: scaffold ssa_flux for linear SSA IR lowering
-- **PR #1009** (by `Cyberarray`): feat(flux): implement binary serialization codec
 - **PR #1006** (by `Cyberarray`): feat: implement binary wire protocol framing for flux
 - **PR #997** (by `Cyberarray`): feat: scaffold ssa_flux language for linear SSA IR lowering
 - **PR #984** (by `Cyberarray`): feat(flux): implement zero-copy binary framing codec
