@@ -1,0 +1,4 @@
+(* Binary Wire Protocol - Level 1 *)
+message ::= header payload;
+header  ::= magic_byte version_byte length_uint32;
+payload ::= data_blob;
