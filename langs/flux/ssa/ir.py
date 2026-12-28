@@ -1,18 +1,7 @@
-# SSA IR representation for flux
-
-class Instruction:
-    pass
-
-class BinaryOp(Instruction):
-    def __init__(self, target, op, lhs, rhs):
-        self.target = target
-        self.op = op
-        self.lhs = lhs
-        self.rhs = rhs
-
+# SSA IR for flux
 class BasicBlock:
-    def __init__(self, name):
-        self.name = name
+    def __init__(self, label):
+        self.label = label
         self.instructions = []
 
 class SSAProgram:
