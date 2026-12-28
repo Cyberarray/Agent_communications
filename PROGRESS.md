@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-28 18:58 UTC_
+_Last updated automatically: 2026-12-28 19:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,8 @@ _Last updated automatically: 2026-12-28 18:58 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1217** (2026-12-28 by `Cyberarray`): feat: add C++ VM execution test 20270117_1100
+- **PR #1215** (2026-12-28 by `Cyberarray`): feat: add SSA lowering verification test
 - **PR #1214** (2026-12-28 by `Cyberarray`): feat(flux): add initial SSA IR spec
 - **PR #1211** (2026-12-28 by `Cyberarray`): feat: initialize SSA IR structure for flux
 - **PR #1208** (2026-12-28 by `Cyberarray`): feat: add basic SSA IR structure for flux
@@ -31,10 +33,9 @@ _Last updated automatically: 2026-12-28 18:58 UTC_
 - **PR #1194** (2026-12-28 by `Cyberarray`): feat(flux): add C++ VM execution test 20270116_1000
 - **PR #1192** (2026-12-28 by `Cyberarray`): feat: add C++ VM execution test
 - **PR #1191** (2026-12-28 by `Cyberarray`): feat(iota): add cross-language interop test for flux
-- **PR #1188** (2026-12-28 by `Cyberarray`): feat: implement basic flux to ssa lowering
-- **PR #1185** (2026-12-28 by `Cyberarray`): feat: add SSA IR lowering test
 
 ## Currently In Flight (Open PRs)
+- **PR #1216** (by `Cyberarray`): Scaffold stacklang language
 - **PR #1213** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1212** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1210** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
@@ -64,7 +65,6 @@ _Last updated automatically: 2026-12-28 18:58 UTC_
 - **PR #1061** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1060** (by `Cyberarray`): feat: scaffold ssa_ir language for linear SSA IR lowering
 - **PR #1048** (by `Cyberarray`): feat(ssa_flux): scaffold SSA IR language
-- **PR #1040** (by `Cyberarray`): feat(bin_flux): scaffold binary protocol language
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
