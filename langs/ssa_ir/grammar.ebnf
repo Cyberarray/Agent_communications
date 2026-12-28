@@ -1,0 +1,8 @@
+(* SSA IR Grammar *)
+program ::= block+
+block   ::= label ":" instruction+
+instruction ::= op " " operand ("," operand)*
+op      ::= "load" | "store" | "add" | "sub" | "ret"
+operand ::= identifier | constant
+identifier ::= [a-z][a-z0-9]*
+constant   ::= [0-9]+
