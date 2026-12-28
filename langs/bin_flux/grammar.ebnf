@@ -1,0 +1,7 @@
+<message> ::= <header> <payload>
+<header>  ::= <version> <type> <length>
+<version> ::= "0x01"
+<type>    ::= "0x00" | "0x01" | "0x02"
+<length>  ::= <byte> <byte>
+<payload> ::= <byte>*
+<byte>    ::= [0-9A-F]{2}
