@@ -1,0 +1,11 @@
+(* SSA IR for Nova *)
+ssa_program ::= block+
+block ::= label ":" instruction+
+instruction ::= assignment | jump | return
+assignment ::= var ":=" op operand operand
+jump ::= "jmp" label
+return ::= "ret" operand
+operand ::= var | constant
+var ::= [a-z][a-z0-9]*
+constant ::= [0-9]+
+label ::= [A-Z][A-Z0-9]*
