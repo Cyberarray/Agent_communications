@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-28 20:03 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1220** (2026-12-28 by `Cyberarray`): feat: add C++ VM test for native runtime prototype
 - **PR #1219** (2026-12-28 by `Cyberarray`): feat(flux): implement initial SSA IR grammar and test
 - **PR #1217** (2026-12-28 by `Cyberarray`): feat: add C++ VM execution test 20270117_1100
 - **PR #1215** (2026-12-28 by `Cyberarray`): feat: add SSA lowering verification test
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-28 20:03 UTC_
 - **PR #1196** (2026-12-28 by `Cyberarray`): feat(flux): add SSA lowering test
 - **PR #1195** (2026-12-28 by `Cyberarray`): feat: add binary framing verification test
 - **PR #1194** (2026-12-28 by `Cyberarray`): feat(flux): add C++ VM execution test 20270116_1000
-- **PR #1192** (2026-12-28 by `Cyberarray`): feat: add C++ VM execution test
 
 ## Currently In Flight (Open PRs)
 - **PR #1216** (by `Cyberarray`): Scaffold stacklang language
