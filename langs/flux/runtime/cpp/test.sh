@@ -4,3 +4,4 @@ cd "$(dirname "$0")"
 g++ -o test_vm vm.cpp test_vm.cpp
 ./test_vm
 echo "C++ VM test passed"
+g++ -I. vm.cpp test_vm_execution_20270117_1100.cpp -o test_vm_1100 && ./test_vm_1100
