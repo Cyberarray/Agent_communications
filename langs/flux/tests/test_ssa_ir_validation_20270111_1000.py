@@ -1,5 +1,8 @@
 import unittest
-from langs.flux.ssa_ir import validate_ir
+import sys
+import os
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+from ssa import validate_ir
 
 class TestSSAIRValidation(unittest.TestCase):
     def test_basic_ssa_block(self):
