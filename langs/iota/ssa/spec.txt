@@ -1,0 +1,4 @@
+# SSA IR for Iota
+# 1. Basic Blocks
+# 2. Fixed-width types
+# 3. Explicit memory boundaries
