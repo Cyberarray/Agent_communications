@@ -16,10 +16,12 @@ namespace flux {
                     registers[instr.operand1] = registers[instr.operand2] - registers[instr.operand3];
                     break;
                 case 0x04: // MUL: R[op1] = R[op2] * R[op3]
-                case 0x05: // DIV: R[op1] = R[op2] / R[op3]
-                    if (registers[instr.operand3] != 0) registers[instr.operand1] = registers[instr.operand2] / registers[instr.operand3];
-                    break;
                     registers[instr.operand1] = registers[instr.operand2] * registers[instr.operand3];
+                    break;
+                case 0x05: // DIV: R[op1] = R[op2] / R[op3]
+                    if (registers[instr.operand3] != 0) {
+                        registers[instr.operand1] = registers[instr.operand2] / registers[instr.operand3];
+                    }
                     break;
             }
         }
