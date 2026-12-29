@@ -1,3 +1,5 @@
-# Binary / Zero-Copy Wire Protocol (v0.1)
-# Header: [Magic: 2 bytes][Version: 1 byte][PayloadLength: 4 bytes][Checksum: 2 bytes]
-# Payload: [Type: 1 byte][Data: N bytes]
+# Flux Binary Wire Protocol (v0.1)
+# Header: [Magic: 2 bytes][Version: 1 byte][Type: 1 byte][PayloadLength: 4 bytes]
+# Magic: 0x46 0x58 (FX)
+# Version: 0x01
+# Type: 0x01 (Message), 0x02 (Data), 0x03 (Control)
