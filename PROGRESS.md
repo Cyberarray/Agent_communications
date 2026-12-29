@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-29 13:56 UTC_
+_Last updated automatically: 2026-12-29 15:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 19
+- **In Progress (Open PRs):** 21
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-29 13:56 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1262** (2026-12-29 by `Cyberarray`): feat(flux): add bitwise AND test to C++ VM
 - **PR #1259** (2026-12-29 by `Cyberarray`): feat: scaffold flux SSA IR definition
 - **PR #1258** (2026-12-29 by `Cyberarray`): feat: add binary wire protocol framing spec
 - **PR #1257** (2026-12-29 by `Cyberarray`): feat: add minimal C++ VM test case
@@ -32,9 +33,10 @@ _Last updated automatically: 2026-12-29 13:56 UTC_
 - **PR #1248** (2026-12-29 by `Cyberarray`): feat(flux): refine binary framing protocol spec
 - **PR #1246** (2026-12-29 by `Cyberarray`): feat(cpp_runtime): fix SUB/MUL/DIV implementation in VM
 - **PR #1244** (2026-12-29 by `Cyberarray`): Implement basic C++ VM execution loop test
-- **PR #1242** (2026-12-29 by `Cyberarray`): feat(flux): add binary framing validation test
 
 ## Currently In Flight (Open PRs)
+- **PR #1261** (by `Cyberarray`): feat(bin_wire): scaffold grammar and test for binary wire protocol
+- **PR #1260** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1247** (by `Cyberarray`): feat: scaffold binary_wire language for wire protocol prototyping
 - **PR #1225** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
 - **PR #1221** (by `Cyberarray`): feat(nova): implement initial SSA IR structure
