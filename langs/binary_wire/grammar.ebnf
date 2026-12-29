@@ -1,0 +1,8 @@
+<message> ::= <header> <payload>
+<header>  ::= <magic> <version> <type> <length>
+<magic>   ::= "0x42"
+<version> ::= "0x01"
+<type>    ::= "0x00" | "0x01" | "0x02"
+<length>  ::= [0-9]+
+<payload> ::= <data>
+<data>    ::= [a-zA-Z0-9]+
