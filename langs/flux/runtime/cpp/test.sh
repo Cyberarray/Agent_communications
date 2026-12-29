@@ -10,3 +10,4 @@ g++ -I. vm.cpp test_vm_div_20270120_1000.cpp -o test_vm_div
 ./test_vm_div
 g++ -o test_vm_binary_20270121_1000 test_vm_binary_20270121_1000.cpp && ./test_vm_binary_20270121_1000
 g++ -I. vm.cpp test_vm_new_op_20270125_1000.cpp -o test_vm_new_op && ./test_vm_new_op
+g++ -I. test_vm_bitwise_20270126_1000.cpp vm.cpp -o test_vm_bitwise_20270126_1000 && ./test_vm_bitwise_20270126_1000
