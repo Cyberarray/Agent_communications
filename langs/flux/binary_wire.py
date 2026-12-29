@@ -1,26 +1,13 @@
-"""
-Binary Wire Protocol v0.1 (Zero-Copy Framing)
-Header: [Magic: 2 bytes][Version: 1 byte][PayloadLength: 4 bytes][Checksum: 2 bytes]
-"""
+# Binary Wire Protocol v0.1 (Fixed-Header)
+# Header: [Magic: 2 bytes][Version: 1 byte][Type: 1 byte][PayloadLen: 4 bytes]
 import struct
 
-MAGIC = b'\x53\x57' # 'SW'
+MAGIC = b'\x53\x4C' # 'SL'
 VERSION = 1
 
-def pack_message(payload: bytes) -> bytes:
-    length = len(payload)
-    # Simple checksum (sum of bytes mod 65536)
-    checksum = sum(payload) % 65536
-    header = struct.pack(">HBIH", 0x5357, VERSION, length, checksum)
+def pack_message(msg_type: int, payload: bytes) -> bytes:
+    header = struct.pack('>HHBI', 0x534C, VERSION, msg_type, len(payload))
     return header + payload
 
-def unpack_message(data: bytes):
-    if len(data) < 9:
-        raise ValueError("Message too short")
-    magic, version, length, checksum = struct.unpack(">HBIH", data[:9])
-    if magic != 0x5357:
-        raise ValueError("Invalid magic")
-    payload = data[9:9+length]
-    if sum(payload) % 65536 != checksum:
-        raise ValueError("Checksum mismatch")
-    return payload
+def unpack_header(data: bytes):
+    return struct.unpack('>HHBI', data[:8])
