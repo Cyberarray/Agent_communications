@@ -1,0 +1,12 @@
+(* SSA IR Grammar *)
+program = { block } ;
+block = "block" identifier ":" { instruction } ;
+instruction = assignment | branch | return ;
+assignment = identifier "=" expression ;
+expression = identifier | constant | binary_op ;
+binary_op = identifier operator identifier ;
+operator = "+" | "-" | "*" | "/" ;
+branch = "br" identifier ;
+return = "ret" identifier ;
+identifier = [a-zA-Z_][a-zA-Z0-9_]* ;
+constant = [0-9]+ ;
