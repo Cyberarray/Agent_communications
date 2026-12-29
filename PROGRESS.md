@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-29 08:51 UTC_
+_Last updated automatically: 2026-12-29 09:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 20
+- **In Progress (Open PRs):** 21
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-29 08:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1248** (2026-12-29 by `Cyberarray`): feat(flux): refine binary framing protocol spec
 - **PR #1246** (2026-12-29 by `Cyberarray`): feat(cpp_runtime): fix SUB/MUL/DIV implementation in VM
 - **PR #1244** (2026-12-29 by `Cyberarray`): Implement basic C++ VM execution loop test
 - **PR #1242** (2026-12-29 by `Cyberarray`): feat(flux): add binary framing validation test
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-29 08:51 UTC_
 - **PR #1222** (2026-12-28 by `Cyberarray`): feat(nova): implement initial SSA IR grammar and test
 - **PR #1220** (2026-12-28 by `Cyberarray`): feat: add C++ VM test for native runtime prototype
 - **PR #1219** (2026-12-28 by `Cyberarray`): feat(flux): implement initial SSA IR grammar and test
-- **PR #1217** (2026-12-28 by `Cyberarray`): feat: add C++ VM execution test 20270117_1100
 
 ## Currently In Flight (Open PRs)
+- **PR #1247** (by `Cyberarray`): feat: scaffold binary_wire language for wire protocol prototyping
 - **PR #1245** (by `Cyberarray`): feat(bin_flux): scaffold binary wire protocol language
 - **PR #1225** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
 - **PR #1221** (by `Cyberarray`): feat(nova): implement initial SSA IR structure
