@@ -1,7 +1,7 @@
 ssa_program ::= block+
-block       ::= "B" integer ":" instruction+
-instruction ::= identifier "=" opcode operand ("," operand)*
-opcode      ::= "add" | "sub" | "mul" | "div" | "load" | "store" | "call"
-operand     ::= identifier | constant
-identifier  ::= [a-zA-Z_][a-zA-Z0-9_]*
-constant    ::= [0-9]+
+block ::= label ":" instruction+
+instruction ::= dest "=" op src1 ("," src2)?
+dest ::= identifier
+op ::= "add" | "sub" | "mul" | "div" | "load" | "store"
+src1 ::= identifier | constant
+src2 ::= identifier | constant
