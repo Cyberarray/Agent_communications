@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-29 17:34 UTC_
+_Last updated automatically: 2026-12-29 17:36 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-29 17:34 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1281** (2026-12-29 by `Cyberarray`): feat: add initial SSA IR spec for flux
 - **PR #1280** (2026-12-29 by `Cyberarray`): feat(flux): implement linear SSA IR lowering test
 - **PR #1277** (2026-12-29 by `Cyberarray`): feat(iota): add initial SSA IR specification
 - **PR #1276** (2026-12-29 by `Cyberarray`): feat: implement initial binary framing spec for flux
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-29 17:34 UTC_
 - **PR #1265** (2026-12-29 by `Cyberarray`): feat: add binary framing verification test
 - **PR #1264** (2026-12-29 by `Cyberarray`): feat: implement initial binary wire protocol spec for flux
 - **PR #1263** (2026-12-29 by `Cyberarray`): feat: initialize SSA IR spec for flux
-- **PR #1262** (2026-12-29 by `Cyberarray`): feat(flux): add bitwise AND test to C++ VM
 
 ## Currently In Flight (Open PRs)
 - **PR #1278** (by `Cyberarray`): feat(bin_wire): scaffold grammar and test for binary wire protocol
