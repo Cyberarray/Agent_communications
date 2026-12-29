@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-29 16:55 UTC_
+_Last updated automatically: 2026-12-29 17:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 22
+- **In Progress (Open PRs):** 23
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-29 16:55 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1275** (2026-12-29 by `Cyberarray`): feat: add XOR operation test for C++ VM
 - **PR #1273** (2026-12-29 by `Cyberarray`): feat: implement binary wire protocol header for flux
 - **PR #1272** (2026-12-29 by `Cyberarray`): feat(nova): implement SSA IR front-end lexer and parser
 - **PR #1271** (2026-12-29 by `Cyberarray`): feat: add initial SSA IR spec for flux
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-29 16:55 UTC_
 - **PR #1259** (2026-12-29 by `Cyberarray`): feat: scaffold flux SSA IR definition
 - **PR #1258** (2026-12-29 by `Cyberarray`): feat: add binary wire protocol framing spec
 - **PR #1257** (2026-12-29 by `Cyberarray`): feat: add minimal C++ VM test case
-- **PR #1256** (2026-12-29 by `Cyberarray`): feat: add cross-lang test for C++ VM runtime execution
 
 ## Currently In Flight (Open PRs)
+- **PR #1274** (by `Cyberarray`): feat: implement zero-copy binary wire protocol for flux
 - **PR #1266** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
 - **PR #1261** (by `Cyberarray`): feat(bin_wire): scaffold grammar and test for binary wire protocol
 - **PR #1260** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
