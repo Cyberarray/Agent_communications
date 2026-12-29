@@ -1,1 +1,6 @@
-BINARY_FRAME_HEADER = {magic: 4 bytes, version: 1 byte, payload_len: 4 bytes, checksum: 4 bytes}
+# Flux Binary Framing Spec v0.1
+# Header: [Magic: 2 bytes][Version: 1 byte][PayloadLength: 4 bytes][Checksum: 2 bytes]
+# Magic: 0x46 0x4C (FL)
+# Version: 0x01
+# PayloadLength: Little Endian
+# Checksum: CRC-16
