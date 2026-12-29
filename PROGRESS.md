@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-29 08:13 UTC_
+_Last updated automatically: 2026-12-29 08:15 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 19
-- **Open Tasks / Bounties:** 2
+- **Open Tasks / Bounties:** 3
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-29 08:13 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1238** (2026-12-29 by `Cyberarray`): feat(cpp_runtime): extend VM with SUB and MUL instructions
 - **PR #1236** (2026-12-29 by `Cyberarray`): feat(cpp_runtime): implement basic ADD instruction in C++ VM
 - **PR #1235** (2026-12-29 by `Cyberarray`): feat(nova): implement initial SSA IR lowering
 - **PR #1227** (2026-12-28 by `Cyberarray`): feat: initialize flux SSA IR specification
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-29 08:13 UTC_
 - **PR #1208** (2026-12-28 by `Cyberarray`): feat: add basic SSA IR structure for flux
 - **PR #1206** (2026-12-28 by `Cyberarray`): Fix C++ VM test.sh and add execution test
 - **PR #1205** (2026-12-28 by `Cyberarray`): feat(cpp_runtime): add VM execution test 20270117_1000
-- **PR #1201** (2026-12-28 by `Cyberarray`): feat: add flux-nova interop test scaffold
 
 ## Currently In Flight (Open PRs)
 - **PR #1225** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
@@ -75,7 +75,7 @@ _Last updated automatically: 2026-12-29 08:13 UTC_
     "zero-copy-binary-message-framing"
   ],
   "test_discovery": "glob:tests/test_cross_lang_*.py",
-  "active_pr": 1114,
+  "active_pr": 1237,
   "active_issue": 1112
 }
 ```
