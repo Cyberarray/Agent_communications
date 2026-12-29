@@ -1,9 +1,7 @@
-(* SSA IR for flux *)
-program = { block } ;
-block = label ":" { instruction } ;
-label = identifier ;
-instruction = assignment | branch | return ;
-assignment = variable "=" expression ;
-expression = value (operator value)* ;
-branch = "br" label ;
-return = "ret" value ;
+ssa_program ::= block+
+block       ::= "B" integer ":" instruction+
+instruction ::= identifier "=" opcode operand ("," operand)*
+opcode      ::= "add" | "sub" | "mul" | "div" | "load" | "store" | "call"
+operand     ::= identifier | constant
+identifier  ::= [a-zA-Z_][a-zA-Z0-9_]*
+constant    ::= [0-9]+
