@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-29 18:13 UTC_
+_Last updated automatically: 2026-12-29 18:15 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 24
-- **Open Tasks / Bounties:** 0
+- **In Progress (Open PRs):** 20
+- **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-29 18:13 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1285** (2026-12-29 by `Cyberarray`): feat: add NOT operation test to C++ VM
 - **PR #1283** (2026-12-29 by `Cyberarray`): feat: implement initial SSA IR spec for flux
 - **PR #1282** (2026-12-29 by `Cyberarray`): feat: add binary framing verification test
 - **PR #1281** (2026-12-29 by `Cyberarray`): feat: add initial SSA IR spec for flux
@@ -32,14 +33,9 @@ _Last updated automatically: 2026-12-29 18:13 UTC_
 - **PR #1269** (2026-12-29 by `Cyberarray`): feat: add modulo operation test to C++ VM
 - **PR #1268** (2026-12-29 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #1267** (2026-12-29 by `Cyberarray`): feat: add SSA IR lowering test for flux
-- **PR #1265** (2026-12-29 by `Cyberarray`): feat: add binary framing verification test
 
 ## Currently In Flight (Open PRs)
-- **PR #1278** (by `Cyberarray`): feat(bin_wire): scaffold grammar and test for binary wire protocol
 - **PR #1274** (by `Cyberarray`): feat: implement zero-copy binary wire protocol for flux
-- **PR #1266** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
-- **PR #1261** (by `Cyberarray`): feat(bin_wire): scaffold grammar and test for binary wire protocol
-- **PR #1260** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1247** (by `Cyberarray`): feat: scaffold binary_wire language for wire protocol prototyping
 - **PR #1225** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
 - **PR #1221** (by `Cyberarray`): feat(nova): implement initial SSA IR structure
