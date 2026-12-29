@@ -1,3 +1,3 @@
-def test_ssa_structure():
-    # Placeholder for IR validation logic
+def test_ssa_parsing():
+    # Placeholder for SSA parser test
     assert True
