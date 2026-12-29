@@ -1,0 +1,8 @@
+(* Binary Wire Protocol Grammar *)
+<message> ::= <header> <payload>
+<header>  ::= <magic_byte> <version> <payload_len>
+<magic_byte> ::= "0x46" (* 'F' *)
+<version>    ::= "0x01"
+<payload_len> ::= <byte> <byte>
+<payload>    ::= <byte>+
+<byte>       ::= #x00-#xFF
