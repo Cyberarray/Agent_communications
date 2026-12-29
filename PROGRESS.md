@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-29 13:31 UTC_
+_Last updated automatically: 2026-12-29 13:52 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,8 @@ _Last updated automatically: 2026-12-29 13:31 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1257** (2026-12-29 by `Cyberarray`): feat: add minimal C++ VM test case
+- **PR #1256** (2026-12-29 by `Cyberarray`): feat: add cross-lang test for C++ VM runtime execution
 - **PR #1255** (2026-12-29 by `Cyberarray`): feat: implement initial binary wire protocol spec
 - **PR #1254** (2026-12-29 by `Cyberarray`): feat(flux): implement binary framing header
 - **PR #1253** (2026-12-29 by `Cyberarray`): [feat]: Define binary wire protocol spec
@@ -31,8 +33,6 @@ _Last updated automatically: 2026-12-29 13:31 UTC_
 - **PR #1242** (2026-12-29 by `Cyberarray`): feat(flux): add binary framing validation test
 - **PR #1241** (2026-12-29 by `Cyberarray`): feat(flux): add test for SSA IR lowering validation
 - **PR #1240** (2026-12-29 by `Cyberarray`): feat(cpp_runtime): add binary framing structure test
-- **PR #1239** (2026-12-29 by `Cyberarray`): feat(cpp_runtime): add DIV instruction to VM
-- **PR #1238** (2026-12-29 by `Cyberarray`): feat(cpp_runtime): extend VM with SUB and MUL instructions
 
 ## Currently In Flight (Open PRs)
 - **PR #1247** (by `Cyberarray`): feat: scaffold binary_wire language for wire protocol prototyping
