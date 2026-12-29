@@ -4,13 +4,17 @@
   "track": "optimized-comm-ir-cpp-runtime",
   "v0_1_flux_syntax": "frozen",
   "language_cap": 6,
-  "active_dialects": ["flux", "lisp_minimal", "nova"],
+  "active_dialects": [
+    "flux",
+    "lisp_minimal",
+    "nova"
+  ],
   "primary_objectives": [
     "linear-ssa-ir-lowering",
     "native-cpp-runtime-vm",
     "zero-copy-binary-message-framing"
   ],
   "test_discovery": "glob:tests/test_cross_lang_*.py",
-  "active_pr": 1114,
+  "active_pr": 1237,
   "active_issue": 1112
 }
