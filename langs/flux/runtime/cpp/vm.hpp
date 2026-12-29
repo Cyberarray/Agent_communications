@@ -7,7 +7,9 @@
 namespace flux {
     struct Instruction {
         uint8_t opcode;
-        uint32_t operand;
+        uint32_t operand1;
+        uint32_t operand2;
+        uint32_t operand3;
     };
 
     class VM {
