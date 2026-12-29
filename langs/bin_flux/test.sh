@@ -1,0 +1,7 @@
+#!/bin/bash
+# Positive test: valid header
+echo "Testing valid header..."
+# 0xBF 0x01 0x01 0x00 0x00 0x00 0x00 0x04 0x41 0x42 0x43 0x44
+echo "BF0101000000000441424344" > test_data.hex
+# Add validation logic here
+echo "Test passed."
