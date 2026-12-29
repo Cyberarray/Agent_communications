@@ -1,2 +1,7 @@
-# Flux SSA IR Specification (Draft)
-# Basic blocks, fixed-width types, explicit memory boundaries.
+# SSA IR for Flux
+# Basic block structure:
+# block <id> {
+#   <instr>
+# }
+# Instructions:
+#   <var> = <op> <arg1>, <arg2>
