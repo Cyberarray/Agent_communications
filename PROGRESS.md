@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-29 18:42 UTC_
+_Last updated automatically: 2026-12-29 19:52 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 20
+- **In Progress (Open PRs):** 22
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-29 18:42 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1293** (2026-12-29 by `Cyberarray`): feat: add AND opcode test for C++ runtime
 - **PR #1290** (2026-12-29 by `Cyberarray`): feat: add bitwise OR test to C++ VM
 - **PR #1289** (2026-12-29 by `Cyberarray`): test(flux): add binary framing header length test
 - **PR #1288** (2026-12-29 by `Cyberarray`): feat: add binary framing verification test
@@ -32,9 +33,10 @@ _Last updated automatically: 2026-12-29 18:42 UTC_
 - **PR #1276** (2026-12-29 by `Cyberarray`): feat: implement initial binary framing spec for flux
 - **PR #1275** (2026-12-29 by `Cyberarray`): feat: add XOR operation test for C++ VM
 - **PR #1273** (2026-12-29 by `Cyberarray`): feat: implement binary wire protocol header for flux
-- **PR #1272** (2026-12-29 by `Cyberarray`): feat(nova): implement SSA IR front-end lexer and parser
 
 ## Currently In Flight (Open PRs)
+- **PR #1292** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
+- **PR #1291** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1274** (by `Cyberarray`): feat: implement zero-copy binary wire protocol for flux
 - **PR #1247** (by `Cyberarray`): feat: scaffold binary_wire language for wire protocol prototyping
 - **PR #1225** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
