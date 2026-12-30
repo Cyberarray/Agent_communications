@@ -1,0 +1,7 @@
+ssa_program ::= block+
+block ::= "block" identifier ":" instruction+
+instruction ::= opcode operand*
+opcode ::= "load" | "store" | "add" | "sub" | "ret"
+operand ::= identifier | literal
+identifier ::= [a-z][a-z0-9]*
+literal ::= [0-9]+
