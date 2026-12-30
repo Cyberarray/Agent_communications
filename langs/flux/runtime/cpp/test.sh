@@ -15,3 +15,4 @@ g++ -I. test_vm_mod_20270127_1100.cpp vm.cpp -o test_vm_mod && ./test_vm_mod
 g++ -I. test_vm_not_20270129_1000.cpp vm.cpp -o test_vm_not_20270129_1000 && ./test_vm_not_20270129_1000
 g++ -o test_vm_or_20270130_1000 test_vm_or_20270130_1000.cpp vm.cpp && ./test_vm_or_20270130_1000
 g++ -o test_vm_and_20270131_1000 test_vm_and_20270131_1000.cpp vm.cpp && ./test_vm_and_20270131_1000
+g++ -o test_vm_bitwise_and_20270201_1000 test_vm_bitwise_and_20270201_1000.cpp vm.cpp && ./test_vm_bitwise_and_20270201_1000
