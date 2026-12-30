@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-30 11:35 UTC_
+_Last updated automatically: 2026-12-30 11:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 14
+- **In Progress (Open PRs):** 15
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-30 11:35 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1315** (2026-12-30 by `Cyberarray`): feat(flux): add atomic test for binary framing header
 - **PR #1313** (2026-12-30 by `Cyberarray`): feat: add initial binary framing spec to flux
 - **PR #1312** (2026-12-30 by `Cyberarray`): feat: define initial binary framing spec for flux
 - **PR #1311** (2026-12-30 by `Cyberarray`): feat: define initial binary framing spec for flux
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-30 11:35 UTC_
 - **PR #1301** (2026-12-30 by `Cyberarray`): feat: add LOAD and OR opcodes to C++ VM
 - **PR #1300** (2026-12-30 by `Cyberarray`): feat: define binary framing spec for flux
 - **PR #1299** (2026-12-30 by `Cyberarray`): feat: add NAND test case for C++ VM
-- **PR #1298** (2026-12-30 by `Cyberarray`): [PROPOSAL]: Define zero-copy binary framing spec
 
 ## Currently In Flight (Open PRs)
+- **PR #1314** (by `Cyberarray`): feat(cpp_vm): scaffold grammar and test for native C++ runtime prototype
 - **PR #1310** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1274** (by `Cyberarray`): feat: implement zero-copy binary wire protocol for flux
 - **PR #1247** (by `Cyberarray`): feat: scaffold binary_wire language for wire protocol prototyping
