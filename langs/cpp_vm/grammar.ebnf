@@ -1,0 +1,6 @@
+(* Minimal grammar for C++ VM instructions *)
+instruction ::= opcode operand*
+opcode ::= "LOAD" | "STORE" | "ADD" | "SUB" | "JMP"
+operand ::= identifier | integer
+identifier ::= [a-z]+
+integer ::= [0-9]+
