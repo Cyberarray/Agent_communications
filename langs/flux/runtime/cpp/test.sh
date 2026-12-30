@@ -20,3 +20,4 @@ g++ -o test_vm_nand_20270202_1000 test_vm_nand_20270202_1000.cpp vm.cpp && ./tes
 g++ -I. test_vm_nor_20270207_1000.cpp vm.cpp -o test_vm_nor_20270207_1000 && ./test_vm_nor_20270207_1000
 g++ -I. test_vm_xnor_20270208_1000.cpp vm.cpp -o test_vm_xnor_20270208_1000 && ./test_vm_xnor_20270208_1000
 g++ -o test_vm_xnor_20270209_1000 test_vm_xnor_20270209_1000.cpp vm.cpp && ./test_vm_xnor_20270209_1000
+g++ -std=c++17 vm.cpp test_vm_nand_20270210_1000.cpp -o test_vm_nand && ./test_vm_nand
