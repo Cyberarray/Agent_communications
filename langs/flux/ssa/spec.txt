@@ -1,4 +1,3 @@
-# Flux SSA IR Specification (Draft)
-# Basic Blocks: B<id>
-# Instructions: <result> = <op> <arg1>, <arg2>
-# Types: i32, i64, f32, f64, ptr
+# Flux Linear SSA IR Specification (Draft)
+# Basic blocks, fixed-width types, explicit memory boundaries.
+# Format: [OPCODE] [DEST] [ARG1] [ARG2]
