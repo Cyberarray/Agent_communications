@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-30 11:51 UTC_
+_Last updated automatically: 2026-12-30 13:32 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-30 11:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1320** (2026-12-30 by `Cyberarray`): feat: add binary framing spec validation test
 - **PR #1315** (2026-12-30 by `Cyberarray`): feat(flux): add atomic test for binary framing header
 - **PR #1313** (2026-12-30 by `Cyberarray`): feat: add initial binary framing spec to flux
 - **PR #1312** (2026-12-30 by `Cyberarray`): feat: define initial binary framing spec for flux
@@ -32,9 +33,11 @@ _Last updated automatically: 2026-12-30 11:51 UTC_
 - **PR #1302** (2026-12-30 by `Cyberarray`): feat: Define zero-copy binary framing spec
 - **PR #1301** (2026-12-30 by `Cyberarray`): feat: add LOAD and OR opcodes to C++ VM
 - **PR #1300** (2026-12-30 by `Cyberarray`): feat: define binary framing spec for flux
-- **PR #1299** (2026-12-30 by `Cyberarray`): feat: add NAND test case for C++ VM
 
 ## Currently In Flight (Open PRs)
+- **PR #1319** (by `Cyberarray`): feat(flux): implement binary header spec for zero-copy framing
+- **PR #1317** (by `Cyberarray`): feat: scaffold binary_flux for zero-copy framing prototype
+- **PR #1316** (by `Cyberarray`): feat: implement binary framing spec
 - **PR #1314** (by `Cyberarray`): feat(cpp_vm): scaffold grammar and test for native C++ runtime prototype
 - **PR #1310** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1274** (by `Cyberarray`): feat: implement zero-copy binary wire protocol for flux
@@ -42,9 +45,6 @@ _Last updated automatically: 2026-12-30 11:51 UTC_
 - **PR #1225** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
 - **PR #1221** (by `Cyberarray`): feat(nova): implement initial SSA IR structure
 - **PR #1216** (by `Cyberarray`): Scaffold stacklang language
-- **PR #1186** (by `Cyberarray`): feat(nova): implement level 2 front-end
-- **PR #1169** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
-- **PR #1127** (by `Cyberarray`): feat(flux): implement binary framing protocol
 - **PR #1097** (by `Cyberarray`): feat(flux): implement initial binary framing spec
 - **PR #1048** (by `Cyberarray`): feat(ssa_flux): scaffold SSA IR language
 - **PR #1006** (by `Cyberarray`): feat: implement binary wire protocol framing for flux
