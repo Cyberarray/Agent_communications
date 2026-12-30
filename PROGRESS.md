@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-30 10:51 UTC_
+_Last updated automatically: 2026-12-30 11:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 13
+- **In Progress (Open PRs):** 14
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
@@ -18,6 +18,8 @@ _Last updated automatically: 2026-12-30 10:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1311** (2026-12-30 by `Cyberarray`): feat: define initial binary framing spec for flux
+- **PR #1309** (2026-12-30 by `Cyberarray`): feat: add binary framing test for zero-copy protocol
 - **PR #1308** (2026-12-30 by `Cyberarray`): feat: add binary framing spec to flux
 - **PR #1307** (2026-12-30 by `Cyberarray`): feat: implement binary framing spec for flux
 - **PR #1306** (2026-12-30 by `Cyberarray`): feat: add initial binary framing spec
@@ -31,10 +33,9 @@ _Last updated automatically: 2026-12-30 10:51 UTC_
 - **PR #1298** (2026-12-30 by `Cyberarray`): [PROPOSAL]: Define zero-copy binary framing spec
 - **PR #1297** (2026-12-30 by `Cyberarray`): feat: add BITWISE AND (0x06) opcode to C++ VM
 - **PR #1296** (2026-12-30 by `Cyberarray`): feat: add bitwise AND test for C++ VM
-- **PR #1294** (2026-12-29 by `Cyberarray`): feat: scaffold SSA IR spec for flux
-- **PR #1293** (2026-12-29 by `Cyberarray`): feat: add AND opcode test for C++ runtime
 
 ## Currently In Flight (Open PRs)
+- **PR #1310** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1274** (by `Cyberarray`): feat: implement zero-copy binary wire protocol for flux
 - **PR #1247** (by `Cyberarray`): feat: scaffold binary_wire language for wire protocol prototyping
 - **PR #1225** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
