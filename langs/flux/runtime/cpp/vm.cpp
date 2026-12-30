@@ -26,6 +26,12 @@ namespace flux {
                 case 0x06: // AND: R[op1] = R[op2] & R[op3]
                     registers[instr.operand1] = registers[instr.operand2] & registers[instr.operand3];
                     break;
+                case 0x07: // OR: R[op1] = R[op2] | R[op3]
+                    registers[instr.operand1] = registers[instr.operand2] | registers[instr.operand3];
+                    break;
+                case 0x08: // LOAD: R[op1] = op2 (immediate)
+                    registers[instr.operand1] = static_cast<int32_t>(instr.operand2);
+                    break;
             }
         }
     }
