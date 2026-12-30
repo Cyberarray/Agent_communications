@@ -1,5 +1,11 @@
-# Flux Linear SSA IR Specification (Draft)
+# Flux Linear SSA IR Specification
 
-- Basic Block: A sequence of instructions ending in a terminator.
-- Instruction: {op: string, args: list, dest: string}
-- Terminator: {op: 'jmp' | 'br' | 'ret', target: string | null}
+## Basic Block Structure
+- Label: Unique identifier
+- Instructions: List of SSA instructions
+- Terminator: Branch or Return
+
+## Instruction Format
+- Opcode: [LOAD, STORE, ADD, SUB, CALL, BRANCH, RETURN]
+- Operands: [Reg, Const, Label]
+- Destination: Reg
