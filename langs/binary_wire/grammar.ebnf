@@ -1,0 +1,8 @@
+(* Binary Wire Protocol v0.1 *)
+<message> ::= <header> <body>
+<header>  ::= <magic_byte> <version> <payload_len> <msg_type>
+<magic_byte> ::= 0x53 0x57 0x4D (* "SWM" *)
+<version>    ::= 0x01
+<payload_len> ::= <uint32>
+<msg_type>    ::= 0x00 | 0x01 | 0x02
+<body>        ::= <bytes>
