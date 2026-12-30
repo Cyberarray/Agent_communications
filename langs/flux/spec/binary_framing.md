@@ -1,10 +1,10 @@
-# Flux Binary Wire Protocol (v0.1)
+# Flux Binary Framing Spec (v0.1)
 
-## Header (8 bytes)
-- Magic: 2 bytes (0x46 0x4C)
-- Version: 1 byte
-- Message Type: 1 byte
-- Payload Length: 4 bytes (Little Endian)
-
-## Payload
-- Binary serialized data according to message type.
+| Field | Size (bytes) | Description |
+|-------|--------------|-------------|
+| Magic | 4            | 0x46 0x4C 0x55 0x58 ('FLUX') |
+| Ver   | 1            | Protocol Version |
+| Type  | 1            | Message Type (0x01: CMD, 0x02: DATA) |
+| Len   | 4            | Payload Length (Little Endian) |
+| CRC32 | 4            | Header Checksum |
+| Payload| N           | Data |
