@@ -17,6 +17,7 @@ namespace flux {
         void execute(const std::vector<Instruction>& program);
         int32_t execute_xnor(int32_t a, int32_t b);
         int32_t execute_nand(int32_t a, int32_t b);
+        int32_t execute_nor(int32_t a, int32_t b);
     };
 }
 
