@@ -1,3 +1,5 @@
-# Binary Wire Protocol v1.0 (Draft)
-# Header: [Magic: 2 bytes][Version: 1 byte][PayloadLen: 4 bytes][Type: 1 byte]
-# Total Header: 8 bytes
+# Binary Framing Spec (v0.1)
+# Header: 4 bytes (Magic: 0x53 0x57 0x4D 0x31)
+# Length: 4 bytes (Little Endian)
+# Payload: N bytes
+# CRC32: 4 bytes
