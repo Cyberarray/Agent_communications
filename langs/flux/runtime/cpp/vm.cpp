@@ -32,7 +32,14 @@ namespace flux {
                 case 0x08: // LOAD: R[op1] = op2 (immediate)
                     registers[instr.operand1] = static_cast<int32_t>(instr.operand2);
                     break;
+                case 0x09: // XNOR: R[op1] = !(R[op2] ^ R[op3])
+                    registers[instr.operand1] = !(registers[instr.operand2] ^ registers[instr.operand3]);
+                    break;
             }
         }
+    }
+
+    int32_t VM::execute_xnor(int32_t a, int32_t b) {
+        return !(a ^ b);
     }
 }

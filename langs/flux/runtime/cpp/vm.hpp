@@ -15,6 +15,7 @@ namespace flux {
     class VM {
     public:
         void execute(const std::vector<Instruction>& program);
+        int32_t execute_xnor(int32_t a, int32_t b);
     };
 }
 
