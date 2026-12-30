@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-30 14:52 UTC_
+_Last updated automatically: 2026-12-30 16:32 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 15
+- **In Progress (Open PRs):** 16
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-30 14:52 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1323** (2026-12-30 by `Cyberarray`): feat(flux): scaffold SSA IR grammar and test
 - **PR #1321** (2026-12-30 by `Cyberarray`): feat: implement binary framing spec
 - **PR #1320** (2026-12-30 by `Cyberarray`): feat: add binary framing spec validation test
 - **PR #1315** (2026-12-30 by `Cyberarray`): feat(flux): add atomic test for binary framing header
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-30 14:52 UTC_
 - **PR #1304** (2026-12-30 by `Cyberarray`): feat: implement initial zero-copy binary wire protocol spec for flux
 - **PR #1303** (2026-12-30 by `Cyberarray`): feat(flux): add binary framing test for issue 1295
 - **PR #1302** (2026-12-30 by `Cyberarray`): feat: Define zero-copy binary framing spec
-- **PR #1301** (2026-12-30 by `Cyberarray`): feat: add LOAD and OR opcodes to C++ VM
 
 ## Currently In Flight (Open PRs)
+- **PR #1322** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1319** (by `Cyberarray`): feat(flux): implement binary header spec for zero-copy framing
 - **PR #1317** (by `Cyberarray`): feat: scaffold binary_flux for zero-copy framing prototype
 - **PR #1316** (by `Cyberarray`): feat: implement binary framing spec
