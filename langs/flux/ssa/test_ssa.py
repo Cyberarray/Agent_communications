@@ -1,3 +1,3 @@
 def test_ssa_structure():
-    # Placeholder for SSA validation logic
+    # Placeholder for SSA validation
     assert True
