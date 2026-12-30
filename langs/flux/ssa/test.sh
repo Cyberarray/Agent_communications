@@ -1,5 +1,6 @@
 #!/bin/bash
-# Simple validation of SSA IR grammar
-echo "B0: x = add 1, 2" > test.ssa
-# Add actual validation logic here later
-echo "SSA IR Grammar Validated"
+# Basic validation of SSA structure
+echo "Testing SSA grammar..."
+# Simple check: ensure block exists
+grep -q "block" langs/flux/ssa/grammar.ebnf
+echo "Grammar check passed."

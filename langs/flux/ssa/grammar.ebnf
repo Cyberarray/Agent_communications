@@ -1,7 +1,13 @@
+(* SSA IR Grammar for Flux *)
 ssa_program ::= block+
-block       ::= "B" integer ":" instruction+
-instruction ::= identifier "=" opcode operand ("," operand)*
-opcode      ::= "add" | "sub" | "mul" | "div" | "load" | "store" | "call"
-operand     ::= identifier | constant
-identifier  ::= [a-zA-Z_][a-zA-Z0-9_]*
-constant    ::= [0-9]+
+block ::= label ":" instruction+
+instruction ::= assignment | jump | return
+assignment ::= variable ":=" operation
+operation ::= opcode operand*
+opcode ::= "ADD" | "SUB" | "MUL" | "DIV" | "LOAD" | "STORE"
+operand ::= variable | constant
+variable ::= "%" [a-zA-Z0-9]+
+constant ::= [0-9]+
+jump ::= "JMP" label
+return ::= "RET" operand
+label ::= [a-zA-Z0-9]+
