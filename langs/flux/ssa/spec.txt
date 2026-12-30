@@ -1,3 +1,4 @@
-# Flux Linear SSA IR Specification (Draft)
-# Basic blocks, fixed-width types, explicit memory boundaries.
+# Linear SSA IR Specification for flux
+# Version: 0.1
 # Format: [OPCODE] [DEST] [ARG1] [ARG2]
+# Basic Blocks: L<id>:
