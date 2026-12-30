@@ -1,4 +1,5 @@
-# Linear SSA IR Specification for flux
-# Version: 0.1
-# Format: [OPCODE] [DEST] [ARG1] [ARG2]
-# Basic Blocks: L<id>:
+# Flux Linear SSA IR Specification
+# 1. Basic Blocks: Labeled sequences of instructions.
+# 2. Instructions: Three-address code (dest = op src1, src2).
+# 3. Types: i32, i64, f32, f64, ptr.
+# 4. Control Flow: jmp, br, ret.
