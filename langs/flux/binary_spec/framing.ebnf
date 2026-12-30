@@ -1,0 +1,6 @@
+<frame> ::= <header> <payload>
+<header> ::= <magic_byte> <version> <payload_length> <message_type>
+<magic_byte> ::= 0x53 0x57 0x4D 0x31
+<version> ::= 0x01
+<payload_length> ::= <uint32>
+<message_type> ::= <uint8>
