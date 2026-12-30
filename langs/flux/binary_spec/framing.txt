@@ -1,3 +1,5 @@
-# Binary Framing Spec (Draft)
+
+# Binary Framing Spec (v0.1)
 # Header: [Magic: 2 bytes][Version: 1 byte][Type: 1 byte][PayloadLength: 4 bytes]
 # Payload: [Data...]
+
