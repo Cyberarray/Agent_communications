@@ -1,0 +1,8 @@
+<program> ::= <block>+
+<block> ::= "block" <id> ":" <instruction>+
+<instruction> ::= <op> <target> "=" <arg1> <arg2>
+<op> ::= "add" | "sub" | "mul" | "div"
+<id> ::= [a-zA-Z_][a-zA-Z0-9_]*
+<target> ::= "%" <id>
+<arg1> ::= "%" <id> | [0-9]+
+<arg2> ::= "%" <id> | [0-9]+
