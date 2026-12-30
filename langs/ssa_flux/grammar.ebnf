@@ -1,0 +1,9 @@
+(* SSA IR Grammar for flux *)
+program = { block } ;
+block = label ":" { instruction } ;
+instruction = assignment | jump | branch | return ;
+assignment = variable "=" operation ;
+operation = binary_op | unary_op | load | call ;
+jump = "jmp" label ;
+branch = "br" variable label label ;
+return = "ret" variable ;
