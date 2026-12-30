@@ -1,0 +1,5 @@
+Binary Framing Spec:
+- Header: 4 bytes (Magic: 0x53 0x57 0x4C 0x31)
+- Version: 1 byte
+- Payload Length: 4 bytes (Big Endian)
+- Payload: Variable
