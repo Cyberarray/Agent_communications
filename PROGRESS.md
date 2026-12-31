@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 22:51 UTC_
+_Last updated automatically: 2026-12-31 23:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 29
+- **In Progress (Open PRs):** 30
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-31 22:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1427** (2026-12-31 by `Cyberarray`): feat: add initial SSA IR specification for flux
 - **PR #1425** (2026-12-31 by `Cyberarray`): feat(iota): add additional SSA IR lowering test
 - **PR #1423** (2026-12-31 by `Cyberarray`): feat(binary_framing): add cross-lang verification test
 - **PR #1421** (2026-12-31 by `Cyberarray`): feat: implement initial SSA lowering for flux
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-31 22:51 UTC_
 - **PR #1403** (2026-12-31 by `Cyberarray`): feat: scaffold flux SSA IR lowering
 - **PR #1392** (2026-12-31 by `Cyberarray`): feat: initialize SSA IR specification for flux
 - **PR #1391** (2026-12-31 by `Cyberarray`): feat: add SSA IR lowering test for flux
-- **PR #1390** (2026-12-31 by `Cyberarray`): feat: add SSA IR grammar for flux
 
 ## Currently In Flight (Open PRs)
+- **PR #1426** (by `Cyberarray`): scaffold(binary_wire): implement Level 1 grammar and test
 - **PR #1424** (by `Cyberarray`): scaffold(binary_wire): implement Level 1 grammar and test
 - **PR #1422** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test
 - **PR #1419** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test for issue 1338
