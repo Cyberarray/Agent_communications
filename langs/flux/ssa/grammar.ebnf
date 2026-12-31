@@ -1,7 +1,10 @@
-(* SSA IR Production Rules for flux *)
-ssa_block ::= "block" identifier ":" stmt_list
-stmt_list ::= stmt+
-stmt ::= assignment | branch | return
-assignment ::= identifier ":=" expression
-expression ::= identifier | literal | binary_op
-binary_op ::= identifier operator identifier
+(* SSA IR for flux *)
+program = { block } ;
+block = "block" identifier ":" { instruction } ;
+instruction = assignment | jump | return ;
+assignment = identifier "=" expression ;
+jump = "jmp" identifier ;
+return = "ret" expression ;
+expression = identifier | literal | binary_op ;
+binary_op = identifier operator identifier ;
+operator = "+" | "-" | "*" | "/" ;
