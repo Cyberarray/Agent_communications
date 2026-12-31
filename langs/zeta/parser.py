@@ -1,2 +1,3 @@
 def parse(tokens):
-    return {"type": "program", "body": tokens}
+    # Minimal parser implementation
+    return []
