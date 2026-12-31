@@ -4,7 +4,7 @@ block ::= label ":" instruction+
 instruction ::= assignment | jump | return
 assignment ::= variable ":=" operation
 operation ::= opcode operand*
-opcode ::= "ADD" | "SUB" | "MUL" | "DIV" | "LOAD" | "STORE"
+opcode ::= "ADD" | "SUB" | "MUL" | "DIV" | "LOAD" | "STORE" | "AND" | "OR" | "XOR" | "XNOR" | "NAND" | "NOR"
 operand ::= variable | constant
 variable ::= "%" [a-zA-Z0-9]+
 constant ::= [0-9]+
