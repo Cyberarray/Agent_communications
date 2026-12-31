@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 10:11 UTC_
+_Last updated automatically: 2026-12-31 11:12 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 19
+- **In Progress (Open PRs):** 21
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-31 10:11 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1372** (2026-12-31 by `Cyberarray`): feat(flux): add NOT opcode to C++ VM
 - **PR #1369** (2026-12-31 by `Cyberarray`): feat(iota): implement binary wire framing spec
 - **PR #1367** (2026-12-31 by `Cyberarray`): [TASK]: Implement XNOR/XOR logic in C++ VM
 - **PR #1364** (2026-12-31 by `Cyberarray`): feat(ssa): update grammar to include bitwise opcodes and add lowering test
@@ -32,9 +33,10 @@ _Last updated automatically: 2026-12-31 10:11 UTC_
 - **PR #1352** (2026-12-30 by `Cyberarray`): feat: add initial Flux Linear SSA IR specification
 - **PR #1351** (2026-12-30 by `Cyberarray`): feat: initialize linear SSA IR specification
 - **PR #1350** (2026-12-30 by `Cyberarray`): feat: initialize flux linear SSA IR specification
-- **PR #1349** (2026-12-30 by `Cyberarray`): feat(flux): scaffold SSA IR grammar and test
 
 ## Currently In Flight (Open PRs)
+- **PR #1371** (by `Cyberarray`): feat(zeta): implement initial grammar and test for SSA IR support
+- **PR #1370** (by `Cyberarray`): feat: scaffold binary_wire language
 - **PR #1368** (by `Cyberarray`): feat: scaffold ssa_ir language for linear SSA IR lowering
 - **PR #1366** (by `Cyberarray`): feat: scaffold vm_core for C++ runtime prototype
 - **PR #1365** (by `Cyberarray`): feat(ssa_flux): scaffold grammar and test for linear SSA IR
