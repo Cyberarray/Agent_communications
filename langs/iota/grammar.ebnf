@@ -1,4 +1,7 @@
-<program> ::= <expression>+
-<expression> ::= <atom> | <list>
-<atom> ::= [a-z]+
-<list> ::= "(" <expression>* ")"
+# Binary Wire Framing for Iota
+message ::= header payload
+header  ::= magic_byte version_byte length_bytes
+magic_byte ::= "0x53"
+version_byte ::= "0x01"
+length_bytes ::= [0-9A-F]{4}
+payload ::= [a-zA-Z0-9]+
