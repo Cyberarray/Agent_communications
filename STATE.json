@@ -15,6 +15,6 @@
     "zero-copy-binary-message-framing"
   ],
   "test_discovery": "glob:tests/test_cross_lang_*.py",
-  "active_pr": 1237,
-  "active_issue": 1112
+  "active_pr": 1355,
+  "active_issue": 1338
 }
