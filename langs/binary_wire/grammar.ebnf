@@ -1,0 +1,9 @@
+(* Binary Wire Protocol Grammar *)
+<message> ::= <header> <body>
+<header> ::= <magic_byte> <version> <payload_len>
+<magic_byte> ::= "0x42"
+<version> ::= "0x01"
+<payload_len> ::= <digit>+
+<digit> ::= "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
+<body> ::= <payload>
+<payload> ::= <char>+
