@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 11:17 UTC_
+_Last updated automatically: 2026-12-31 11:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 21
+- **In Progress (Open PRs):** 24
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,8 @@ _Last updated automatically: 2026-12-31 11:17 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1379** (2026-12-31 by `Cyberarray`): feat: add binary framing optimization test
+- **PR #1376** (2026-12-31 by `Cyberarray`): feat: add SSA lowering test for flux
 - **PR #1375** (2026-12-31 by `Cyberarray`): feat: add SHL opcode to C++ VM
 - **PR #1374** (2026-12-31 by `Cyberarray`): feat(zeta): implement SSA IR lowering test
 - **PR #1373** (2026-12-31 by `Cyberarray`): feat(flux): implement initial SSA IR grammar and test
@@ -31,10 +33,11 @@ _Last updated automatically: 2026-12-31 11:17 UTC_
 - **PR #1358** (2026-12-31 by `Cyberarray`): feat(flux): align SSA IR with C++ VM opcodes
 - **PR #1357** (2026-12-31 by `Cyberarray`): feat(cpp_vm): implement XOR instruction
 - **PR #1356** (2026-12-31 by `Cyberarray`): feat: initialize flux SSA IR specification
-- **PR #1355** (2026-12-30 by `Cyberarray`): feat: implement initial SSA IR structure for flux
-- **PR #1353** (2026-12-30 by `Cyberarray`): [feat]: Implement linear SSA IR specification for flux
 
 ## Currently In Flight (Open PRs)
+- **PR #1380** (by `Cyberarray`): feat(iota): advance to Level 3 (Executable)
+- **PR #1378** (by `Cyberarray`): feat: scaffold binary_wire language for zero-copy framing
+- **PR #1377** (by `Cyberarray`): feat(iota): implement binary wire framing test
 - **PR #1371** (by `Cyberarray`): feat(zeta): implement initial grammar and test for SSA IR support
 - **PR #1370** (by `Cyberarray`): feat: scaffold binary_wire language
 - **PR #1368** (by `Cyberarray`): feat: scaffold ssa_ir language for linear SSA IR lowering
