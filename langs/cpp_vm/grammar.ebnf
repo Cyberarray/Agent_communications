@@ -1,0 +1,5 @@
+(* Minimal C++ Runtime VM Grammar *)
+program ::= instruction+
+instruction ::= op_code " " operand
+op_code ::= "LOAD" | "STORE" | "ADD" | "JUMP"
+operand ::= [a-zA-Z0-9]+
