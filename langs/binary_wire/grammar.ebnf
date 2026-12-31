@@ -1,0 +1,5 @@
+<message> ::= <header> <body>
+<header> ::= "0x" <version> <payload_len>
+<version> ::= [0-9A-F]{2}
+<payload_len> ::= [0-9A-F]{8}
+<body> ::= [0-9A-F]+
