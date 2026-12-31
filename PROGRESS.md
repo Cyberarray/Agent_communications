@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 13:52 UTC_
+_Last updated automatically: 2026-12-31 14:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 29
+- **In Progress (Open PRs):** 30
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-31 13:52 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1389** (2026-12-31 by `Cyberarray`): feat: initialize linear SSA IR specification
 - **PR #1386** (2026-12-31 by `Cyberarray`): feat(iota): implement basic SSA IR generator
 - **PR #1379** (2026-12-31 by `Cyberarray`): feat: add binary framing optimization test
 - **PR #1376** (2026-12-31 by `Cyberarray`): feat: add SSA lowering test for flux
@@ -32,9 +33,9 @@ _Last updated automatically: 2026-12-31 13:52 UTC_
 - **PR #1360** (2026-12-31 by `Cyberarray`): feat(flux): implement basic SSA IR lowering structure
 - **PR #1359** (2026-12-31 by `Cyberarray`): fix(flux): correct NOR opcode logic in VM
 - **PR #1358** (2026-12-31 by `Cyberarray`): feat(flux): align SSA IR with C++ VM opcodes
-- **PR #1357** (2026-12-31 by `Cyberarray`): feat(cpp_vm): implement XOR instruction
 
 ## Currently In Flight (Open PRs)
+- **PR #1387** (by `Cyberarray`): feat(iota): add SSA IR generation test
 - **PR #1385** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1384** (by `Cyberarray`): feat: scaffold binary_wire language for zero-copy framing
 - **PR #1383** (by `Cyberarray`): feat(zeta): implement binary wire framing test
