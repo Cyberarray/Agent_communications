@@ -39,6 +39,9 @@ namespace flux {
                     registers[instr.operand1] = !(registers[instr.operand2] & registers[instr.operand3]);
                     break;
                 case 0x0B: // NOR: R[op1] = !(R[op2] | R[op3])
+                case 0x0C: // XOR: R[op1] = R[op2] ^ R[op3]
+                    registers[instr.operand1] = registers[instr.operand2] ^ registers[instr.operand3];
+                    break;
                     registers[instr.operand1] = !(registers[instr.operand2] | registers[instr.operand3]);
                     break;
             }
@@ -57,3 +60,7 @@ namespace flux {
         return !(a | b);
     }
 }
+
+    int32_t VM::execute_xor(int32_t a, int32_t b) {
+        return a ^ b;
+    }
