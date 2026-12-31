@@ -1,0 +1,4 @@
+<program> ::= <instruction>*
+<instruction> ::= <op> <operand>
+<op> ::= "LOAD" | "STORE" | "ADD" | "SUB"
+<operand> ::= [0-9]+
