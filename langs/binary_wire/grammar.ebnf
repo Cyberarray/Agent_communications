@@ -1,0 +1,8 @@
+(* Binary Wire Protocol - Level 1 *)
+message ::= header payload
+header  ::= magic_byte version_byte length_bytes
+magic_byte ::= "0xAB"
+version_byte ::= "0x01"
+length_bytes ::= [0-9A-F]{4}
+payload ::= data_chunk+
+data_chunk ::= [0-9A-F]+
