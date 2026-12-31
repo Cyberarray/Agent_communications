@@ -1,4 +1,8 @@
-zeta_program ::= expression+
-expression   ::= atom | list
-atom         ::= [a-z]+
-list         ::= "(" expression* ")"
+zeta_program ::= statement+
+statement ::= assignment | expression
+assignment ::= identifier ":=" expression
+expression ::= term (operator term)*
+term ::= identifier | number
+operator ::= "+" | "-" | "*" | "/"
+identifier ::= [a-z]+
+number ::= [0-9]+
