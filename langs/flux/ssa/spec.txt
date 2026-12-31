@@ -1,4 +1,5 @@
-# Flux Linear SSA IR Specification
+# Flux SSA IR Specification (Draft)
 # 1. Basic Blocks: Labeled sequences of instructions.
-# 2. Instructions: Three-address code format (op, dest, src1, src2).
+# 2. Instructions: Three-address code format.
 # 3. Types: i32, i64, f32, f64, ptr.
+# 4. SSA: All variables are defined once.
