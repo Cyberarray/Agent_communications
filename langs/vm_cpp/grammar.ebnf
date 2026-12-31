@@ -1,0 +1,5 @@
+# VM_CPP Grammar
+<program> ::= <instruction>*
+<instruction> ::= <op> <operand>*
+<op> ::= "LOAD" | "STORE" | "ADD" | "SUB" | "JMP"
+<operand> ::= [0-9]+ | "R"[0-9]+
