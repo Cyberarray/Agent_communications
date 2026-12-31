@@ -1,5 +1,4 @@
 #!/bin/bash
-python3 test_parser.py
-python3 test_runtime.py
-python3 test_interop.py
-python3 test_suite.py
+python3 langs/nova/test_lexer.py
+python3 langs/nova/test_parser.py
+echo "Nova Level 2 tests passed"

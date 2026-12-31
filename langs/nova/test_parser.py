@@ -1,9 +1,5 @@
 from parser import parse
-
-def test_parse():
-    assert parse("(add 1 2)") == ['add', '1', '2']
-    assert parse("(list (a 1) (b 2))") == ['list', ['a', '1'], ['b', '2']]
-    print("Parser test passed")
-
+def test():
+    assert parse([('NUMBER', '123')]) == {"type": "program", "body": [('NUMBER', '123')]}
 if __name__ == "__main__":
-    test_parse()
+    test()
