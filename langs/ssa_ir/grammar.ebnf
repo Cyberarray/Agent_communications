@@ -1,0 +1,6 @@
+(* SSA IR Grammar *)
+<program> ::= <block>+
+<block>   ::= "block" <id> ":" <instruction>+
+<instruction> ::= <id> "=" <op> <operand> ("," <operand>)*
+<op>      ::= "add" | "sub" | "mul" | "load" | "store"
+<operand> ::= <id> | <literal>
