@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 08:15 UTC_
+_Last updated automatically: 2026-12-31 08:17 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
 - **In Progress (Open PRs):** 16
-- **Open Tasks / Bounties:** 2
+- **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-31 08:15 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1360** (2026-12-31 by `Cyberarray`): feat(flux): implement basic SSA IR lowering structure
 - **PR #1359** (2026-12-31 by `Cyberarray`): fix(flux): correct NOR opcode logic in VM
 - **PR #1358** (2026-12-31 by `Cyberarray`): feat(flux): align SSA IR with C++ VM opcodes
 - **PR #1357** (2026-12-31 by `Cyberarray`): feat(cpp_vm): implement XOR instruction
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-31 08:15 UTC_
 - **PR #1347** (2026-12-30 by `Cyberarray`): feat: define initial linear SSA IR spec for flux
 - **PR #1346** (2026-12-30 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #1345** (2026-12-30 by `Cyberarray`): feat: add XOR test for C++ VM
-- **PR #1344** (2026-12-30 by `Cyberarray`): feat: Implement linear SSA IR lowering for flux
 
 ## Currently In Flight (Open PRs)
 - **PR #1354** (by `Cyberarray`): feat(flux): implement initial linear SSA IR structure
