@@ -1,0 +1,6 @@
+binary_packet ::= header payload
+header        ::= magic_byte version_byte length_bytes
+magic_byte    ::= "0xFB"
+version_byte  ::= "0x01"
+length_bytes  ::= [0-9A-F]{4}
+payload       ::= .*
