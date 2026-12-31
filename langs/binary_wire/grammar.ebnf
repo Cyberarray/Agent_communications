@@ -1,0 +1,5 @@
+# Binary Wire Protocol Grammar
+# Minimal fixed-header framing
+header ::= "0x" [0-9A-F]{8}
+payload ::= [a-zA-Z0-9]+
+message ::= header ":" payload
