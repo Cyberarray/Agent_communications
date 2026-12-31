@@ -41,6 +41,9 @@ namespace flux {
                 case 0x0B: // NOR: R[op1] = !(R[op2] | R[op3])
                     registers[instr.operand1] = !(registers[instr.operand2] | registers[instr.operand3]);
                     break;
+                case 0x0D: // NOT: R[op1] = ~R[op2]
+                    registers[instr.operand1] = ~registers[instr.operand2];
+                    break;
                 case 0x0C: // XOR: R[op1] = R[op2] ^ R[op3]
                     registers[instr.operand1] = registers[instr.operand2] ^ registers[instr.operand3];
                     break;
