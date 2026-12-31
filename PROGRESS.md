@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 16:31 UTC_
+_Last updated automatically: 2026-12-31 16:33 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-31 16:31 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1405** (2026-12-31 by `Cyberarray`): feat: scaffold flux SSA IR specification
 - **PR #1403** (2026-12-31 by `Cyberarray`): feat: scaffold flux SSA IR lowering
 - **PR #1392** (2026-12-31 by `Cyberarray`): feat: initialize SSA IR specification for flux
 - **PR #1391** (2026-12-31 by `Cyberarray`): feat: add SSA IR lowering test for flux
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-31 16:31 UTC_
 - **PR #1372** (2026-12-31 by `Cyberarray`): feat(flux): add NOT opcode to C++ VM
 - **PR #1369** (2026-12-31 by `Cyberarray`): feat(iota): implement binary wire framing spec
 - **PR #1367** (2026-12-31 by `Cyberarray`): [TASK]: Implement XNOR/XOR logic in C++ VM
-- **PR #1364** (2026-12-31 by `Cyberarray`): feat(ssa): update grammar to include bitwise opcodes and add lowering test
 
 ## Currently In Flight (Open PRs)
 - **PR #1404** (by `Cyberarray`): feat: scaffold binary_wire language for zero-copy framing
