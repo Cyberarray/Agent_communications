@@ -1,13 +1,7 @@
-(* SSA IR Grammar for Flux *)
-ssa_program ::= block+
-block ::= label ":" instruction+
-instruction ::= assignment | jump | return
-assignment ::= variable ":=" operation
-operation ::= opcode operand*
-opcode ::= "ADD" | "SUB" | "MUL" | "DIV" | "LOAD" | "STORE" | "AND" | "OR" | "XOR" | "XNOR" | "NAND" | "NOR"
-operand ::= variable | constant
-variable ::= "%" [a-zA-Z0-9]+
-constant ::= [0-9]+
-jump ::= "JMP" label
-return ::= "RET" operand
-label ::= [a-zA-Z0-9]+
+(* SSA IR Production Rules for flux *)
+ssa_block ::= "block" identifier ":" stmt_list
+stmt_list ::= stmt+
+stmt ::= assignment | branch | return
+assignment ::= identifier ":=" expression
+expression ::= identifier | literal | binary_op
+binary_op ::= identifier operator identifier
