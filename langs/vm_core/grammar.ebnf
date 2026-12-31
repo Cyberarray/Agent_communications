@@ -1,0 +1,4 @@
+(* VM Core Grammar *)
+instruction ::= opcode | opcode operand
+opcode ::= "XOR" | "XNOR" | "LOAD" | "STORE"
+operand ::= [0-9]+
