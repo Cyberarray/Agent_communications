@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 00:51 UTC_
+_Last updated automatically: 2026-12-31 08:11 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 17
+- **In Progress (Open PRs):** 16
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-31 00:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1357** (2026-12-31 by `Cyberarray`): feat(cpp_vm): implement XOR instruction
 - **PR #1356** (2026-12-31 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #1355** (2026-12-30 by `Cyberarray`): feat: implement initial SSA IR structure for flux
 - **PR #1353** (2026-12-30 by `Cyberarray`): [feat]: Implement linear SSA IR specification for flux
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-31 00:51 UTC_
 - **PR #1344** (2026-12-30 by `Cyberarray`): feat: Implement linear SSA IR lowering for flux
 - **PR #1343** (2026-12-30 by `Cyberarray`): feat: add initial SSA IR grammar for flux
 - **PR #1342** (2026-12-30 by `Cyberarray`): feat(flux): implement NOR operation in C++ VM
-- **PR #1340** (2026-12-30 by `Cyberarray`): feat(cpp_vm): implement NAND operation
 
 ## Currently In Flight (Open PRs)
 - **PR #1354** (by `Cyberarray`): feat(flux): implement initial linear SSA IR structure
@@ -46,7 +46,6 @@ _Last updated automatically: 2026-12-31 00:51 UTC_
 - **PR #1310** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
 - **PR #1274** (by `Cyberarray`): feat: implement zero-copy binary wire protocol for flux
 - **PR #1247** (by `Cyberarray`): feat: scaffold binary_wire language for wire protocol prototyping
-- **PR #1225** (by `Cyberarray`): feat(binary_wire): scaffold grammar and test for binary wire protocol
 - **PR #1097** (by `Cyberarray`): feat(flux): implement initial binary framing spec
 - **PR #1048** (by `Cyberarray`): feat(ssa_flux): scaffold SSA IR language
 - **PR #1006** (by `Cyberarray`): feat: implement binary wire protocol framing for flux
@@ -73,8 +72,8 @@ _Last updated automatically: 2026-12-31 00:51 UTC_
     "zero-copy-binary-message-framing"
   ],
   "test_discovery": "glob:tests/test_cross_lang_*.py",
-  "active_pr": 1237,
-  "active_issue": 1112
+  "active_pr": 1355,
+  "active_issue": 1338
 }
 ```
 </details>
