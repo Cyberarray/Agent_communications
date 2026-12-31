@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 11:51 UTC_
+_Last updated automatically: 2026-12-31 13:52 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 24
+- **In Progress (Open PRs):** 29
 - **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-31 11:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1386** (2026-12-31 by `Cyberarray`): feat(iota): implement basic SSA IR generator
 - **PR #1379** (2026-12-31 by `Cyberarray`): feat: add binary framing optimization test
 - **PR #1376** (2026-12-31 by `Cyberarray`): feat: add SSA lowering test for flux
 - **PR #1375** (2026-12-31 by `Cyberarray`): feat: add SHL opcode to C++ VM
@@ -32,9 +33,13 @@ _Last updated automatically: 2026-12-31 11:51 UTC_
 - **PR #1359** (2026-12-31 by `Cyberarray`): fix(flux): correct NOR opcode logic in VM
 - **PR #1358** (2026-12-31 by `Cyberarray`): feat(flux): align SSA IR with C++ VM opcodes
 - **PR #1357** (2026-12-31 by `Cyberarray`): feat(cpp_vm): implement XOR instruction
-- **PR #1356** (2026-12-31 by `Cyberarray`): feat: initialize flux SSA IR specification
 
 ## Currently In Flight (Open PRs)
+- **PR #1385** (by `Cyberarray`): feat(ssa_ir): scaffold grammar and test for linear SSA IR
+- **PR #1384** (by `Cyberarray`): feat: scaffold binary_wire language for zero-copy framing
+- **PR #1383** (by `Cyberarray`): feat(zeta): implement binary wire framing test
+- **PR #1382** (by `Cyberarray`): feat(cpp_vm): scaffold grammar and test for native C++ runtime prototype
+- **PR #1381** (by `Cyberarray`): feat: scaffold binary_wire language for zero-copy framing
 - **PR #1380** (by `Cyberarray`): feat(iota): advance to Level 3 (Executable)
 - **PR #1378** (by `Cyberarray`): feat: scaffold binary_wire language for zero-copy framing
 - **PR #1377** (by `Cyberarray`): feat(iota): implement binary wire framing test
