@@ -1,10 +1,9 @@
 (* SSA IR for flux *)
-program = { block } ;
-block = "block" identifier ":" { instruction } ;
-instruction = assignment | jump | return ;
-assignment = identifier "=" expression ;
-jump = "jmp" identifier ;
-return = "ret" expression ;
-expression = identifier | literal | binary_op ;
-binary_op = identifier operator identifier ;
-operator = "+" | "-" | "*" | "/" ;
+ssa_program ::= block+
+block ::= label ":" instruction+
+instruction ::= assignment | jump | return
+assignment ::= variable ":=" operation
+operation ::= binary_op | unary_op | load | store
+binary_op ::= variable operator variable
+jump ::= "jmp" label
+return ::= "ret" variable
