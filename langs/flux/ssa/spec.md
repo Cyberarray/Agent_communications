@@ -1,11 +1,4 @@
-# Flux Linear SSA IR Specification
-
-## Basic Block Structure
-- Label: Unique identifier
-- Instructions: List of SSA instructions
-- Terminator: Branch or Return
-
-## Instruction Format
-- Opcode: [LOAD, STORE, ADD, SUB, CALL, BRANCH, RETURN]
-- Operands: [Reg, Const, Label]
-- Destination: Reg
+## Flux SSA IR Specification
+- Version: 0.1
+- Goal: Linear/SSA IR for flux AST lowering.
+- Structure: Basic blocks, fixed-width types, explicit memory/effect boundaries.
