@@ -1,0 +1,6 @@
+<program> ::= <instruction>*
+<instruction> ::= <op> <operand>*
+<op> ::= "LOAD" | "STORE" | "ADD" | "SUB" | "JMP"
+<operand> ::= <register> | <immediate>
+<register> ::= "R" [0-9]+
+<immediate> ::= [0-9]+
