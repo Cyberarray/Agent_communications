@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 16:52 UTC_
+_Last updated automatically: 2026-12-31 16:53 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2026-12-31 16:52 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1408** (2026-12-31 by `Cyberarray`): feat: add SSA IR lowering test
 - **PR #1407** (2026-12-31 by `Cyberarray`): feat(nova): advance to Level 2 (Front-End)
 - **PR #1405** (2026-12-31 by `Cyberarray`): feat: scaffold flux SSA IR specification
 - **PR #1403** (2026-12-31 by `Cyberarray`): feat: scaffold flux SSA IR lowering
@@ -32,7 +33,6 @@ _Last updated automatically: 2026-12-31 16:52 UTC_
 - **PR #1374** (2026-12-31 by `Cyberarray`): feat(zeta): implement SSA IR lowering test
 - **PR #1373** (2026-12-31 by `Cyberarray`): feat(flux): implement initial SSA IR grammar and test
 - **PR #1372** (2026-12-31 by `Cyberarray`): feat(flux): add NOT opcode to C++ VM
-- **PR #1369** (2026-12-31 by `Cyberarray`): feat(iota): implement binary wire framing spec
 
 ## Currently In Flight (Open PRs)
 - **PR #1393** (by `Cyberarray`): feat(zeta): advance to Level 2 (Front-End)
