@@ -1,7 +1,6 @@
-# Flux SSA IR Specification (Draft)
-# Basic Block Structure:
-#   block_id:
-#     instr1
-#     instr2
-#     terminator
-# Types: i32, i64, f32, f64, ptr
+# SSA IR for flux
+# Basic block structure:
+# BB<id>:
+#   <instr>
+#   <instr>
+#   jmp/br <target>
