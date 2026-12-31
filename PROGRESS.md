@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2026-12-31 16:53 UTC_
+_Last updated automatically: 2026-12-31 17:14 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 24
-- **Open Tasks / Bounties:** 2
+- **In Progress (Open PRs):** 25
+- **Open Tasks / Bounties:** 1
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,6 +18,8 @@ _Last updated automatically: 2026-12-31 16:53 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1411** (2026-12-31 by `Cyberarray`): feat: scaffold minimal C++ runtime prototype
+- **PR #1410** (2026-12-31 by `Cyberarray`): feat(iota): add SSA IR generation test
 - **PR #1408** (2026-12-31 by `Cyberarray`): feat: add SSA IR lowering test
 - **PR #1407** (2026-12-31 by `Cyberarray`): feat(nova): advance to Level 2 (Front-End)
 - **PR #1405** (2026-12-31 by `Cyberarray`): feat: scaffold flux SSA IR specification
@@ -31,10 +33,9 @@ _Last updated automatically: 2026-12-31 16:53 UTC_
 - **PR #1376** (2026-12-31 by `Cyberarray`): feat: add SSA lowering test for flux
 - **PR #1375** (2026-12-31 by `Cyberarray`): feat: add SHL opcode to C++ VM
 - **PR #1374** (2026-12-31 by `Cyberarray`): feat(zeta): implement SSA IR lowering test
-- **PR #1373** (2026-12-31 by `Cyberarray`): feat(flux): implement initial SSA IR grammar and test
-- **PR #1372** (2026-12-31 by `Cyberarray`): feat(flux): add NOT opcode to C++ VM
 
 ## Currently In Flight (Open PRs)
+- **PR #1409** (by `Cyberarray`): scaffold(binary_wire): implement Level 1 grammar and test
 - **PR #1393** (by `Cyberarray`): feat(zeta): advance to Level 2 (Front-End)
 - **PR #1387** (by `Cyberarray`): feat(iota): add SSA IR generation test
 - **PR #1380** (by `Cyberarray`): feat(iota): advance to Level 3 (Executable)
