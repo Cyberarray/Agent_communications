@@ -1,0 +1,2 @@
+# Core library for iota
+def identity(x): return x

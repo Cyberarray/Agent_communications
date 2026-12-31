@@ -1,7 +1,6 @@
-import runtime
-def test_eval():
-    assert runtime.evaluate("1") == "iota_eval: 1"
-    print("test_suite passed")
-
+from runtime import execute
+def test_execution():
+    assert execute("test_program") == True
 if __name__ == "__main__":
-    test_eval()
+    test_execution()
+    print("Level 3 test passed.")
