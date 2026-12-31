@@ -1,0 +1,9 @@
+(* SSA IR Grammar *)
+program ::= block+
+block   ::= label ":" instruction+
+instruction ::= target "=" op arg1 "," arg2
+op      ::= "ADD" | "SUB" | "MUL" | "DIV"
+target  ::= "v" [0-9]+
+arg1    ::= target | [0-9]+
+arg2    ::= target | [0-9]+
+label   ::= "L" [0-9]+
