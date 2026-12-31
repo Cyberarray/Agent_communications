@@ -1,16 +1,15 @@
 import re
 
-TOKEN_SPEC = [
-    ('NUMBER',   r'\d+'),
-    ('SYMBOL',   r'[a-zA-Z_][a-zA-Z0-9_]*'),
-    ('LPAREN',   r'\('),
-    ('RPAREN',   r'\)'),
-    ('SKIP',     r'\s+'),
+TOKEN_TYPES = [
+    ('NUMBER', r'\d+'),
+    ('ID', r'[a-zA-Z_]\w*'),
+    ('SKIP', r'\s+'),
 ]
 
 def tokenize(code):
-    regex = '|'.join('(?P<%s>%s)' % pair for pair in TOKEN_SPEC)
-    for mo in re.finditer(regex, code):
+    tokens = []
+    for mo in re.finditer('|'.join(f'(?P<{name}>{pattern})' for name, pattern in TOKEN_TYPES), code):
         kind = mo.lastgroup
         if kind == 'SKIP': continue
-        yield (kind, mo.group(kind))
+        tokens.append((kind, mo.group()))
+    return tokens
