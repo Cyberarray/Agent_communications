@@ -1,0 +1,7 @@
+binary_message ::= header payload
+header ::= magic_byte version_byte length_bytes
+magic_byte ::= "0x42"
+version_byte ::= "0x01"
+length_bytes ::= [0-9A-F]{4}
+payload ::= data_block
+data_block ::= [0-9A-F]+
