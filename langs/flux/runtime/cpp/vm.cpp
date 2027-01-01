@@ -56,6 +56,9 @@ namespace flux {
                     registers[instr.operand1] = (registers[instr.operand2] << registers[instr.operand3]) | (static_cast<uint32_t>(registers[instr.operand2]) >> (32 - registers[instr.operand3]));
                     break;
                 case 0x11: // ROR
+                case 0x12: // NEG
+                    registers[instr.operand1] = -registers[instr.operand2];
+                    break;
                     registers[instr.operand1] = (static_cast<uint32_t>(registers[instr.operand2]) >> registers[instr.operand3]) | (registers[instr.operand2] << (32 - registers[instr.operand3]));
                     break;
             }
@@ -71,3 +74,4 @@ namespace flux {
     int32_t VM::execute_rol(int32_t a, int32_t b) { return (a << b) | (static_cast<uint32_t>(a) >> (32 - b)); }
     int32_t VM::execute_ror(int32_t a, int32_t b) { return (static_cast<uint32_t>(a) >> b) | (a << (32 - b)); }
 }
+    int32_t VM::execute_neg(int32_t a) { return -a; }
