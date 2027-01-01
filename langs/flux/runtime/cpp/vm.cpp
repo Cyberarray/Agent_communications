@@ -50,6 +50,9 @@ namespace flux {
                 case 0x0E: // SHL: R[op1] = R[op2] << R[op3]
                     registers[instr.operand1] = registers[instr.operand2] << registers[instr.operand3];
                     break;
+                case 0x0F: // SHR: R[op1] = R[op2] >> R[op3]
+                    registers[instr.operand1] = registers[instr.operand2] >> registers[instr.operand3];
+                    break;
             }
         }
     }
@@ -72,5 +75,9 @@ namespace flux {
 
     int32_t VM::execute_shl(int32_t a, int32_t b) {
         return a << b;
+    }
+
+    int32_t VM::execute_shr(int32_t a, int32_t b) {
+        return a >> b;
     }
 }
