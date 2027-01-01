@@ -1,5 +1,4 @@
 from parser import parse
-def test():
-    assert parse([('NUMBER', '123')]) == {"type": "program", "body": [('NUMBER', '123')]}
-if __name__ == "__main__":
-    test()
+def test_parse():
+    assert parse(['x', ':=', '1']) == {"type": "program", "body": ['x', ':=', '1']}
+test_parse()
