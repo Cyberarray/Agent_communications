@@ -1,6 +1,5 @@
-# Flux SSA IR Specification (Draft)
-# Basic Block structure:
-# BB<id>:
-#   <instruction> <dest>, <src1>, <src2>
-#   ...
-#   jmp <target>
+SSA_IR_SPEC_V1: {
+  'blocks': 'list<block>',
+  'instructions': 'list<instr>',
+  'types': ['i32', 'i64', 'f32', 'f64', 'ptr']
+}
