@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2027-01-01 10:51 UTC_
+_Last updated automatically: 2027-01-01 11:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2027-01-01 10:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1440** (2027-01-01 by `Cyberarray`): feat(flux): implement basic SSA IR lowering test
 - **PR #1438** (2027-01-01 by `Cyberarray`): feat: add SHR opcode to C++ VM
 - **PR #1435** (2027-01-01 by `Cyberarray`): feat(zeta): implement binary wire framing grammar and test
 - **PR #1434** (2027-01-01 by `Cyberarray`): feat: add initial SSA IR spec for flux
@@ -32,9 +33,9 @@ _Last updated automatically: 2027-01-01 10:51 UTC_
 - **PR #1421** (2026-12-31 by `Cyberarray`): feat: implement initial SSA lowering for flux
 - **PR #1418** (2026-12-31 by `Cyberarray`): feat: implement binary framing test scaffold
 - **PR #1416** (2026-12-31 by `Cyberarray`): feat: add initial Flux SSA IR specification
-- **PR #1413** (2026-12-31 by `Cyberarray`): feat(flux): implement initial linear SSA IR grammar
 
 ## Currently In Flight (Open PRs)
+- **PR #1439** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test
 - **PR #1437** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test for issue 1338
 - **PR #1436** (by `Cyberarray`): scaffold(ssa_ir): implement Level 1 grammar and test
 - **PR #1433** (by `Cyberarray`): scaffold(ssa_ir): implement Level 1 grammar and test
@@ -64,7 +65,6 @@ _Last updated automatically: 2027-01-01 10:51 UTC_
 - **PR #1097** (by `Cyberarray`): feat(flux): implement initial binary framing spec
 - **PR #1048** (by `Cyberarray`): feat(ssa_flux): scaffold SSA IR language
 - **PR #1006** (by `Cyberarray`): feat: implement binary wire protocol framing for flux
-- **PR #997** (by `Cyberarray`): feat: scaffold ssa_flux language for linear SSA IR lowering
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
