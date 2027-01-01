@@ -1,1 +1,5 @@
-SSA_IR_SPEC_V1: { blocks: [], instructions: [], types: [i32, i64, f32, f64, ptr] }
+SSA_IR_SPEC_V1:
+- Basic Blocks: Labeled sequences of instructions.
+- Instructions: Three-address code (op, dest, src1, src2).
+- Types: i32, i64, f32, f64, ptr.
+- Memory: Explicit load/store.
