@@ -1,2 +1,5 @@
-SSA IR Specification for flux
-BasicBlock ::= { id: Int, instructions: [Instr], successors: [Int] }
+# Flux SSA IR Specification (Draft 0.1)
+# 1. Basic Blocks: Labeled sequences of instructions.
+# 2. Instructions: Three-address code format.
+# 3. Types: i32, i64, f64, ptr.
+# 4. Memory: Explicit load/store.
