@@ -1,0 +1,7 @@
+<program> ::= <block>+
+<block>   ::= "block" <id> ":" <instruction>+
+<instruction> ::= <id> "=" <op> <operand> ("," <operand>)*
+<op>      ::= "add" | "sub" | "mul" | "div" | "load" | "store"
+<operand> ::= <id> | <literal>
+<id>      ::= [a-z][a-z0-9]*
+<literal> ::= [0-9]+
