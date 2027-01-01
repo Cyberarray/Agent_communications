@@ -1,1 +1,1 @@
-Binary Framing Spec: [Header: 4 bytes magic, 4 bytes length, 1 byte type, payload]
+Binary Framing Spec: [Header: 4 bytes Magic, 2 bytes Version, 2 bytes Type, 4 bytes Length][Payload: N bytes]
