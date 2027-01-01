@@ -1,0 +1,4 @@
+SSA_IR_SPEC:
+- BasicBlock: { id: int, instructions: list[Instruction] }
+- Instruction: { opcode: string, operands: list[Value], result: Value }
+- Value: { type: string, name: string }
