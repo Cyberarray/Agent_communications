@@ -1,9 +1,8 @@
-(* SSA IR Grammar for flux *)
-ssa_program ::= block+
-block ::= "block" identifier ":" instruction+
+(* SSA IR Production Rules for flux *)
+ssa_block ::= "block" identifier ":" instruction_list
+instruction_list ::= instruction+
 instruction ::= assignment | jump | return
 assignment ::= identifier ":=" operation
-operation ::= identifier "(" argument_list ")"
-argument_list ::= identifier ("," identifier)*
-jump ::= "jump" identifier
-return ::= "return" identifier
+operation ::= "add" | "sub" | "mul" | "div"
+jump ::= "jmp" identifier
+return ::= "ret" identifier
