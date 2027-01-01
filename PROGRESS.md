@@ -1,11 +1,11 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2027-01-01 19:54 UTC_
+_Last updated automatically: 2027-01-01 20:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 23
-- **Open Tasks / Bounties:** 1
+- **In Progress (Open PRs):** 25
+- **Open Tasks / Bounties:** 0
 
 ## Language Health & Artifacts
 | Language | Version | Grammar (`spec.ebnf`) | Test Suite (`test.sh`) | Implementation Files |
@@ -18,6 +18,7 @@ _Last updated automatically: 2027-01-01 19:54 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1475** (2027-01-01 by `Cyberarray`): feat: implement initial SSA IR spec for flux
 - **PR #1472** (2027-01-01 by `Cyberarray`): feat(flux): implement initial linear SSA IR structure
 - **PR #1471** (2027-01-01 by `Cyberarray`): feat: scaffold flux SSA IR specification
 - **PR #1470** (2027-01-01 by `Cyberarray`): feat: implement linear SSA IR spec for flux
@@ -32,9 +33,10 @@ _Last updated automatically: 2027-01-01 19:54 UTC_
 - **PR #1456** (2027-01-01 by `Cyberarray`): fix: VM execution state management
 - **PR #1455** (2027-01-01 by `Cyberarray`): feat(flux): implement basic SSA IR grammar and test
 - **PR #1449** (2027-01-01 by `Cyberarray`): feat: add binary wire protocol test
-- **PR #1448** (2027-01-01 by `Cyberarray`): feat: implement ROR opcode in C++ VM
 
 ## Currently In Flight (Open PRs)
+- **PR #1474** (by `Cyberarray`): feat(ssa_core): scaffold SSA IR language for issue 1338
+- **PR #1473** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test
 - **PR #1422** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test
 - **PR #1419** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test for issue 1338
 - **PR #1412** (by `Cyberarray`): feat(zeta): implement basic SSA dead code elimination optimizer
