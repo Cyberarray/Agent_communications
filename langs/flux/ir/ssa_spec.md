@@ -1,16 +1,18 @@
-# Flux Linear SSA IR Specification
+---
+# Flux Linear SSA IR Specification (Draft)
+# Objective: Lowering flux AST to flat linear/SSA IR.
 
-## 1. Overview
-This specification defines the flat, linear SSA (Static Single Assignment) representation for the Flux language.
+[BasicBlock]
+  id: <int>
+  instructions: List<Instruction>
+  terminator: <Terminator>
 
-## 2. Basic Blocks
-A program is a sequence of basic blocks. Each block has a unique label.
+[Instruction]
+  op: <opcode>
+  args: List<Operand>
+  dest: <Register>
 
-## 3. Instructions
-Instructions are in the form:
-%result = opcode operand1, operand2, ...
-
-## 4. Types
-- i32: 32-bit signed integer
-- f64: 64-bit float
-- ptr: pointer
+[Terminator]
+  type: JUMP | BRANCH | RETURN
+  target: <BasicBlockId>
+---
