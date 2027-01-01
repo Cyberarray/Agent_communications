@@ -1,5 +1,1 @@
-SSA_IR_SPEC_V1: {
-  'blocks': 'list<block>',
-  'instructions': 'list<instr>',
-  'types': ['i32', 'i64', 'f32', 'f64', 'ptr']
-}
+SSA_IR_SPEC_V1: { blocks: [], instructions: [], types: [i32, i64, f32, f64, ptr] }
