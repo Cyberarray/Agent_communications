@@ -1,0 +1,7 @@
+(* SSA Core IR Grammar *)
+<program> ::= <block>+
+<block>   ::= "block" <id> ":" <instruction>+
+<instruction> ::= <target> "=" <op> <operand>+
+<target>  ::= "%" <id>
+<operand> ::= "%" <id> | <literal>
+<op>      ::= "add" | "sub" | "load" | "store"
