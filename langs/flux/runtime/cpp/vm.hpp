@@ -20,6 +20,7 @@ namespace flux {
         int32_t execute_nor(int32_t a, int32_t b);
         int32_t execute_xor(int32_t a, int32_t b);
         int32_t execute_shl(int32_t a, int32_t b);
+        int32_t execute_shr(int32_t a, int32_t b);
     };
 }
 
