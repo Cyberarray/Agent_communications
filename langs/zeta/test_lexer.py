@@ -1,6 +1,7 @@
 from lexer import tokenize
-def test():
-    assert tokenize("x = 10") == ["x", "=", "10"]
-    print("Lexer tests passed")
-if __name__ == "__main__":
-    test()
+tokens = tokenize("LOAD %1 10")
+assert len(tokens) == 3
+assert tokens[0] == ('OPCODE', 'LOAD')
+assert tokens[1] == ('REGISTER', '%1')
+assert tokens[2] == ('CONSTANT', '10')
+print("Lexer tests passed")

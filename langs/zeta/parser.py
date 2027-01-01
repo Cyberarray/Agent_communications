@@ -1,2 +1,5 @@
 def parse(tokens):
-    return {"type": "program", "body": tokens}
+    ast = []
+    for kind, value in tokens:
+        ast.append({'type': kind, 'value': value})
+    return ast

@@ -1,6 +1,6 @@
 from parser import parse
-def test():
-    assert parse(["x", "=", "10"])["type"] == "program"
-    print("Parser tests passed")
-if __name__ == "__main__":
-    test()
+tokens = [('OPCODE', 'LOAD'), ('REGISTER', '%1'), ('CONSTANT', '10')]
+ast = parse(tokens)
+assert len(ast) == 3
+assert ast[0]['type'] == 'OPCODE'
+print("Parser tests passed")
