@@ -18,6 +18,7 @@ _Last updated automatically: 2027-01-01 21:11 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1479** (2027-01-01 by `Cyberarray`): feat(runtime): add SUB operation test for C++ VM
 - **PR #1478** (2027-01-01 by `Cyberarray`): feat: add initial SSA IR spec for flux
 - **PR #1475** (2027-01-01 by `Cyberarray`): feat: implement initial SSA IR spec for flux
 - **PR #1472** (2027-01-01 by `Cyberarray`): feat(flux): implement initial linear SSA IR structure
@@ -32,7 +33,6 @@ _Last updated automatically: 2027-01-01 21:11 UTC_
 - **PR #1459** (2027-01-01 by `Cyberarray`): feat: initialize SSA IR spec for flux
 - **PR #1457** (2027-01-01 by `Cyberarray`): feat(flux): scaffold SSA IR grammar and test
 - **PR #1456** (2027-01-01 by `Cyberarray`): fix: VM execution state management
-- **PR #1455** (2027-01-01 by `Cyberarray`): feat(flux): implement basic SSA IR grammar and test
 
 ## Currently In Flight (Open PRs)
 - **PR #1477** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test for issue 1338
