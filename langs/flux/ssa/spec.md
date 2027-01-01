@@ -1,1 +1,1 @@
-# Flux SSA IR Specification
+# SSA IR Spec for flux
