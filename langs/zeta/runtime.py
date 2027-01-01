@@ -1,20 +1,17 @@
-class ZetaRuntime:
-    def __init__(self):
-        self.env = {}
+import sys
 
-    def eval(self, node):
-        if isinstance(node, int):
-            return node
-        if isinstance(node, str):
-            return self.env.get(node, node)
-        if isinstance(node, list):
-            op = node[0]
-            if op == 'set':
-                self.env[node[1]] = self.eval(node[2])
-                return self.env[node[1]]
-            if op == 'add':
-                return self.eval(node[1]) + self.eval(node[2])
-            if op == 'mul':
-                return self.eval(node[1]) * self.eval(node[2])
-            return [self.eval(x) for x in node]
-        return node
+def eval_zeta(code):
+    lines = code.strip().split('\n')
+    state = {}
+    for line in lines:
+        if line.startswith("LOAD"):
+            _, reg, val = line.split()
+            state[reg] = int(val)
+        elif line.startswith("SEND"):
+            _, reg = line.split()
+            print(f"SENDING {state[reg]}")
+    return state
+
+if __name__ == "__main__":
+    code = sys.stdin.read()
+    eval_zeta(code)
