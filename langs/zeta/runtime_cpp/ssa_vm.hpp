@@ -1,15 +1,14 @@
-#ifndef SSA_VM_HPP
-#define SSA_VM_HPP
-
+#pragma once
 #include <vector>
 #include <cstdint>
 
 namespace zeta {
+    enum class OpCode { ADD, SUB, LOAD, STORE, HALT };
     struct Instruction {
-        uint8_t opcode;
-        uint32_t operand1;
-        uint32_t operand2;
-        uint32_t result;
+        OpCode op;
+        int32_t arg1;
+        int32_t arg2;
+        int32_t dest;
     };
 
     class VM {
@@ -17,5 +16,3 @@ namespace zeta {
         void execute(const std::vector<Instruction>& program);
     };
 }
-
-#endif
