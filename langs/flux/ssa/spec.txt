@@ -1,6 +1,6 @@
-# SSA IR for flux
-# Basic block structure:
+# Flux SSA IR Specification (Draft)
+# Basic Block structure:
 # BB<id>:
-#   <instr>
-#   <instr>
-#   jmp/br <target>
+#   <instruction> <dest>, <src1>, <src2>
+#   ...
+#   jmp <target>
