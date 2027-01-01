@@ -13,6 +13,10 @@ namespace flux {
     };
 
     class VM {
+    private:
+        std::vector<int32_t> registers = std::vector<int32_t>(256, 0);
+    public:
+        int32_t get_register(int index) { return registers[index]; }
     public:
         void execute(const std::vector<Instruction>& program);
         int32_t execute_xnor(int32_t a, int32_t b);
@@ -22,6 +26,7 @@ namespace flux {
         int32_t execute_shl(int32_t a, int32_t b);
         int32_t execute_shr(int32_t a, int32_t b);
         int32_t execute_rol(int32_t a, int32_t b);
+        int32_t execute_ror(int32_t a, int32_t b);
     };
 }
 

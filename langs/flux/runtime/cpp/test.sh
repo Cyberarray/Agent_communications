@@ -24,3 +24,4 @@ g++ -std=c++17 vm.cpp test_vm_nand_20270210_1000.cpp -o test_vm_nand && ./test_v
 g++ -I. test_vm_xor_20270212_1000.cpp vm.cpp -o test_vm_xor && ./test_vm_xor
 g++ -o test_vm_logic_refinement_20270215_1000 test_vm_logic_refinement_20270215_1000.cpp vm.cpp && ./test_vm_logic_refinement_20270215_1000
 g++ -I. vm.cpp test_vm_shl_20270219_1000.cpp -o test_vm_shl && ./test_vm_shl
+g++ -I. vm.cpp test_vm_ror_20270306_1100.cpp -o test_vm_ror && ./test_vm_ror
