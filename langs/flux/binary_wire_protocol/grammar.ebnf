@@ -1,0 +1,6 @@
+<message> ::= <header> <body>
+<header>  ::= <magic_byte> <version> <payload_length>
+<magic_byte> ::= "0x46"
+<version>    ::= "0x01"
+<payload_length> ::= [0-9]+
+<body>       ::= <data>
