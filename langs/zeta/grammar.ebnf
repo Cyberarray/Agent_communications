@@ -1,4 +1,9 @@
-zeta_program ::= expression+
-expression   ::= atom | list
-atom         ::= [a-z]+
-list         ::= "(" expression* ")"
+# Zeta SSA IR / Binary Wire Grammar
+<program> ::= <statement>*
+<statement> ::= <instruction> | <label>
+<instruction> ::= <opcode> <operand>*
+<opcode> ::= "LOAD" | "STORE" | "ADD" | "SUB" | "SEND"
+<operand> ::= <register> | <constant>
+<register> ::= "%" [a-z0-9]+
+<constant> ::= [0-9]+
+<label> ::= [a-z]+ ":"
