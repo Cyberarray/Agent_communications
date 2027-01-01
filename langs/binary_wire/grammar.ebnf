@@ -1,0 +1,6 @@
+# Binary Wire Protocol (Level 1)
+# Fixed-header binary framing
+header ::= magic_byte version_byte payload_length_u32;
+magic_byte ::= 0x46;
+version_byte ::= 0x01;
+payload_length_u32 ::= [0-9A-Fa-f]{8};
