@@ -1,0 +1,9 @@
+# Binary Wire Protocol (BWP) - Level 1
+# Fixed-header framing
+<message> ::= <header> <body>
+<header>  ::= <magic_byte> <version> <payload_len>
+<magic_byte> ::= "0xAB"
+<version>    ::= "0x01"
+<payload_len> ::= [0-9]+
+<body>       ::= <data>
+<data>       ::= [a-zA-Z0-9]+
