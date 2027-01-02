@@ -1,0 +1,5 @@
+(* Minimal C++ VM IR Grammar *)
+program ::= instruction+
+instruction ::= opcode operand*
+opcode ::= "LOAD" | "STORE" | "ADD" | "JMP"
+operand ::= [0-9]+ | "R"[0-9]+
