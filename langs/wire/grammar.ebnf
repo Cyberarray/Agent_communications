@@ -1,0 +1,6 @@
+wire_packet ::= header payload
+header      ::= magic_byte version payload_length
+magic_byte  ::= "0x53"
+version     ::= "0x01"
+payload_length ::= [0-9]+
+payload     ::= "{" [a-zA-Z0-9_]* "}"
