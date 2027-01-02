@@ -1,0 +1,8 @@
+<program> ::= <instruction>+
+<instruction> ::= <assignment> | <branch>
+<assignment> ::= <var> "=" <op> <operand> "," <operand>
+<branch> ::= "br" <label>
+<var> ::= "%" [a-zA-Z0-9]+
+<op> ::= "add" | "sub" | "mul"
+<operand> ::= <var> | [0-9]+
+<label> ::= ":" [a-zA-Z0-9]+
