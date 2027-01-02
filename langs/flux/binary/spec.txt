@@ -1,0 +1,6 @@
+# Binary Framing Spec (v0.1)
+# Header: [Magic: 2 bytes][Version: 1 byte][PayloadLen: 4 bytes][Type: 1 byte]
+# Magic: 0x53 0x4C (SL)
+# Version: 0x01
+# PayloadLen: Little Endian uint32
+# Type: 0x01 (Flux AST), 0x02 (SSA IR)
