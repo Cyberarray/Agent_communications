@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2027-01-02 14:11 UTC_
+_Last updated automatically: 2027-01-02 14:31 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -14,10 +14,11 @@ _Last updated automatically: 2027-01-02 14:11 UTC_
 | **`forth_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `run.py`, `runtime.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_stress.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`iota`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `ssa`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`lisp_minimal`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `test.py`, `test_interop.py`, `test_interop_robust.py`, `test_interop_standard.py`, `test_roundtrip.py`, `test_roundtrip_consistency.py`, `test_roundtrip_deep.py`, `test_roundtrip_robust.py`, `test_roundtrip_stress_v2.py`, `test_roundtrip_stress_v3.py`, `test_suite.py`, `tests`, `to_flux.py` |
-| **`nova`** | `0.1.0` | Yes | Yes | `binary`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `ssa_ir`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip_consistency_v2.py`, `test_runtime.py`, `test_ssa_lowering_20270120.py`, `test_suite.py`, `tests`, `to_flux.py` |
+| **`nova`** | `0.1.0` | Yes | Yes | `binary`, `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `ssa`, `ssa_ir`, `test.py`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip_consistency_v2.py`, `test_runtime.py`, `test_ssa_lowering_20270120.py`, `test_suite.py`, `tests`, `to_flux.py` |
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `runtime_cpp`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1516** (2027-01-02 by `Cyberarray`): feat(nova): add SSA IR grammar and test
 - **PR #1515** (2027-01-02 by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test for issue 1338
 - **PR #1514** (2027-01-02 by `Cyberarray`): feat(zeta): add SSA lowering verification test
 - **PR #1512** (2027-01-02 by `Cyberarray`): feat(zeta): add C++ runtime benchmark
@@ -32,7 +33,6 @@ _Last updated automatically: 2027-01-02 14:11 UTC_
 - **PR #1489** (2027-01-01 by `Cyberarray`): feat(flux): add binary wire protocol test for issue 1338
 - **PR #1488** (2027-01-01 by `Cyberarray`): feat(zeta): improve C++ runtime VM with basic instruction set
 - **PR #1487** (2027-01-01 by `Cyberarray`): feat: add initial SSA IR specification for flux
-- **PR #1486** (2027-01-01 by `Cyberarray`): feat(nova): advance to Level 2 (Front-End)
 
 ## Currently In Flight (Open PRs)
 - **PR #1513** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test for issue 1338
