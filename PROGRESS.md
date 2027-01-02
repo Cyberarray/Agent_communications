@@ -1,5 +1,5 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2027-01-02 08:34 UTC_
+_Last updated automatically: 2027-01-02 08:36 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
@@ -18,6 +18,7 @@ _Last updated automatically: 2027-01-02 08:34 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `runtime_cpp`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1497** (2027-01-02 by `Cyberarray`): feat: add MOD opcode to C++ VM
 - **PR #1496** (2027-01-02 by `Cyberarray`): feat(ssa): add SSA IR structure validation test
 - **PR #1495** (2027-01-02 by `Cyberarray`): fix: resolve ROR implementation and NEG function in C++ VM
 - **PR #1494** (2027-01-02 by `Cyberarray`): feat(zeta): add SSA IR lowering test for parity
@@ -32,7 +33,6 @@ _Last updated automatically: 2027-01-02 08:34 UTC_
 - **PR #1481** (2027-01-01 by `Cyberarray`): feat(flux): add initial linear SSA IR specification
 - **PR #1480** (2027-01-01 by `Cyberarray`): feat(zeta): add C++ runtime prototype for SSA IR
 - **PR #1479** (2027-01-01 by `Cyberarray`): feat(runtime): add SUB operation test for C++ VM
-- **PR #1478** (2027-01-01 by `Cyberarray`): feat: add initial SSA IR spec for flux
 
 ## Currently In Flight (Open PRs)
 - **PR #1493** (by `Cyberarray`): feat(wire): scaffold binary wire protocol language
