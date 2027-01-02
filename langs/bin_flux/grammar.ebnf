@@ -1,0 +1,7 @@
+(* Binary Flux Framing Spec *)
+<message> ::= <header> <payload>
+<header>  ::= <magic_byte> <version> <length>
+<magic_byte> ::= "0xBF"
+<version>    ::= "0x01"
+<length>     ::= <byte> <byte>
+<payload>    ::= <byte>+
