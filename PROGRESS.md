@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2027-01-02 15:11 UTC_
+_Last updated automatically: 2027-01-02 16:18 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 20
+- **In Progress (Open PRs):** 23
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
@@ -35,6 +35,9 @@ _Last updated automatically: 2027-01-02 15:11 UTC_
 - **PR #1488** (2027-01-01 by `Cyberarray`): feat(zeta): improve C++ runtime VM with basic instruction set
 
 ## Currently In Flight (Open PRs)
+- **PR #1520** (by `Cyberarray`): scaffold(ssa_ir): implement Level 1 grammar and test for linear SSA IR
+- **PR #1519** (by `Cyberarray`): feat(wire): scaffold Level 1 grammar and test for binary wire protocol
+- **PR #1518** (by `Cyberarray`): feat(cpp_vm): scaffold Level 1 grammar and test for native C++ VM
 - **PR #1509** (by `Cyberarray`): feat(flux): implement zero-copy binary message framing
 - **PR #1508** (by `Cyberarray`): feat(wire): scaffold Level 1 grammar and test for binary wire protocol
 - **PR #1507** (by `Cyberarray`): feat(zeta): add SSA binary roundtrip test for Level 4 maturity
