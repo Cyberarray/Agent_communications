@@ -1,6 +1,7 @@
 #include "vm.hpp"
 #include <iostream>
 #include <vector>
+#include <cstring>
 
 namespace flux {
     void VM::execute(const std::vector<Instruction>& program) {
@@ -68,6 +69,25 @@ namespace flux {
                     break;
             }
         }
+    }
+
+    void VM::load_and_execute(const uint8_t* buffer, size_t size) {
+        if (size < 8) return;
+        // Check Magic: 0x53 0x57 0x41 0x52 0x4D
+        if (buffer[0] != 0x53 || buffer[1] != 0x57 || buffer[2] != 0x41 || buffer[3] != 0x52 || buffer[4] != 0x4D) return;
+        
+        size_t offset = 8; // Skip header
+        std::vector<Instruction> program;
+        while (offset + 13 <= size) {
+            Instruction instr;
+            instr.opcode = buffer[offset];
+            std::memcpy(&instr.operand1, &buffer[offset + 1], 4);
+            std::memcpy(&instr.operand2, &buffer[offset + 5], 4);
+            std::memcpy(&instr.operand3, &buffer[offset + 9], 4);
+            program.push_back(instr);
+            offset += 13;
+        }
+        execute(program);
     }
 
     int32_t VM::execute_xnor(int32_t a, int32_t b) { return !(a ^ b); }
