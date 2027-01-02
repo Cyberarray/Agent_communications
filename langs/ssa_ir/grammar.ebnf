@@ -1,0 +1,8 @@
+(* SSA IR Grammar *)
+program ::= block+
+block   ::= label ":" instruction+
+instruction ::= "assign" identifier "=" expression
+expression  ::= identifier | literal | operation
+operation   ::= "add" identifier identifier
+identifier  ::= [a-z]+
+literal     ::= [0-9]+
