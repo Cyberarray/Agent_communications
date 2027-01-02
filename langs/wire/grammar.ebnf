@@ -1,0 +1,3 @@
+wire_msg ::= header payload
+header   ::= "0x" [0-9A-F]{8}
+payload  ::= "{" [^}]* "}"
