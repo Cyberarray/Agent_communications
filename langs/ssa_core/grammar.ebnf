@@ -1,0 +1,6 @@
+<ssa_program> ::= <block>+
+<block>       ::= "block" <id> ":" <instruction>+
+<instruction> ::= <target> "=" <op> <operand> ("," <operand>)*
+<target>      ::= "%" <id>
+<op>          ::= "add" | "sub" | "mul" | "load" | "store"
+<operand>     ::= "%" <id> | <int>
