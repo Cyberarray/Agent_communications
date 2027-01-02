@@ -28,6 +28,7 @@ namespace flux {
         int32_t execute_rol(int32_t a, int32_t b);
         int32_t execute_ror(int32_t a, int32_t b);
         int32_t execute_neg(int32_t a);
+        int32_t execute_mod(int32_t a, int32_t b);
     };
 }
 
