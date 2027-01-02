@@ -1,11 +1,13 @@
-from header import encode_header
-def test_header():
-    header = encode_header(1, 1024)
-    assert len(header) == 12
-    assert header[0:4] == b'FLUX'
-    assert header[4:6] == b'\x00\x01'
-    assert header[6:8] == b'\x00\x01'
-    assert header[8:12] == b'\x00\x00\x04\x00'
+from frame import frame_message, unframe_message
+
+def test_framing():
+    payload = b'hello world'
+    framed = frame_message(0x03, payload)
+    assert len(framed) == 8 + len(payload)
+    m_type, m_payload = unframe_message(framed)
+    assert m_type == 0x03
+    assert m_payload == payload
+    print("Framing test passed")
+
 if __name__ == "__main__":
-    test_header()
-    print("Wire protocol test passed")
+    test_framing()
