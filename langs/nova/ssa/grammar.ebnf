@@ -1,0 +1,7 @@
+(* SSA IR extensions for Nova *)
+ssa_block ::= "block" identifier ":" stmt_list
+stmt_list ::= stmt+
+stmt      ::= assign | branch | return
+assign    ::= identifier ":=" expr
+branch    ::= "br" identifier
+return    ::= "ret" identifier
