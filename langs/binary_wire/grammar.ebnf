@@ -1,0 +1,9 @@
+(* Binary Wire Protocol - Level 1 *)
+message = header, payload ;
+header = magic_byte, version, length ;
+magic_byte = "0xFB" ;
+version = "0x01" ;
+length = digit, {digit} ;
+payload = "{" , {char} , "}" ;
+digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+char = ? any character ? ;
