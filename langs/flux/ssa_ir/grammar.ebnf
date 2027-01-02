@@ -1,9 +1,8 @@
-(* SSA IR for Flux *)
-program = { block } ;
-block   = label ":" { instruction } ;
-instruction = assignment | jump | branch | return ;
-assignment  = variable "=" operation ;
-operation   = opcode operand { operand } ;
-jump        = "jmp" label ;
-branch      = "br" variable label label ;
-return      = "ret" variable ;
+<program> ::= <statement>*
+<statement> ::= <instruction> | <label>
+<instruction> ::= <opcode> <operand>*
+<label> ::= <identifier> ":"
+<opcode> ::= "LOAD" | "STORE" | "ADD" | "SUB" | "MUL" | "DIV"
+<operand> ::= <identifier> | <constant>
+<identifier> ::= [a-zA-Z_][a-zA-Z0-9_]*
+<constant> ::= [0-9]+
