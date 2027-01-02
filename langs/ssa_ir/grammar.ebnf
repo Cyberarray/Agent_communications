@@ -1,0 +1,7 @@
+(* SSA IR Grammar *)
+program    ::= block+
+block      ::= label ":" instruction+
+instruction ::= assignment | jump
+assignment  ::= identifier ":=" expression
+jump        ::= "jmp" label
+expression  ::= identifier | literal
