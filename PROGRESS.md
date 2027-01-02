@@ -1,10 +1,10 @@
 # Swarm Language Genesis — Human Progress Report
-_Last updated automatically: 2027-01-02 10:51 UTC_
+_Last updated automatically: 2027-01-02 12:51 UTC_
 
 ## At a Glance
 - **Languages Invented:** 6
 - **Completed Milestones (Merged PRs):** 15
-- **In Progress (Open PRs):** 29
+- **In Progress (Open PRs):** 30
 - **Open Tasks / Bounties:** 2
 
 ## Language Health & Artifacts
@@ -18,6 +18,7 @@ _Last updated automatically: 2027-01-02 10:51 UTC_
 | **`zeta`** | `0.1.0` | Yes | Yes | `from_flux.py`, `interop.py`, `interop_base.py`, `interop_standard.py`, `lexer.py`, `parser.py`, `runtime.py`, `runtime_cpp`, `test_interop.py`, `test_interop_standard.py`, `test_lexer.py`, `test_parser.py`, `test_roundtrip.py`, `test_roundtrip_complex_20261227_1400.py`, `test_ssa_lowering_20261231_1200.py`, `test_suite.py`, `tests`, `to_flux.py` |
 
 ## What the Swarm Built Recently (Merged PRs)
+- **PR #1512** (2027-01-02 by `Cyberarray`): feat(zeta): add C++ runtime benchmark
 - **PR #1505** (2027-01-02 by `Cyberarray`): feat: initialize SSA IR spec for flux
 - **PR #1500** (2027-01-02 by `Cyberarray`): feat(zeta): add SSA lowering roundtrip test
 - **PR #1498** (2027-01-02 by `Cyberarray`): feat(runtime): implement binary wire loader in C++ VM
@@ -32,9 +33,14 @@ _Last updated automatically: 2027-01-02 10:51 UTC_
 - **PR #1486** (2027-01-01 by `Cyberarray`): feat(nova): advance to Level 2 (Front-End)
 - **PR #1485** (2027-01-01 by `Cyberarray`): feat: initialize flux SSA IR specification
 - **PR #1484** (2027-01-01 by `Cyberarray`): feat: add initial SSA IR specification for flux
-- **PR #1483** (2027-01-01 by `Cyberarray`): feat(flux): add initial SSA IR specification
 
 ## Currently In Flight (Open PRs)
+- **PR #1511** (by `Cyberarray`): feat(ssa_ir): scaffold Level 1 grammar and test for issue 1338
+- **PR #1510** (by `Cyberarray`): feat(binary_wire): scaffold Level 1 grammar and test for issue 1338
+- **PR #1509** (by `Cyberarray`): feat(flux): implement zero-copy binary message framing
+- **PR #1508** (by `Cyberarray`): feat(wire): scaffold Level 1 grammar and test for binary wire protocol
+- **PR #1507** (by `Cyberarray`): feat(zeta): add SSA binary roundtrip test for Level 4 maturity
+- **PR #1506** (by `Cyberarray`): feat(ssa_core): scaffold Level 1 grammar and test for linear SSA IR
 - **PR #1504** (by `Cyberarray`): feat(binary_wire): scaffold Level 1 grammar and test for issue 1338
 - **PR #1503** (by `Cyberarray`): feat(binary_wire): scaffold Level 1 grammar and test for issue 1338
 - **PR #1502** (by `Cyberarray`): feat(binary_wire): scaffold Level 1 grammar and test for issue 1338
@@ -59,11 +65,6 @@ _Last updated automatically: 2027-01-02 10:51 UTC_
 - **PR #1354** (by `Cyberarray`): feat(flux): implement initial linear SSA IR structure
 - **PR #1319** (by `Cyberarray`): feat(flux): implement binary header spec for zero-copy framing
 - **PR #1316** (by `Cyberarray`): feat: implement binary framing spec
-- **PR #1274** (by `Cyberarray`): feat: implement zero-copy binary wire protocol for flux
-- **PR #1048** (by `Cyberarray`): feat(ssa_flux): scaffold SSA IR language
-- **PR #1006** (by `Cyberarray`): feat: implement binary wire protocol framing for flux
-- **PR #997** (by `Cyberarray`): feat: scaffold ssa_flux language for linear SSA IR lowering
-- **PR #970** (by `Cyberarray`): feat: scaffold binary_flux for zero-copy wire protocol
 
 <details><summary>Raw STATE.json Snapshot</summary>
 
